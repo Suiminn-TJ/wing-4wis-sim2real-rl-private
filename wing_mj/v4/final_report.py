@@ -241,9 +241,12 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
               f"常规行驶段有效换模 {sum(r['effective_switches'] for r in learned)} 次。"
               + "，".join(f"{f} {sum(r['finish'] for r in learned if r['family'] == f)}/"
                          f"{sum(r['family'] == f for r in learned)}" for f in ("W4", "W5")) + "。", "",
-              "旧版 W4 为 24/72、W5 为 58/72。复现时，旧策略在 W4 横移剩余约 4–5 cm 时选择 Mode 1，"
-              "随后纵向指令反复过零。新版按当前公开路段掩码，并在延迟队列出队时拦截失效的运动；"
-              "训练增加非终局停滞代价，并提高 W4、W5 采样频次。[前版证据](v4_wing_multimode_report.md)", "",
+              f"PPO 的独立裁判最低净空为 {1000 * min(r['min_clearance_m'] for r in learned):.2f} mm，"
+              f"无效换模计数 {sum(r['ineffective_switches'] for r in learned)}。"
+              f"360/360 完赛、69 mm 和零无效换模联合门槛"
+              f"{'通过' if len(learned)==360 and all(r['finish'] and r['min_clearance_m']>=.069 and not r['ineffective_switches'] for r in learned) else '未通过'}。", "",
+              "加固以 170d458 的发布结果为对照。重训使用提前 6 mm 的有条件换模触发，"
+              "将时间代价从 0.20 提到 0.40 每秒，并在训练和验收中加入同一公开预测制动逻辑。", "",
               "| 维度代表指标 | V4-RL (PPO) | 显著领先 | 区间跨零或触零 | 显著落后 |",
               "| --- | ---: | --- | --- | --- |"]
     for dim, metric in zip(modes, PRIMARY, strict=True):
@@ -263,12 +266,12 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
     lines += ["", "## W3 共享居中净贡献", "",
               "下表在同一场景和同一模型下仅切换终段居中开关。所有方法沿用同一动作掩码与预测安全盾。"
               "固定模式列按策略请求定义，居中时的 Mode 5 属于公共执行。", "",
-              "| 策略 | 开启完赛 | 关闭完赛 | 开启 IQM（s） | 关闭 IQM（s） | 开启减关闭（s） |",
-              "| --- | ---: | ---: | ---: | ---: | ---: |"]
+              "| 策略 | 开启完赛 | 关闭完赛 | 开启 IQM（s） | 关闭 IQM（s） | 开启减关闭（s） | 关闭最低净空（mm） |",
+              "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for row in ablation:
         lines.append(f"| {row['method']} | {row['success_on']}/{row['n']} | {row['success_off']}/{row['n']} | "
-                     f"{row['time_on_s']:.2f} | {row['time_off_s']:.2f} | {row['delta_time_s']:+.2f} |")
-    lines += ["", "区间跨零表示这批配对样本未识别出差异。各项均为探索性 95% 配对区间。", "",
+                     f"{row['time_on_s']:.2f} | {row['time_off_s']:.2f} | {row['delta_time_s']:+.2f} | {1000*row['minimum_off_m']:.2f} |")
+    lines += ["", "七维指标的置信区间为探索性 95% 配对区间。", "",
               "## 原机翼任务 D", "",
               "| 策略 | 完赛 | 封顶 IQM (s) | 最低物理净空 (mm) |", "| --- | ---: | ---: | ---: |"]
     for m in METHODS:
@@ -277,7 +280,7 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
                      f"{pos['D',m,'capped_s']['point']:.2f} | {pos['D',m,'min_clearance_m']['point']:.2f} |")
     d_learned = [r for r in rows if r["family"] == "D" and r["method"] == RL]
     d_nonfinishes = Counter(r["outcome"] for r in d_learned if not r["finish"])
-    lines += ["", "D 使用原生倾斜机翼、P1/P5 交权裁判及原始 1 ms 监护。策略选项通过同一原路线执行器映射。"
+    lines += ["", "D 使用原生倾斜机翼、P1/P5 交权裁判及原始 1 ms 监护。八个策略都通过 SE(2) 几何掩码，选项由同一原路线执行器执行。"
               "D 单独成层，以保留原路线的传感和交权约束。"
               f"V4-RL 有 {d_nonfinishes['early_finish']} 次提前交权和 {d_nonfinishes['timeout']} 次超时。"
               "提前交权表示原裁判在交权时未同时确认 P1、终点真实位姿驻留和执行器回中。", "",
@@ -309,11 +312,12 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
         'python -m wing_mj.v4.train "$TRAIN" --demo-episodes-per-level 55 --wave-episodes 25 --alignment-episodes 15',
         'python -m wing_mj.v4.final_eval "$TRAIN" "$BASE" --methods Mode-1-Only Mode-1-Shuffle Mode-2-Only B2 Mode-1-Direct B3 B4',
         'python -m wing_mj.v4.final_eval "$TRAIN" "$PPO" --methods "V4-RL (PPO)"',
-        'python -m wing_mj.v4.final_report "$BASE" "$TRAIN" "$VERIFICATION" --ppo-raw "$PPO"',
+        'python -m wing_mj.v4.final_eval "$TRAIN" "$W3_OFF" --scenes W3 --no-terminal-centering',
+        'python -m wing_mj.v4.final_report "$BASE" "$TRAIN" "$VERIFICATION" --ppo-raw "$PPO" --centering-off "$W3_OFF"',
         "~~~",
         "",
         f"V2 {verification['v2_passed']}/82、V3 {verification['v3_passed']}/8、V4 {verification['v4_passed']} 项通过，"
-        f"发布版 SDK SHA-256 {verification['sdk_verified']}/40。"
+        f"发布版 SDK SHA-256 {verification['sdk_verified']}/40。V4 加固新增 {verification['v4_hardening_passed']} 项通过。"
         f" 本次复跑包含 V2 正式 {verification['v2_formal']} 项和补充 "
         f"{verification['v2_extra']} 项，并核对历史归档 SHA。",
         "",
@@ -323,8 +327,9 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
         details = "、".join(
             f"{'完赛' if r['reason'] == 'success' else '保护触停' if r['reason'] == 'exam_interrupted' else r['reason']}"
             f"（最低净空 {1000 * r['min_clearance_m']:.2f} mm）" for r in gazebo)
-        lines += [f"同一冻结 V2 Gazebo 标称路线本次额外复跑的结果依次为 {details}。"
-                  "这些复跑单独记录，V2 的 82 项口径采用上文的正式凭据和补充回归。", ""]
+        lines += [f"改进 P4 交接后，V2 Gazebo 标称路线的五次独立冷启动结果依次为 {details}。"
+                  "历史触停的详细对照、两次未重现的基线冷启动，以及开发中两类阈值死锁均见复核记录。"
+                  " [P4 复核](v4_gazebo_p4_audit.md)", ""]
     lines += [
         "| 训练种子 | Torch–ONNX 动作一致 | 最大概率绝对误差 | 模型 |",
         "| ---: | ---: | ---: | --- |",
@@ -338,12 +343,15 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
             ("回归与 SDK", "verification.json"), ("训练与留出隔离", "split-audit.json"), ("评测协议", "protocol.json"), ("文件散列", "sha256.csv")]), "",
     ]
     ppo_time = pos["W1–W5",RL,"capped_s"]["point"]
-    times = [pos["W1–W5",m,"capped_s"]["point"] for m in ("B2","B3","B4")]
+    comparisons = [(m,pos["W1–W5",m,"capped_s"]["point"]) for m in ("B2","B3","B4")]
+    low,high = min(t for _,t in comparisons),max(t for _,t in comparisons)
+    comparison = "快于该区间" if ppo_time < low else "进入该区间" if ppo_time <= high else "仍慢于该区间"
+    labels = "、".join(f"{name} {t:.2f} s" for name,t in comparisons)
     lines += ["", "## 审稿人核心质疑逐条实证回应表", "",
               "| 质疑 | 核验证据与结果 |",
               "| --- | --- |",
-              f"| 执行层公平与速度 | 八策略共用下游掩码和制动，W3 居中净贡献单列。PPO 封顶 IQM 为 {ppo_time:.2f} s，B2/B3/B4 区间为 {min(times):.2f}–{max(times):.2f} s。 |",
-              "| Gazebo 非确定性 | 对照历史原生触停帧与公开扫掠回执，将控制目标移到 P4 原容差盘内的远柱侧。新冷启动回执逐次保留。 |",
+              f"| 执行层公平与速度 | 八策略共用下游掩码和制动，W3 居中净贡献单列。PPO 封顶 IQM 为 {ppo_time:.2f} s，{labels}，PPO {comparison}。 |",
+              "| Gazebo 非确定性 | 对照历史原生触停帧与公开扫掠回执，将控制与捕获中心移到 P4 原容差盘内的远柱侧。新冷启动回执逐次保留。 |",
               "| 安全盾与真值隔离 | 预测盾读取滞后公开位姿、覆盖与轮上反馈，计入观测年龄、出站延迟和制动距离。独立 1 ms 裁判判定物理净空、接触和支承。 |",
               "| SE(2) 接口 | 参考几何、曲率、解耦角、局部边界和掩码由 `ChassisPolicyABI` 构建。ONNX 输入为公开张量与掩码。 |",
               "| 接触标定与证明外推 | 保留双引擎低摩擦参数及同源残差实据。不变量分 L1、L2、L3，列出证明前提及闭环能证实的内容。 [接触核查](v4_contact_alignment.md) · [不变量](invariants_report.md) |", ""]
@@ -428,6 +436,9 @@ def publish(args):
     protocol = dict(methods=list(METHODS), heldout_seeds=list(HOLDOUT_SEEDS), fit_seeds=list(FIT_SEEDS),
                     scenarios=list(SCENES), conditions=CONDITIONS, safety_period_ms=1,
                     telemetry_period_ms=20, floor_m=FLOOR, capped_s=TIME_CAP,
+                    execution_protocol=dict(native=EXECUTION_W,surveyed_wing=EXECUTION_D),
+                    shield=dict(clearance_m=.069, inbound_budget_ms=80, outbound_budget_ms=80,
+                                max_public_age_ms=200, effective_decel_mps2=.85),
                     bootstrap_replicates=N_BOOT, bootstrap_seed=BOOT_SEED,
                     locked_reward=dict(time_cost_per_s=.40, stall_cost_per_s=2.4, stall_grace_s=.75),
                     terminal_corridor_alignment=dict(applies_to="all eight strategies on W1–W5",

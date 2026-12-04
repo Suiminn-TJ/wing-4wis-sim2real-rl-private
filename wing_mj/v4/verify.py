@@ -65,8 +65,13 @@ def gazebo_recheck(path):
     if (result["engine"], result["condition"], result["method"], result["independent_exam"]) != (
             "gazebo", "nominal", "M1", True):
         raise ValueError(f"unexpected protected V2 recheck {path}")
+    qualified = {k for k,v in result.get("native_dwells",{}).items() if v["qualified"]}
     return {key: result[key] for key in ("reason", "elapsed_s", "min_clearance_m", "observed_hits")} | {
         "result_sha256": sha(path),
+        "case_id": path.parent.name,
+        "native_steps": result["native_steps"],
+        "plant_source_sha256": result["source_sha256"]["gate_b/plant.py"],
+        "both_native_dwells_qualified": qualified == {"P1","P5"},
     }
 
 
@@ -93,9 +98,12 @@ def main():
             raise ValueError("the 20 V4 regressions and a separate hardening suite are required")
         result["v4_hardening_passed"] = _tests(args.hardening_xml)
         result["v4_hardening_sha256"] = sha(args.hardening_xml)
-        if (len(rechecks)!=5 or len({r["result_sha256"] for r in rechecks})!=5 or not all(
-                r["reason"]=="success" and r["min_clearance_m"]>=.070 and r["observed_hits"]==0
-                for r in rechecks)):
+        plant = sha(Path("gate_b/plant.py"))
+        if (len(rechecks)!=5 or len({r["result_sha256"] for r in rechecks})!=5
+                or len({r["case_id"] for r in rechecks})!=5 or not all(
+                    r["reason"]=="success" and r["min_clearance_m"]>=.070 and r["observed_hits"]==0
+                    and r["both_native_dwells_qualified"] and r["plant_source_sha256"]==plant
+                    and abs(r["native_steps"]-1000*r["elapsed_s"])<1.e-6 for r in rechecks)):
             raise ValueError("five independent Gazebo nominal cold starts must pass 70 mm")
     if rechecks:
         result["v2_gazebo_nominal_rechecks"] = rechecks

@@ -1,6 +1,7 @@
 """Render sealed MuJoCo trajectories and the common-clock presentation HUD."""
 import argparse
 from contextlib import ExitStack
+from functools import lru_cache
 import csv
 import json
 import math
@@ -25,6 +26,7 @@ SUBTEXT = "#a8bbcb"
 BACKGROUND = "#101a26"
 
 
+@lru_cache(maxsize=12)
 def font(size, bold=False):
     name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
     return ImageFont.truetype(name, size)
@@ -152,8 +154,6 @@ def hud(draw, left, width, title, row, reversals, phase, time_local, ended, outc
 
 
 def render_video(target, paths, titles, fixture, *, preview_seconds=None):
-    if target.exists():
-        raise FileExistsError(target)
     os.environ.setdefault("MUJOCO_GL","egl")
     mj,model=render_model(fixture)
     width,height=SIZE[0]//len(paths),820
@@ -197,7 +197,7 @@ def render_video(target, paths, titles, fixture, *, preview_seconds=None):
                 pen.text((37,1046),"PHYSICS SIMULATION  /  NATIVE TRAJECTORY REPLAY",fill=SUBTEXT,font=font(17))
                 if len(runs)==2:
                     delta=runs[0].end-runs[1].end
-                    pen.text((1310,1046),f"Recorded stop difference {delta:+.2f} s",fill=SUBTEXT,font=font(17))
+                    pen.text((1310,1046),f"{'Finish time' if all(r.record['outcome']=='success' for r in runs) else 'Observed run duration'} difference {delta:+.2f} s",fill=SUBTEXT,font=font(17))
                 encoder.stdin.write(image.tobytes())
             encoder.stdin.close()
             if encoder.wait()!=0:
