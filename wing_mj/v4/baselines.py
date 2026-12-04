@@ -7,7 +7,7 @@ import math
 import numpy as np
 
 from wing_mj.v3.route import body, wrap
-from .control import CRAB, CRUISE, HOLD, OMNI, SPIN, TURN_RADIUS, integrate, safe_twist, twist
+from .control import CRAB, CRUISE, HOLD, OMNI, SPIN, TURN_RADIUS, integrate, twist
 from .observation import reference_error
 from .route import HALF
 
@@ -231,8 +231,10 @@ def forward_search(plant):
     start = fixture.project(public.pose, leg)
     scores = []
     for a in (CRUISE, CRAB, OMNI, SPIN, HOLD):
-        u = twist(fixture, public, leg, a)
-        u = safe_twist(fixture, public, u, plant.domain[2] / 1000)
+        if not plant.action_mask()[a]:
+            scores.append(-math.inf)
+            continue
+        u = plant.guarded_command(a)
         future = integrate(public.pose, u, .40)
         _, cross, yaw, next_station, _ = reference_error(fixture, future, leg)
         penalty = 0 if a == HOLD or (1, 2, 5, 3)[a] == public.mode else .045

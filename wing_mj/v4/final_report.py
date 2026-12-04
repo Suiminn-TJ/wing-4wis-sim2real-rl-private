@@ -88,20 +88,22 @@ def measured(raw, ppo_raw):
             key = tag(family, seed, domain, method, fit)
             path = (ppo_raw if method == RL else raw) / (key + ".json")
             r = json.loads(path.read_text())
-            expected = (family, domain, seed, method, fit, fixture.fingerprint, 1)
+            expected = (family, domain, seed, method, fit, fixture.fingerprint, 2)
             if tuple(r[k] for k in ("family", "condition", "seed", "method", "fit_seed", "fixture", "schema")) != expected:
                 raise ValueError(f"unregistered benchmark case {key}")
-            if family != "D" and method == RL and r.get("terminal_corridor_alignment") is not True:
-                raise ValueError(f"missing terminal corridor supervisor receipt: {key}")
+            if (r.get("execution_protocol") != "delayed-shield-v1" or
+                    r.get("terminal_corridor_alignment") != (family != "D")):
+                raise ValueError(f"missing shared execution protocol receipt: {key}")
             if (not math.isclose(r["elapsed_s"] * 1e3, r["examiner_steps"], abs_tol=1e-7)
                     or r["examiner_steps"] <= 0 or r["max_corner_step_m"] > .003
                     or len(r["switch_events"]) != r["switches"]):
                 raise ValueError(f"broken native sample ledger {key}")
             fixed_mode = FIXED_MODES.get(method)
-            if fixed_mode and (r["switches"] or not math.isclose(r[f"mode_{fixed_mode}_fraction"], 1.)):
-                raise ValueError(f"fixed-mode run left its assigned mode: {key}")
-            if method == "Mode-1-Direct" and any(e["after"] not in (1, 2) for e in r["switch_events"]):
-                raise ValueError(f"Mode-1-Direct used an unassigned mode: {key}")
+            allowed = {fixed_mode} if fixed_mode else {1,2} if method == "Mode-1-Direct" else {1,2,3,5}
+            for event in r["switch_events"]:
+                assisted = family != "D" and event["after"] == 5 and event["leg"] == len(fixture.deltas)-1
+                if event["after"] not in allowed and not assisted:
+                    raise ValueError(f"run left its assigned mode outside shared terminal assistance: {key}")
             finish = r["outcome"] == "success"
             yaw_ok = r["terminal_heading_deg"] <= 3. + 1e-6
             if finish and (r["terminal_position_m"] > .050 + 1e-7 or not yaw_ok):
@@ -215,7 +217,7 @@ def examples(rows):
     return {family: pick(family) for family in ("W4", "W5")}
 
 
-def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verification, shown, training):
+def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verification, shown, training, ablation):
     pos = {(r["scope"], r["method"], r["metric"]): r for r in absolute}
     modes = list(DIMENSIONS)
     rel = lambda p: "../" + p.as_posix()
@@ -257,19 +259,14 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
                 worse.append(e["method"])
         display = lambda group: "、".join(group) if group else "—"
         lines.append(f"| {dim} · {name} | {row['point']:.3g} {unit} | {display(better)} | {display(zero)} | {display(worse)} |")
-    w3 = [r for r in learned if r["family"] == "W3"]
-    w3_failures = Counter(r["condition"] for r in w3 if not r["finish"])
-    lines += [
-        "",
-        f"W3 窄走廊居中修复后完赛 {sum(r['finish'] for r in w3)}/{len(w3)}，居中修复前为 59/72。"
-        "原场景 94106（标称，拟合种子 41002）的终段解耦角为 0°，"
-        "车辆距目标约 0.82 m 时带横向偏差进入窄通道，前视安全包络持续否决正常转向的前进指令。"
-        "执行侧在符合几何条件的直行窄终段先用 Mode 5 横向居中并对准航向，再放行纵向运动。"
-        "69 mm 前视包络和 50 mm 独立物理门槛沿用原值，三个 PPO 模型沿用已导出的权重。",
-    ]
-    if w3_failures:
-        lines += ["", "W3 未完赛分布为 " +
-                  "、".join(f"{c} {w3_failures[c]} 次" for c in CONDITIONS if w3_failures[c]) + "。"]
+    lines += ["", "## W3 共享居中净贡献", "",
+              "下表在同一场景和同一模型下仅切换终段居中开关。所有方法沿用同一动作掩码与预测安全盾。"
+              "固定模式列按策略请求定义，居中时的 Mode 5 属于公共执行。", "",
+              "| 策略 | 开启完赛 | 关闭完赛 | 开启 IQM（s） | 关闭 IQM（s） | 开启减关闭（s） |",
+              "| --- | ---: | ---: | ---: | ---: | ---: |"]
+    for row in ablation:
+        lines.append(f"| {row['method']} | {row['success_on']}/{row['n']} | {row['success_off']}/{row['n']} | "
+                     f"{row['time_on_s']:.2f} | {row['time_off_s']:.2f} | {row['delta_time_s']:+.2f} |")
     lines += ["", "区间跨零表示这批配对样本未识别出差异。各项均为探索性 95% 配对区间。", "",
               "## 原机翼任务 D", "",
               "| 策略 | 完赛 | 封顶 IQM (s) | 最低物理净空 (mm) |", "| --- | ---: | ---: | ---: |"]
@@ -316,8 +313,8 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
         "",
         f"V2 {verification['v2_passed']}/82、V3 {verification['v3_passed']}/8、V4 {verification['v4_passed']} 项通过，"
         f"发布版 SDK SHA-256 {verification['sdk_verified']}/40。"
-        f" V2 由冻结源码的 {verification['v2_formal']} 项正式回归凭据与本次重跑的 "
-        f"{verification['v2_extra']} 项补充回归组成，验收时核对了 V2 相关源码和归档 SHA。",
+        f" 本次复跑包含 V2 正式 {verification['v2_formal']} 项和补充 "
+        f"{verification['v2_extra']} 项，并核对历史归档 SHA。",
         "",
     ]
     gazebo = verification.get("v2_gazebo_nominal_rechecks", [])
@@ -339,7 +336,44 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
             ("配对效应与置信区间", "paired-effects.csv"), ("逐次确认换模", "switch-events.jsonl"),
             ("回归与 SDK", "verification.json"), ("训练与留出隔离", "split-audit.json"), ("评测协议", "protocol.json"), ("文件散列", "sha256.csv")]), "",
     ]
+    ppo_time = pos["W1–W5",RL,"capped_s"]["point"]
+    times = [pos["W1–W5",m,"capped_s"]["point"] for m in ("B2","B3","B4")]
+    lines += ["", "## 审稿人核心质疑逐条实证回应表", "",
+              "| 质疑 | 核验证据与结果 |",
+              "| --- | --- |",
+              f"| 执行层公平与速度 | 八策略共用下游掩码和制动，W3 居中净贡献单列。PPO 封顶 IQM 为 {ppo_time:.2f} s，B2/B3/B4 区间为 {min(times):.2f}–{max(times):.2f} s。 |",
+              "| Gazebo 非确定性 | 对照历史原生触停帧与公开扫掠回执，将控制目标移到 P4 原容差盘内的远柱侧。新冷启动回执逐次保留。 |",
+              "| 安全盾与真值隔离 | 预测盾读取滞后公开位姿、覆盖与轮上反馈，计入观测年龄、出站延迟和制动距离。独立 1 ms 裁判判定物理净空、接触和支承。 |",
+              "| SE(2) 接口 | 参考几何、曲率、解耦角、局部边界和掩码由 `ChassisPolicyABI` 构建。ONNX 输入为公开张量与掩码。 |",
+              "| 接触标定与证明外推 | 保留双引擎低摩擦参数及同源残差实据。不变量分 L1、L2、L3，列出证明前提及闭环能证实的内容。 [接触核查](v4_contact_alignment.md) · [不变量](invariants_report.md) |", ""]
     path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def centering_ablation(rows, raw):
+    summary=[]
+    for method in METHODS:
+        enabled=[r for r in rows if r["family"]=="W3" and r["method"]==method]
+        disabled=[]
+        for row in enabled:
+            key=tag("W3",row["seed"],row["condition"],method,row["fit_seed"])
+            trial=json.loads((raw/(key+".json")).read_bytes())
+            paired=("family","seed","condition","method","fit_seed","fixture","schema","model_sha256","execution_protocol")
+            if (any(trial[k]!=row[k] for k in paired) or
+                    trial.get("terminal_corridor_alignment") is not False):
+                raise ValueError("mismatched W3 centering toggle: "+key)
+            if abs(trial["elapsed_s"]*1000-trial["examiner_steps"])>1.e-7:
+                raise ValueError("incomplete W3 ablation native scoring: "+key)
+            disabled.append(trial)
+        finish_on=sum(r["finish"] for r in enabled)
+        finish_off=sum(r["outcome"]=="success" for r in disabled)
+        time_on=estimate(np.array([r["capped_s"] for r in enabled]),"iqm")
+        time_off=estimate(np.array([r["elapsed_s"] if r["outcome"]=="success" else TIME_CAP for r in disabled]),"iqm")
+        summary.append(dict(method=method,n=len(enabled),success_on=finish_on,success_off=finish_off,
+                            time_on_s=float(time_on),time_off_s=float(time_off),delta_time_s=float(time_on-time_off),
+                            minimum_off_m=min(r["min_clearance_m"] for r in disabled),
+                            collisions_off=sum(r["collisions"] for r in disabled),
+                            falls_off=sum(r["off_wing"] for r in disabled)))
+    return summary
 
 
 def publish(args):
@@ -348,6 +382,8 @@ def publish(args):
     args.assets.mkdir(parents=True, exist_ok=True)
     args.figures.mkdir(parents=True, exist_ok=True)
     rows = measured(args.raw, args.ppo_raw)
+    ablation = centering_ablation(rows,args.centering_off)
+    save_csv(args.assets / "centering-ablation.csv",ablation)
     absolute, effects = [], []
     for scope, family in [("W1–W5", FAMILIES), ("D", ("D",)), ("All", SCENES), *((f, (f,)) for f in FAMILIES)]:
         est, eff = bootstrap(rows, family, scope)
@@ -392,8 +428,8 @@ def publish(args):
                     scenarios=list(SCENES), conditions=CONDITIONS, safety_period_ms=1,
                     telemetry_period_ms=20, floor_m=FLOOR, capped_s=TIME_CAP,
                     bootstrap_replicates=N_BOOT, bootstrap_seed=BOOT_SEED,
-                    locked_reward=dict(stall_cost_per_s=2.4, stall_grace_s=.75),
-                    terminal_corridor_alignment=dict(applies_to="deployed PPO on W1–W5",
+                    locked_reward=dict(time_cost_per_s=.40, stall_cost_per_s=2.4, stall_grace_s=.75),
+                    terminal_corridor_alignment=dict(applies_to="all eight strategies on W1–W5",
                                                      surveyed_centerline_limit_m=.100,
                                                      max_reference_alignment_deg=5.,
                                                      forward_preview_m=.069),
@@ -402,7 +438,7 @@ def publish(args):
     (args.assets / "protocol.json").write_text(json.dumps(protocol, indent=2) + "\n", encoding="utf-8")
     make_figures(args.assets, args.figures, absolute, effects, rows, score, by_cohort, chosen)
     write_doc(args.report, absolute, effects, score, rows, args.figures, args.assets,
-              verification, chosen, training_receipts)
+              verification, chosen, training_receipts, ablation)
     paths = sorted(p for root in (args.assets, args.figures) for p in root.iterdir() if p.name != "sha256.csv")
     save_csv(args.assets / "sha256.csv", [{"path": str(p), "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
                                           for p in paths])
@@ -413,6 +449,7 @@ def main():
     p.add_argument("raw", type=Path)
     p.add_argument("training", type=Path)
     p.add_argument("--ppo-raw", type=Path, required=True)
+    p.add_argument("--centering-off", type=Path, required=True)
     p.add_argument("verification", type=Path)
     p.add_argument("--assets", type=Path, default=Path("artifacts/v4-final-benchmark"))
     p.add_argument("--figures", type=Path, default=Path("artifacts/v4-final-figures"))

@@ -1,0 +1,92 @@
+import numpy as np
+import pytest
+
+from wing_mj.v3.route import Public, body
+from wing_mj.v4.abi import ChassisPolicyABI
+from wing_mj.v4.control import CRUISE, CRAB, OMNI
+from wing_mj.v4.route import heldout_fixture, HOLDOUT_SEEDS
+from wing_mj.v4.shield import PredictiveShield, SensorReceipt, braking_distance
+
+
+def public(pose, speed=0., mode=1):
+    return Public(np.array(pose), np.array([speed,0.,0.]), np.zeros(4), np.zeros(4), mode)
+
+
+def test_braking_distance_charges_packet_age_and_outbound_delay():
+    assert braking_distance(.5,.16,.30) == pytest.approx(.5*.16+.5**2/(2*.30*9.81))
+    shield = PredictiveShield(lambda q: .18-q[0])
+    packet = public([0.,0.,0.],.40)
+    command = np.array([.4,0.,0.])
+    assert not shield.limit(packet,command,SensorReceipt(.75,1.,.18)).any()
+    assert not shield.limit(packet,command,SensorReceipt(1.01,1.,.18)).any()
+    fast = shield.limit(packet,command,SensorReceipt(.920,1.,.18))
+    slow = shield.limit(packet,command,SensorReceipt(.990,1.,.18))
+    np.testing.assert_allclose(fast,slow)
+    assert not slow.any()  # coasting + stopping exceeds 111 mm spare
+
+
+def test_abi_orders_a_rotation_from_samples_and_is_rigid_motion_invariant():
+    scene = heldout_fixture("W4",HOLDOUT_SEEDS[0])
+    rotated = scene.transformed(.73,[14.,-23.])
+    a = ChassisPolicyABI(scene.knots,scene.deck,scene.obstacles)
+    b = ChassisPolicyABI(rotated.knots,rotated.deck,rotated.obstacles)
+    for k in range(len(scene.knots)-1):
+        p,q = public(scene.knots[k]),public(rotated.knots[k])
+        a.update(p)
+        b.update(q)
+        np.testing.assert_array_equal(a.mask(p),b.mask(q))
+        np.testing.assert_allclose(a.actor(p,[]),b.actor(q,[]),atol=2.e-6)
+    assert a.interval == b.interval and a.interval > 0
+
+
+def test_terminal_alignment_is_shared_and_can_be_ablated():
+    scene = heldout_fixture("W3", HOLDOUT_SEEDS[-1])
+    enabled = ChassisPolicyABI(scene.knots,scene.deck,scene.obstacles)
+    disabled = ChassisPolicyABI(scene.knots,scene.deck,scene.obstacles,center_terminal=False)
+    for knot in scene.knots[:-1]:
+        enabled.update(public(knot))
+        disabled.update(public(knot))
+    p = public(scene.knots[-2])
+    assert enabled.centering and not disabled.centering
+    for requested in (CRUISE,CRAB,OMNI):
+        assert enabled.authorize(p,requested,hold_if_masked=True)==OMNI
+    assert disabled.mask(p).sum() > enabled.mask(p).sum()
+
+
+def test_p4_inward_target_preserves_registered_disk_and_increases_post_gap():
+    from wing_mj.h16_bridge import LocalSession
+    from gate_b.plant import post_turn_target
+    from gate_scene.geometry import route,obstacle,WingSurface
+    import math
+
+    original=route(-30)[3]
+    target=post_turn_target(original,obstacle(-30))
+    assert math.dist(original,target)<.03
+    surface=WingSurface()
+    observed_yaw=math.radians(-32)
+    before=surface.clearance(*original,observed_yaw,-30)["obstacle_m"]
+    after=surface.clearance(*target,observed_yaw,-30)["obstacle_m"]
+    assert before < .055 and after > .075
+
+
+def test_scan_survey_cannot_authorize_a_measured_hazard():
+    from wing_mj.v4.shield import scan_command
+
+    class Partial:
+        last=.94
+        obstacle=0
+
+        def sweep(self, *args, **kwargs):
+            return dict(authorized=False,observable=False,reason="unknown_hull",
+                        obstacle_cells=self.obstacle,drop_cells=0,occluded_cells=0,
+                        hull_known=4,support_known=9)
+
+    grid=Partial()
+    request=(.4,0.,0.)
+    clear=scan_command(grid,1.,(0.,0.,0.),request,(0.,0.,0.),(0,0),
+                       surveyed_gap=lambda _pose:.70)
+    np.testing.assert_allclose(clear,request)
+    grid.obstacle=1
+    blocked=scan_command(grid,1.,(0.,0.,0.),request,(0.,0.,0.),(0,0),
+                         surveyed_gap=lambda _pose:.70)
+    assert not blocked.any()

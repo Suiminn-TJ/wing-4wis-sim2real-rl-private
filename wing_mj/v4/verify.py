@@ -79,11 +79,26 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--sdk", type=Path)
     parser.add_argument("--gazebo-recheck", type=Path, action="append", default=[])
+    parser.add_argument("--hardening-xml", type=Path)
+    parser.add_argument("--require-fresh-v4", action="store_true")
     args = parser.parse_args()
     result = verification(args.v2_regression, args.v2_extra_xml, args.v3_xml, args.v4_xml,
                           Path("tests/v2_archive_lock.json"), args.sdk)
-    if args.gazebo_recheck:
-        result["v2_gazebo_nominal_rechecks"] = [gazebo_recheck(p) for p in args.gazebo_recheck]
+    rechecks = [gazebo_recheck(p) for p in args.gazebo_recheck]
+    if args.require_fresh_v4:
+        head = subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+        if result["v2_head"] != head:
+            raise ValueError("formal V2 run must attest the current code commit")
+        if result["v4_passed"]!=20 or args.hardening_xml is None:
+            raise ValueError("the 20 V4 regressions and a separate hardening suite are required")
+        result["v4_hardening_passed"] = _tests(args.hardening_xml)
+        result["v4_hardening_sha256"] = sha(args.hardening_xml)
+        if (len(rechecks)!=5 or len({r["result_sha256"] for r in rechecks})!=5 or not all(
+                r["reason"]=="success" and r["min_clearance_m"]>=.070 and r["observed_hits"]==0
+                for r in rechecks)):
+            raise ValueError("five independent Gazebo nominal cold starts must pass 70 mm")
+    if rechecks:
+        result["v2_gazebo_nominal_rechecks"] = rechecks
     args.output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
 
 

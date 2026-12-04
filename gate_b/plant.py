@@ -15,7 +15,7 @@ from .tournament_profile import profiled_world as world
 from gate_a.mission import PreviousReleaseTimeout, reset_and_claim, tick_option
 from gate_a.policy import Navigation, turn2, wrap, limit
 from gate_a.ros_sensors import Sensors
-from gate_scene.geometry import WingSurface, entry, route, TAG, TAG_YAW
+from gate_scene.geometry import WingSurface, entry, obstacle, route, TAG, TAG_YAW
 from gate_scene.camera import TagCamera
 from gate_h16.session import Session
 from gate_h16.units import ModeArbiterUnits, HIGH_GEAR
@@ -34,6 +34,13 @@ from .onboard_pose import endpoint_captured, endpoint_feedback, marker_in_captur
 
 
 from wing_mj.p1 import tag_fresh
+
+
+def post_turn_target(point, post, inward_offset=.026):
+    """Aim on the inside of the registered 30 mm P4 disk using the surveyed post."""
+    vx,vy=point[0]-post[0],point[1]-post[1]
+    norm=math.hypot(vx,vy)
+    return point[0]+inward_offset*vx/norm,point[1]+inward_offset*vy/norm
 
 
 def primitives(a,p,pivot,units,gear=HIGH_GEAR,*,p1_reserve=False):
@@ -346,13 +353,21 @@ class Plant:
         elif self.public_settled_from is None:
             self.public_settled_from=now
 
+    def transit_goal(self):
+        target=self.points[self.leg]
+        if self.leg == 3 and self.fast_envelope is None:
+            return post_turn_target(target, obstacle(self.angle))
+        return target
+
     def public(self, *, sectors=True):
         row=self.row
         board=self.board
         x,y,yaw=self.xy
         points=self.points
         body=lambda p:turn2(p[0]-x,p[1]-y,-yaw)
-        goal=points[self.leg]
+        # The center of the nominal P4 disk has only ~57 mm post clearance.
+        # Use the inward part of the same disk for the unguided patrol.
+        goal=self.transit_goal()
         near=body(goal)
         following=body(points[min(4,self.leg+1)])
         self.patrol_heading=patrol_reference(points,self.leg,(x,y),math.radians(self.angle))
@@ -750,7 +765,8 @@ class Plant:
                         self.exiting=True
                         if not qualified:self.true_dwell=None
             elif xy<=.03:
-                self.leg+=1
+                if self.leg!=3 or self.fast_envelope or math.dist(self.xy[:2],self.transit_goal())<=.018:
+                    self.leg+=1
             if self.exiting:continue
             corner=(0<old_leg<4 and prior["corner_m"]>.25>=p["corner_m"] and abs(p["corner_rad"])>.25)
             event=stop_event(action,active_s,error_rad=yawerr,waypoint=self.leg!=old_leg,corner=corner,

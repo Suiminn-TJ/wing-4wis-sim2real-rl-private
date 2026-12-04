@@ -61,7 +61,7 @@ def _world(family, seed, difficulty, native):
     if native:
         from .native import NativeWing
 
-        return NativeWing(fixture, domain, seed, adaptive=True)
+        return NativeWing(fixture, domain, seed, adaptive=True, align_terminal=True)
     return nullcontext(PlanarWing(fixture, domain, seed))
 
 

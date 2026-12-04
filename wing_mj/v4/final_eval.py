@@ -85,7 +85,7 @@ class RunTelemetry:
                     onnx_p50_ms=i50, onnx_p95_ms=i95, decisions=len(self.decisions))
 
 
-def _wing(fixture, domain, seed, method, model, cache, telemetry):
+def _wing(fixture, domain, seed, method, model, cache, telemetry, *, center_terminal=True):
     adaptive = method == RL
     if method == "Mode-1-Only":
         policy = lambda plant, frame: CRUISE
@@ -93,8 +93,9 @@ def _wing(fixture, domain, seed, method, model, cache, telemetry):
     else:
         policy, planner = _controller("V4-RL" if adaptive else method, model, cache)
     initial = {"Mode-2-Only": 2, "B2": 5}.get(method, 1)
-    with NativeWing(fixture, domain, seed, shuffle=planner is not None, adaptive=adaptive,
-                    telemetry=telemetry, initial_mode=initial, align_terminal=adaptive) as plant:
+    fixed = method in ("Mode-1-Only", "Mode-1-Shuffle", "Mode-2-Only", "Mode-1-Direct", "B2")
+    with NativeWing(fixture, domain, seed, shuffle=planner is not None, adaptive=not fixed,
+                    telemetry=telemetry, initial_mode=initial, align_terminal=center_terminal) as plant:
         while plant.outcome == "live":
             began = perf_counter_ns()
             frame = plant.observe()
@@ -120,7 +121,7 @@ def _wing(fixture, domain, seed, method, model, cache, telemetry):
 
 
 def group(job):
-    output, training, family, seed, methods, conditions = job
+    output, training, family, seed, methods, conditions, center_terminal = job
     cache = {}
     if family == "D":
         from .compat_d import run_d, survey
@@ -136,10 +137,10 @@ def group(job):
                 file = output / (tag + ".json")
                 model = training / str(fit) / "actor.onnx"
                 identity = dict(family=family, seed=seed, condition=condition, method=method, fit_seed=fit,
-                                fixture=fixture.fingerprint, schema=1,
+                                fixture=fixture.fingerprint, schema=2,
                                 model_sha256=hashlib.sha256(model.read_bytes()).hexdigest() if fit else None)
-                if family != "D" and method == RL:
-                    identity["terminal_corridor_alignment"] = True
+                identity["terminal_corridor_alignment"] = center_terminal and family != "D"
+                identity["execution_protocol"] = "delayed-shield-v1"
                 if file.exists():
                     row = json.loads(file.read_text())
                     if any(row.get(k) != v for k, v in identity.items()):
@@ -150,9 +151,13 @@ def group(job):
                     if family == "D":
                         result, events = run_d(fixture, domain, seed, method, model, meter, output / "d-native" / tag)
                     else:
-                        result, events = _wing(fixture, domain, seed, method, model, cache, meter)
+                        result, events = _wing(fixture, domain, seed, method, model, cache, meter,
+                                               center_terminal=center_terminal)
                     row = identity | result | meter.summary(events) | dict(switch_events=events)
-                    if family in ("W4", "W5") and condition in ("nominal", "extreme") and method in (RL, "Mode-1-Shuffle"):
+                    comparison_trace = (family in ("W4", "W5") and condition in ("nominal", "extreme")
+                                        and method in (RL, "Mode-1-Shuffle"))
+                    wing_trace = family == "D" and method == RL and result["outcome"] == "success"
+                    if comparison_trace or wing_trace:
                         _csv(output / (tag + ".csv"), TRACE_COLUMNS, meter.tape)
                     _atomic_json(file, row)
                 outcomes.append(row["outcome"])
@@ -168,9 +173,13 @@ def main():
     parser.add_argument("--seeds", choices=HOLDOUT_SEEDS, type=int, nargs="+", default=HOLDOUT_SEEDS)
     parser.add_argument("--methods", choices=METHODS, nargs="+", default=METHODS)
     parser.add_argument("--conditions", choices=CONDITIONS, nargs="+", default=tuple(CONDITIONS))
+    parser.add_argument("--no-terminal-centering", action="store_true",
+                        help="paired W3 execution-layer ablation with identical actors")
     args = parser.parse_args()
+    if args.no_terminal_centering and args.scenes != ["W3"]:
+        parser.error("terminal-centering ablation is registered on W3")
     args.output.mkdir(parents=True, exist_ok=True)
-    jobs = [(args.output, args.training, family, seed, args.methods, batch)
+    jobs = [(args.output, args.training, family, seed, args.methods, batch, not args.no_terminal_centering)
             for seed in args.seeds for family in args.scenes
             for batch in ([(c,) for c in args.conditions] if family == "D" else [args.conditions])]
     with ProcessPoolExecutor(args.workers, mp_context=mp.get_context("spawn")) as pool:

@@ -14,18 +14,20 @@ import numpy as np
 from wing_mj.env import make_env
 from gate_b import plant as original_plant
 from gate_b.exam_stop import ExamInterrupted
+from gate_b.observations import frame as legacy_observation
 from gate_b.onboard_pose import patrol_reference
 from gate_b.plant import encode_body_velocity
 from gate_h16.units import HIGH_GEAR
-from gate_scene.geometry import TAG_YAW, entry, route
+from gate_scene.geometry import TAG_YAW, WingSurface, entry, route
 from tests.test_four_conditions import NativeTape, source_score
 from wing_mj.v3.evaluate import Controller, wing_reference
 from wing_mj.v3.route import Public, body, telemetry_row, wrap
 from .baselines import Mode1Shuffle
-from .control import action_mask
+from .abi import ChassisPolicyABI
+from .shield import scan_command
 from .evaluate import _onnx
 from .native import TIME_CAP
-from .observation import decoupling, observation, reference_error
+from .observation import decoupling, reference_error
 from .route import Fixture
 
 NATIVE_ACTIONS = np.array([0, 1, 5, 2, 6])
@@ -51,6 +53,31 @@ def survey():
 def _public(driver, p):
     return Public(np.asarray(driver.xy), np.asarray(p["twist"]), np.asarray(p["angles"]),
                   np.asarray(p["rpm"]), int(p["mode"]))
+
+
+def legacy_view(execution, public, receipt, history, elapsed):
+    """Present the fixed V2 comparators with their ABI derived from SE(2)."""
+    route = execution.route
+    k = execution.interval
+    current = route.knots[k+1]
+    following = route.knots[min(k+2,len(route.knots)-1)]
+    before = route.knots[1]
+
+    def local(p):
+        return body(p[:2]-public.pose[:2],public.pose[2]).tolist()
+
+    first = k == 0
+    turn = wrap(route.tangent[k+1]-route.tangent[k]) if not execution.terminal else 0.
+    frame = dict(receipt, phase=int(not first),
+                 p1=[*local(before),wrap(before[2]-public.pose[2]),*receipt["p1"][3:]],
+                 lookahead=[*local(current),*local(following)],
+                 heading_rad=wrap(current[2]-public.pose[2]),
+                 corner_rad=turn,corner_m=math.dist(public.pose[:2],current[:2]))
+    tail=np.zeros((3,16),dtype=np.float32)
+    if history:
+        tail[-len(history):]=history
+    return np.r_[legacy_observation(frame,max(0.,TIME_CAP-elapsed),TIME_CAP),tail.ravel()]
+
 
 
 class FinishedTape(NativeTape):
@@ -114,7 +141,9 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
     directory = Path(tempfile.mkdtemp(prefix="attempt-", dir=directory))
     mu, rpm, delay = domain
     hold = LOCKED.get(method)
-    history = deque(maxlen=6)
+    history = deque(maxlen=6 if method == RL else 3)
+    public_survey = WingSurface()
+    execution = ChassisPolicyABI(fixture.knots,fixture.deck,fixture.obstacles,center_terminal=False)
     static = Controller(method, None) if method in ("B3", "B4") else None
     actor = _onnx(model) if method == RL else None
     planner = Mode1Shuffle({}) if method == "Mode-1-Shuffle" else None
@@ -140,7 +169,7 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
             driver.sim.tick = tick_with_initial_mode
 
         with patch.object(original_plant, "reset_and_claim", claim_in_mode):
-            obs, _ = env.reset(seed=seed, options=dict(layout="parallel", fast_envelope=True,
+            env.reset(seed=seed, options=dict(layout="parallel", fast_envelope=True,
                                                       soft_switch=False, independent_exam=True))
         driver = env.driver
         initial = dict(time=env.start, generation=env.packet["generation"])
@@ -151,25 +180,44 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
         original_primitives = original_plant.primitives
 
         def mask():
-            available = original_mask()
-            if hold is None:
-                return available
-            restricted = np.zeros_like(available)
-            if available[hold]:
-                restricted[hold] = True
-            else:
-                restricted[6] = True
-            return restricted
+            public = _public(driver,env.packet["public"])
+            available = np.zeros(7,dtype=bool)
+            available[NATIVE_ACTIONS] = original_mask()[NATIVE_ACTIONS] & execution.mask(public)
+            available[6] = True
+            if hold is not None:
+                fixed = bool(available[hold])
+                available[:] = False
+                available[hold if fixed else 6] = True
+            return available
 
+        unguarded_dispatch = driver._dispatch
+
+        def guarded_dispatch(cmd, action):
+            if not cmd.get("safety_stop") and any(cmd[k] for k in ("forward","left","turn")):
+                p = driver.public(sectors=False)
+                request = original_plant.requested_motion(cmd,driver.units)
+                measured = p["twist"] if max(map(abs,p["rpm"]))>.5 else (0.,0.,0.)
+                prior = (*driver.xy,entry(driver.angle),driver.points[0])
+                pitch, roll = p["attitude"]
+                def surveyed_gap(q):
+                    return public_survey.clearance(q[0],q[1],q[2],driver.angle,roll,pitch)["min_m"]
+
+                limited = scan_command(driver.map,driver.row.t,driver.map_pose,request,measured,
+                                       cmd["pivot"],entry_prior=prior,surveyed_gap=surveyed_gap)
+                mode = cmd["mode"]
+                cmd = encode_body_velocity(driver.units,mode,cmd["pivot"],*map(float,limited),cmd["gear"])
+            return unguarded_dispatch(cmd,action)
+
+        driver._dispatch = guarded_dispatch
         env.physical_mask = mask
         planner_ns = 0
 
         def shuffled(action, state, pivot, units, **kwargs):
             nonlocal planner_ns
-            if action != 0 or driver.leg == 0:
+            if action != 0 or execution.interval == 0:
                 return original_primitives(action, state, pivot, units, **kwargs)
             began = perf_counter_ns()
-            command = planner(fixture, _public(driver, state), driver.leg)
+            command = planner(execution.route, _public(driver,state), execution.interval)
             planner_ns += perf_counter_ns() - began
             return encode_body_velocity(units, 1, (0, 0), *map(float, command), HIGH_GEAR)
 
@@ -179,15 +227,16 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
                     began = perf_counter_ns()
                     p = env.packet["public"]
                     before = _public(driver, p)
+                    execution.update(before)
                     allowed = env.action_masks()
                     if hold is not None:
                         action = hold if allowed[hold] else 6
                     elif static:
-                        action = static.choose(None, allowed, obs["actor"][:100])
+                        frame=legacy_view(execution,before,p,history,driver.row.t-env.start)
+                        action = static.choose(None, allowed, frame)
                     elif method == RL:
-                        leg = driver.leg
-                        frame = observation(fixture, before, leg, history)
-                        legal = action_mask(fixture, before, leg) & allowed[NATIVE_ACTIONS]
+                        frame = execution.actor(before,history)
+                        legal = allowed[NATIVE_ACTIONS]
                         if legal.any():
                             inference = perf_counter_ns()
                             option = actor(None, frame, legal=legal)
@@ -196,7 +245,7 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
                         else:
                             action = 6
                     else:
-                        desired = 1 if driver.leg == 4 else 0
+                        desired = 1 if execution.terminal else 0
                         action = desired if allowed[desired] else 6
                     decision_ns = perf_counter_ns() - began
                     planner_ns = 0
@@ -205,11 +254,11 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
                             raise RuntimeError("D attempted to bypass a physical movement mask")
                         env.physical_mask = lambda: np.array([False] * 6 + [True])
                     try:
-                        obs, _, _, _, info = env.step(action)
+                        _, _, _, _, info = env.step(action)
                     finally:
                         env.physical_mask = mask
                         meter.decisions.append(decision_ns + planner_ns)
-                    if method == RL:
+                    if method == RL or static is not None:
                         history.append(telemetry_row(before, _public(driver, env.packet["public"]), info["tau_s"]))
                 terminal = dict(info, true_p5_mm=env.packet["score"]["true_p5_mm"])
             except ExamInterrupted:

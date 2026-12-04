@@ -10,6 +10,7 @@ from .route import FLOOR, YAW_TOLERANCE, _ray_distance
 WIDTH = V3_WIDTH + 4 * (POINTS + 1) + 5
 ADVANCE_M = .035
 SPEED_LIMIT = .62
+TIME_COST = .40
 
 
 def advance_leg(fixture, pose, leg, *, tolerance=ADVANCE_M):
@@ -87,7 +88,7 @@ def reward(*, gap, distance, yaw, progress, duration, switches, outcome, stalled
     risk = min(1., max(0., (.080 - gap) / (.080 - FLOOR)))
     # Time is lower priority than a material error (50 mm or 3 degrees).
     fidelity = 2.4 * (distance / .050) ** 2 + 2.4 * (yaw / YAW_TOLERANCE) ** 2
-    reward_rate = -.20 - min(fidelity, 240.) - 38. * risk ** 2 - 2.4 * stalled
+    reward_rate = -TIME_COST - min(fidelity, 240.) - 38. * risk ** 2 - 2.4 * stalled
     terminal = {"success": 45., "timeout": -45., "dock_miss": -65., "protection": -350.,
                 "collision": -500., "off_wing": -500., "handover_fault": -350.}
     return 5. * progress + duration * reward_rate - .045 * switches + terminal.get(outcome, 0.)

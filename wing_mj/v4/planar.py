@@ -6,8 +6,9 @@ import math
 import numpy as np
 
 from wing_mj.v3.route import Public, body, telemetry_row, wrap
-from .control import CAPTURE_POS, CAPTURE_YAW, MODES, action_mask, integrate, legal_action, safe_twist, twist
-from .observation import advance_leg, observation, reference_error, reward
+from .abi import ChassisPolicyABI
+from .control import CAPTURE_POS, CAPTURE_YAW, HOLD, MODES, integrate
+from .observation import advance_leg, reference_error, reward
 from .route import POSITION_TOLERANCE
 
 DT = .046
@@ -21,7 +22,8 @@ class PlanarWing:
         self.rng = np.random.default_rng(seed)
         self.pose = fixture.knots[0] + self.rng.uniform(-1, 1, size=3) * [.006, .006, .010]
         self.mode = 1
-        self.leg = self.truth_leg = 0
+        self.truth_leg = 0
+        self.execution = ChassisPolicyABI(fixture.knots, fixture.deck, fixture.obstacles)
         self.velocity = np.zeros(3)
         self.angles = np.zeros(4)
         self.delay = round(domain[2] / 1000 / DT)
@@ -37,6 +39,10 @@ class PlanarWing:
     def current(self):
         return self.snapshots[0]
 
+    @property
+    def leg(self):
+        return self.execution.interval
+
     def _public(self):
         u, v, yaw = self.velocity
         wheel_u, wheel_v = u - yaw * WHEEL_Y, v + yaw * WHEEL_X
@@ -49,11 +55,11 @@ class PlanarWing:
         return Public(pose, self.velocity.copy(), self.angles.copy(), rpm, self.mode)
 
     def observe(self):
-        self.leg = advance_leg(self.fixture, self.current.pose, self.leg)
-        return observation(self.fixture, self.current, self.leg, self.history)
+        self.execution.update(self.current)
+        return self.execution.actor(self.current, self.history)
 
     def action_mask(self):
-        return action_mask(self.fixture, self.current, self.leg)
+        return self.execution.mask(self.current)
 
     def critic(self):
         return np.array([self.domain[0] / 2, self.domain[1] / 75, self.domain[2] / 500, self.gap], dtype=np.float32)
@@ -62,7 +68,7 @@ class PlanarWing:
         fixture, old = self.fixture, self.current
         start = self.elapsed
         station = fixture.project(self.pose, self.truth_leg)
-        action = legal_action(self.action_mask(), action)
+        action = self.execution.authorize(self.current, action)
         selected = MODES[action] or self.mode
         switches = int(selected != self.mode)
         steering_time = 0 if not switches else .21 + (12.5 / self.domain[1]) + self.delay * DT
@@ -71,18 +77,22 @@ class PlanarWing:
         for tick in range(handover_ticks + 10):
             leg = self.leg
             requested = np.zeros(3)
-            if tick >= handover_ticks and self.action_mask()[action]:
+            allowed = action != HOLD and self.execution.authorize(self.current, action, hold_if_masked=True) == action
+            if tick >= handover_ticks and allowed:
                 self.mode = selected
-                requested = safe_twist(fixture, self.current, twist(fixture, self.current, leg, action),
-                                       self.domain[2] / 1000)
+                requested = self.execution.command(self.current, action,
+                                                   observed_s=max(0.,self.elapsed-self.delay*DT),
+                                                   now=self.elapsed)
             self.commands.append(requested)
             command = self.commands.popleft()
+            if not allowed:
+                command = np.zeros(3)
             limit = np.array([1.75, 1.45, 3.5]) * min(1., self.domain[0] / .6) * DT
             self.velocity += np.clip(command - self.velocity, -limit, limit)
             self.pose = integrate(self.pose, self.velocity, DT)
             self.elapsed += DT
             self.snapshots.append(self._public())
-            self.leg = advance_leg(fixture, self.current.pose, self.leg)
+            self.execution.update(self.current)
             self.truth_leg = advance_leg(fixture, self.pose, self.truth_leg, tolerance=POSITION_TOLERANCE)
             self.gap = fixture.clearance(self.pose)
             self.minimum = min(self.minimum, self.gap)
