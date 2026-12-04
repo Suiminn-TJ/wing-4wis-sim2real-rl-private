@@ -43,6 +43,16 @@ def post_turn_target(point, post, inward_offset=.026):
     return point[0]+inward_offset*vx/norm,point[1]+inward_offset*vy/norm
 
 
+def post_tracking_position(navigation, wheels, point, post):
+    """Take the less favorable public clearance along the post normal."""
+    ux,uy=point[0]-post[0],point[1]-post[1]
+    scale=math.hypot(ux,uy)
+    ux,uy=ux/scale,uy/scale
+    radial=(wheels[0]-navigation[0])*ux+(wheels[1]-navigation[1])*uy
+    radial=min(0.,radial)
+    return navigation[0]+radial*ux,navigation[1]+radial*uy
+
+
 def primitives(a,p,pivot,units,gear=HIGH_GEAR,*,p1_reserve=False):
     """All speeds at the selected reference point. Convert once into calibrated Mode-Switch & Handover FSM stick units."""
     phase=p["phase"]
@@ -359,10 +369,16 @@ class Plant:
             return post_turn_target(target, obstacle(self.angle))
         return target
 
+    def patrol_position(self):
+        if self.leg == 3 and self.fast_envelope is None:
+            return post_tracking_position(self.xy,self.map_pose,self.points[3],obstacle(self.angle))
+        return self.xy[:2]
+
     def public(self, *, sectors=True):
         row=self.row
         board=self.board
-        x,y,yaw=self.xy
+        x,y=self.patrol_position()
+        yaw=self.xy[2]
         points=self.points
         body=lambda p:turn2(p[0]-x,p[1]-y,-yaw)
         # The center of the nominal P4 disk has only ~57 mm post clearance.
@@ -737,7 +753,8 @@ class Plant:
                     break
                 continue
             gx,gy=self.points[self.leg]
-            xy=math.hypot(self.nav.x-gx,self.nav.y-gy)
+            tracking=self.patrol_position()
+            xy=math.dist(tracking,(gx,gy))
             yawgoal=TAG_YAW if self.leg==0 else self.patrol_heading
             yawerr=wrap(yawgoal-self.nav.yaw)
             if self.leg in (0,4):
@@ -765,7 +782,7 @@ class Plant:
                         self.exiting=True
                         if not qualified:self.true_dwell=None
             elif xy<=.03:
-                if self.leg!=3 or self.fast_envelope or math.dist(self.xy[:2],self.transit_goal())<=.018:
+                if self.leg!=3 or self.fast_envelope or math.dist(tracking,self.transit_goal())<=.018:
                     self.leg+=1
             if self.exiting:continue
             corner=(0<old_leg<4 and prior["corner_m"]>.25>=p["corner_m"] and abs(p["corner_rad"])>.25)

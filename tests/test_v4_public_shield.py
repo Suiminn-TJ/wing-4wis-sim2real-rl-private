@@ -90,3 +90,21 @@ def test_scan_survey_cannot_authorize_a_measured_hazard():
     blocked=scan_command(grid,1.,(0.,0.,0.),request,(0.,0.,0.),(0,0),
                          surveyed_gap=lambda _pose:.70)
     assert not blocked.any()
+
+
+def test_p4_public_pose_disagreement_keeps_the_less_favorable_radial_estimate():
+    from wing_mj.h16_bridge import LocalSession
+    from gate_b.plant import post_tracking_position, post_turn_target
+    from gate_scene.geometry import obstacle, route
+    import math
+
+    p4,post=route(-30)[3],obstacle(-30)
+    nav=(-37.252948,-92.463349)
+    wheel=(-37.221890,-92.518814)
+    corrected=post_tracking_position(nav,wheel,p4,post)
+    outward=np.array(p4)-post[:2]
+    tangent=outward[::-1]*[-1,1]
+    np.testing.assert_allclose((np.array(corrected)-nav)@tangent,0.,atol=1.e-10)
+    np.testing.assert_allclose((np.array(corrected)-wheel)@outward,0.,atol=1.e-10)
+    goal=post_turn_target(p4,post)
+    assert math.dist(nav,goal)<.018 and math.dist(corrected,goal)>.018
