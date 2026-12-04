@@ -95,6 +95,8 @@ def measured(raw, ppo_raw):
             if (r.get("execution_protocol") != protocol or
                     r.get("terminal_corridor_alignment") != (family != "D")):
                 raise ValueError(f"missing shared execution protocol receipt: {key}")
+            if family != "D" and method == "Mode-1-Shuffle" and r.get("bounded_steering_arcs") is not True:
+                raise ValueError(f"missing reversible steering-arc receipt: {key}")
             if (not math.isclose(r["elapsed_s"] * 1e3, r["examiner_steps"], abs_tol=1e-7)
                     or r["examiner_steps"] <= 0 or r["max_corner_step_m"] > .003
                     or len(r["switch_events"]) != r["switches"]):
@@ -303,7 +305,7 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
         "- 确认的 5↔3 往返在同一路段 1.8 s 内发生、净航向变化小于 5° 且路线推进量小于 70 mm 时，计作无效换模。舵角跳变使用冻结 SDK 同拍原始分配结果，超差时长使用原始关节坐标中实测值与下发参考之差。",
         "- 延迟在同一 WSL 主机的并行原生评测进程内测量，先计算单次试验的 P50/P95，再求跨试验均值。"
         "决策时间包括特征组装、决策和本周期调用的揉库规划与跟踪。ONNX 列只统计实际推理调用。",
-        "- W1–W5 的正常转向命令采用 0.46 m 最小规划半径。D 保留原生动作接口。固定策略遇到无可用运动选项时零速保持。",
+        "- W1–W5 的正常转向命令采用 0.46 m 最小规划半径。常规跟踪不可行时，策略可给出满足半径限制的可逆转向弧，弧段和普通速度请求都经过同一制动扫掠。D 保留原生动作执行接口。固定策略遇到无可用运动选项时零速保持。",
         "- 图 6 的解耦折线在原地旋转路段留空，因为该路段没有平移切线。背景色对应 V4-RL 的实际确认模态。",
         "",
         "使用同一 MuJoCo 环境复现训练与评测。D 路线的独立核验复用仓库的 V2 测试依赖。",
@@ -370,6 +372,8 @@ def centering_ablation(rows, raw):
             if (any(trial[k]!=row[k] for k in paired) or
                     trial.get("terminal_corridor_alignment") is not False):
                 raise ValueError("mismatched W3 centering toggle: "+key)
+            if method == "Mode-1-Shuffle" and trial.get("bounded_steering_arcs") is not True:
+                raise ValueError("missing reversible steering-arc ablation receipt: "+key)
             if abs(trial["elapsed_s"]*1000-trial["examiner_steps"])>1.e-7:
                 raise ValueError("incomplete W3 ablation native scoring: "+key)
             disabled.append(trial)

@@ -143,6 +143,8 @@ def group(job):
                                 model_sha256=hashlib.sha256(model.read_bytes()).hexdigest() if fit else None)
                 identity["terminal_corridor_alignment"] = center_terminal and family != "D"
                 identity["execution_protocol"] = EXECUTION_D if family == "D" else EXECUTION_W
+                if family != "D" and method == "Mode-1-Shuffle":
+                    identity["bounded_steering_arcs"] = True
                 if file.exists():
                     row = json.loads(file.read_text())
                     if any(row.get(k) != v for k, v in identity.items()):

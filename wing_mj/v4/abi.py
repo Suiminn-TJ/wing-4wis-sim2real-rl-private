@@ -4,7 +4,7 @@ import numpy as np
 
 from wing_mj.v3.route import body, wrap
 
-from .control import CRUISE, HOLD, OMNI, action_mask, legal_action, terminal_corridor, twist
+from .control import CRUISE, HOLD, OMNI, TURN_RADIUS, action_mask, legal_action, terminal_corridor, twist
 from .observation import ADVANCE_M, advance_leg, observation
 from .route import Fixture
 from .shield import PredictiveShield, SensorReceipt
@@ -57,13 +57,27 @@ class ChassisPolicyABI:
     def mask(self, public):
         return action_mask(self.route, public, self.interval, corridor_margin=self.terminal_margin)
 
-    def authorize(self, public, action, *, hold_if_masked=False):
+    def authorize(self, public, action, *, hold_if_masked=False, planned_cruise=False):
         mask = self.mask(public)
         if self.centering and mask[OMNI]:
             return OMNI
+        if (action == CRUISE and planned_cruise and public.valid
+                and np.isfinite(np.r_[public.pose,public.twist,public.angles,public.rpm]).all()
+                and self.clearance(public.pose) >= self.shield.gap):
+            return CRUISE
         if hold_if_masked and not mask[action]:
             return HOLD
         return legal_action(mask, action)
+
+    def bound_maneuver(self, command):
+        # Mode 1 can follow a reversible steering arc when direct reference
+        # tracking is geometrically unavailable. The caller still owes the
+        # same stopping sweep as every other velocity source.
+        vx,vy,yaw = command
+        if not np.isfinite(command).all() or abs(vy)>1.e-8:
+            return np.zeros(3)
+        limit = abs(vx)/TURN_RADIUS
+        return np.array((vx,0.,np.clip(yaw,-limit,limit)))
 
     @staticmethod
     def _inside(point, edges):
@@ -86,7 +100,7 @@ class ChassisPolicyABI:
         if action == HOLD or not public.valid or not np.isfinite(public.pose).all():
             return np.zeros(3)
         if maneuver is not None and action == CRUISE and not self.centering:
-            desired = maneuver(route, public, self.interval)
+            desired = self.bound_maneuver(maneuver(route, public, self.interval))
         else:
             desired = twist(route, public, self.interval, action, corridor_margin=self.terminal_margin)
         gap = self.clearance(public.pose) if gap_m is None else gap_m

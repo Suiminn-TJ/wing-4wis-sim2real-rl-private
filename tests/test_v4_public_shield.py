@@ -117,3 +117,20 @@ def test_p4_public_pose_disagreement_keeps_the_less_favorable_radial_estimate():
     corrected=post_tracking_position(nav,wheel,p4,post)
     assert math.dist(corrected,p4)>.030
     assert math.dist(corrected,goal)<.017
+
+
+def test_shared_shield_can_accept_a_certified_reverse_arc_instead_of_direct_tracking():
+    from wing_mj.v4.control import HOLD, TURN_RADIUS
+
+    scene=heldout_fixture("W4",HOLDOUT_SEEDS[0])
+    abi=ChassisPolicyABI(scene.knots,scene.deck,scene.obstacles)
+    abi.update(public(scene.knots[1]))
+    sample=public(scene.knots[1])
+    assert abi.authorize(sample,CRUISE,hold_if_masked=True)==HOLD
+    assert abi.authorize(sample,CRUISE,hold_if_masked=True,planned_cruise=True)==CRUISE
+    reverse=abi.command(sample,CRUISE,observed_s=.9,now=1.,
+                        maneuver=lambda *_: np.array([-.09,0.,.60]))
+    assert reverse[0]<0. and abs(reverse[2])<=abs(reverse[0])/TURN_RADIUS+1.e-8
+    lateral=abi.command(sample,CRUISE,observed_s=.9,now=1.,
+                        maneuver=lambda *_: np.array([0.,.09,0.]))
+    assert not lateral.any()

@@ -219,7 +219,9 @@ class NativeWing:
             raise ValueError("illegal action or ended V4 episode")
         old, started, events = self.current, self.elapsed, len(self.events)
         station = self.fixture.project(self.last_pose, self.truth_leg)
-        action = self.execution.authorize(self.current, action, hold_if_masked=not self.adaptive)
+        planned_cruise = planner is not None
+        action = self.execution.authorize(self.current, action, hold_if_masked=not self.adaptive,
+                                          planned_cruise=planned_cruise)
         selected = MODES[action] or self.mode
         active = 0
         total_reward = 0.
@@ -234,11 +236,12 @@ class NativeWing:
             command = encode_body_velocity(self.units, selected, (0, 0), *map(float, guarded), HIGH_GEAR)
             self.commands.append(command)
             applied = self.commands.popleft()
-            still_authorized = self.execution.authorize(public, action, hold_if_masked=True) == action
+            still_authorized = self.execution.authorize(public, action, hold_if_masked=True,
+                                                        planned_cruise=planned_cruise) == action
             active_axes = any(applied[axis] for axis in ("forward", "left", "turn"))
             applied_option = MODES.index(applied["mode"])
             stale_motion = (active_axes or applied["mode"] != self.mode) and self.execution.authorize(
-                public, applied_option, hold_if_masked=True) != applied_option
+                public, applied_option, hold_if_masked=True, planned_cruise=planned_cruise) != applied_option
             if not still_authorized or stale_motion:
                 self.interlock_blocks += 1
                 applied = encode_body_velocity(self.units, self.mode, (0, 0), 0., 0., 0., HIGH_GEAR)
