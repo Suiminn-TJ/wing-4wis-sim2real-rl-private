@@ -209,14 +209,12 @@ def scores(absolute):
 def examples(rows):
     def pick(family):
         choices = {(r["condition"], r["seed"], r["method"], r["fit_seed"]): r for r in rows if r["family"] == family}
-        pairs = [(choices[c, s, "Mode-1-Shuffle", 0], choices[c, s, RL, k])
-                 for c in ("extreme", "nominal") if family == "W4" or c == "nominal"
-                 for s in HOLDOUT_SEEDS for k in FIT_SEEDS]
-        both = [p for p in pairs if p[0]["finish"] and p[1]["finish"]]
-        finished = [p for p in pairs if p[1]["finish"]]
-        if not finished:
-            raise ValueError(f"no RL finish in registered {family} figure conditions")
-        return (both or finished)[0]
+        condition = "extreme" if family == "W4" else "nominal"
+        for seed,fit in product(HOLDOUT_SEEDS,FIT_SEEDS):
+            learned=choices[condition,seed,RL,fit]
+            if learned["finish"]:
+                return choices[condition,seed,"Mode-1-Shuffle",0],learned
+        raise ValueError(f"no RL finish in registered {family} figure conditions")
     return {family: pick(family) for family in ("W4", "W5")}
 
 
@@ -340,7 +338,8 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
           f"[ONNX]({rel(assets / ('actor-' + str(r['seed']) + '.onnx'))}) |" for r in training),
         "",
         " · ".join(f"[{label}]({rel(assets / name)})" for label, name in [
-            ("逐次实测", "episodes.csv"), ("场景×工况", "cohorts.csv"), ("指标区间", "estimates.csv"),
+            ("逐次实测", "episodes.csv"), ("W3 居中逐场配对", "centering-cases.csv"),
+            ("场景×工况", "cohorts.csv"), ("指标区间", "estimates.csv"),
             ("配对效应与置信区间", "paired-effects.csv"), ("逐次确认换模", "switch-events.jsonl"),
             ("回归与 SDK", "verification.json"), ("训练与留出隔离", "split-audit.json"), ("评测协议", "protocol.json"), ("文件散列", "sha256.csv")]), "",
     ]
@@ -361,7 +360,7 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
 
 
 def centering_ablation(rows, raw):
-    summary=[]
+    summary, pairs = [], []
     for method in METHODS:
         enabled=[r for r in rows if r["family"]=="W3" and r["method"]==method]
         disabled=[]
@@ -377,6 +376,12 @@ def centering_ablation(rows, raw):
             if abs(trial["elapsed_s"]*1000-trial["examiner_steps"])>1.e-7:
                 raise ValueError("incomplete W3 ablation native scoring: "+key)
             disabled.append(trial)
+            pairs.append(dict(method=method,seed=row["seed"],fit_seed=row["fit_seed"],condition=row["condition"],
+                              outcome_on=row["outcome"],outcome_off=trial["outcome"],
+                              elapsed_on_s=row["elapsed_s"],elapsed_off_s=trial["elapsed_s"],
+                              minimum_on_m=row["min_clearance_m"],minimum_off_m=trial["min_clearance_m"],
+                              collisions_off=trial["collisions"],off_wing_off=trial["off_wing"],
+                              examiner_steps_off=trial["examiner_steps"]))
         finish_on=sum(r["finish"] for r in enabled)
         finish_off=sum(r["outcome"]=="success" for r in disabled)
         time_on=estimate(np.array([r["capped_s"] for r in enabled]),"iqm")
@@ -386,7 +391,7 @@ def centering_ablation(rows, raw):
                             minimum_off_m=min(r["min_clearance_m"] for r in disabled),
                             collisions_off=sum(r["collisions"] for r in disabled),
                             falls_off=sum(r["off_wing"] for r in disabled)))
-    return summary
+    return summary, pairs
 
 
 def publish(args):
@@ -395,8 +400,9 @@ def publish(args):
     args.assets.mkdir(parents=True, exist_ok=True)
     args.figures.mkdir(parents=True, exist_ok=True)
     rows = measured(args.raw, args.ppo_raw)
-    ablation = centering_ablation(rows,args.centering_off)
+    ablation, center_pairs = centering_ablation(rows,args.centering_off)
     save_csv(args.assets / "centering-ablation.csv",ablation)
+    save_csv(args.assets / "centering-cases.csv",center_pairs)
     absolute, effects = [], []
     for scope, family in [("W1–W5", FAMILIES), ("D", ("D",)), ("All", SCENES), *((f, (f,)) for f in FAMILIES)]:
         est, eff = bootstrap(rows, family, scope)
