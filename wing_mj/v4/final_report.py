@@ -13,7 +13,7 @@ import warnings
 
 import numpy as np
 
-from .final_eval import METHODS, RL, SCENES
+from .final_eval import EXECUTION_D, EXECUTION_W, METHODS, RL, SCENES
 from .native import TIME_CAP
 from .route import CONDITIONS, FAMILIES, FIT_SEEDS, FLOOR, HOLDOUT_SEEDS, heldout_fixture
 
@@ -91,7 +91,8 @@ def measured(raw, ppo_raw):
             expected = (family, domain, seed, method, fit, fixture.fingerprint, 2)
             if tuple(r[k] for k in ("family", "condition", "seed", "method", "fit_seed", "fixture", "schema")) != expected:
                 raise ValueError(f"unregistered benchmark case {key}")
-            if (r.get("execution_protocol") != "delayed-shield-v1" or
+            protocol = EXECUTION_D if family == "D" else EXECUTION_W
+            if (r.get("execution_protocol") != protocol or
                     r.get("terminal_corridor_alignment") != (family != "D")):
                 raise ValueError(f"missing shared execution protocol receipt: {key}")
             if (not math.isclose(r["elapsed_s"] * 1e3, r["examiner_steps"], abs_tol=1e-7)

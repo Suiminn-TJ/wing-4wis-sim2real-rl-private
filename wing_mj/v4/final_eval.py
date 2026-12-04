@@ -22,6 +22,8 @@ from .route import CONDITIONS, FAMILIES, FIT_SEEDS, HOLDOUT_SEEDS, heldout_fixtu
 METHODS = ("Mode-1-Only", "Mode-1-Shuffle", "Mode-2-Only", "B2",
            "Mode-1-Direct", "B3", "B4", "V4-RL (PPO)")
 RL = METHODS[-1]
+EXECUTION_D = "delayed-shield-d-abi-v1"
+EXECUTION_W = "delayed-shield-v1"
 SCENES = FAMILIES + ("D",)
 TRACE_COLUMNS = ("time_s", "duration_s", "x_m", "y_m", "yaw_rad", "confirmed_mode", "leg",
                  "station_m", "cross_track_m", "heading_error_rad", "clearance_m",
@@ -140,7 +142,7 @@ def group(job):
                                 fixture=fixture.fingerprint, schema=2,
                                 model_sha256=hashlib.sha256(model.read_bytes()).hexdigest() if fit else None)
                 identity["terminal_corridor_alignment"] = center_terminal and family != "D"
-                identity["execution_protocol"] = "delayed-shield-v1"
+                identity["execution_protocol"] = EXECUTION_D if family == "D" else EXECUTION_W
                 if file.exists():
                     row = json.loads(file.read_text())
                     if any(row.get(k) != v for k, v in identity.items()):

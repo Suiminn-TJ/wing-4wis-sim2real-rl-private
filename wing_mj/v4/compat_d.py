@@ -18,7 +18,7 @@ from gate_b.observations import frame as legacy_observation
 from gate_b.onboard_pose import patrol_reference
 from gate_b.plant import encode_body_velocity
 from gate_h16.units import HIGH_GEAR
-from gate_scene.geometry import TAG_YAW, WingSurface, entry, route
+from gate_scene.geometry import TAG_YAW, WingSurface, entry, obstacle, route
 from tests.test_four_conditions import NativeTape, source_score
 from wing_mj.v3.evaluate import Controller, wing_reference
 from wing_mj.v3.route import Public, body, telemetry_row, wrap
@@ -47,7 +47,11 @@ def survey():
     strip = np.vstack((sides[0][0] + .45 * (sides[0][0] - sides[0][1]) /
                        np.linalg.norm(sides[0][0] - sides[0][1]), sides[0], sides[1][::-1]))
     deck = np.stack((strip, np.roll(strip, -1, axis=0)), axis=1)
-    return Fixture("D", 0, np.column_stack((position, np.unwrap(yaw))), deck, ())
+    x,y,radius,_ = obstacle(-30)
+    azimuth = np.arange(24) * math.tau / 24
+    post = np.array((x,y)) + radius / math.cos(math.pi / 24) * np.column_stack(
+        (np.cos(azimuth),np.sin(azimuth)))
+    return Fixture("D", 0, np.column_stack((position, np.unwrap(yaw))), deck, (post,))
 
 
 def _public(driver, p):
@@ -176,13 +180,15 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
         tape = FinishedTape(env.start, driver.row.pose, seed, initial["generation"],
                             meter=meter, fixture=fixture, driver=driver)
         driver.scorer_tape = tape
-        original_mask = env.physical_mask
         original_primitives = original_plant.primitives
 
         def mask():
             public = _public(driver,env.packet["public"])
             available = np.zeros(7,dtype=bool)
-            available[NATIVE_ACTIONS] = original_mask()[NATIVE_ACTIONS] & execution.mask(public)
+            # Closed-loop Gate B still handles signed P1/P5 dwell and the
+            # actuator interface. Its route-specific option flags are not
+            # inputs to the policy mask.
+            available[NATIVE_ACTIONS] = execution.mask(public)
             available[6] = True
             if hold is not None:
                 fixed = bool(available[hold])
