@@ -13,6 +13,7 @@ import warnings
 
 import numpy as np
 
+from .control import narrow_turn_exits
 from .final_eval import EXECUTION_D, EXECUTION_W, METHODS, RL, SCENES
 from .native import TIME_CAP
 from .route import CONDITIONS, FAMILIES, FIT_SEEDS, FLOOR, HOLDOUT_SEEDS, heldout_fixture
@@ -85,6 +86,7 @@ def measured(raw, ppo_raw):
     rows = []
     for family, domain, seed, method in product(SCENES, CONDITIONS, HOLDOUT_SEEDS, METHODS):
         fixture = survey() if family == "D" else heldout_fixture(family, seed)
+        turn_exits = {} if family == "D" else narrow_turn_exits(fixture)
         for fit in FIT_SEEDS if method == RL else (0,):
             key = tag(family, seed, domain, method, fit)
             path = (ppo_raw if method == RL else raw) / (key + ".json")
@@ -98,6 +100,8 @@ def measured(raw, ppo_raw):
                 raise ValueError(f"missing shared execution protocol receipt: {key}")
             if family != "D" and narrow_entry(fixture) and r.get("refined_braking_sweep") is not True:
                 raise ValueError(f"missing refined sweep receipt: {key}")
+            if turn_exits and r.get("shared_turn_exit_centering") is not True:
+                raise ValueError(f"missing shared turn-exit centering receipt: {key}")
             if family != "D" and method == "Mode-1-Shuffle" and r.get("bounded_steering_arcs") is not True:
                 raise ValueError(f"missing reversible steering-arc receipt: {key}")
             if (not math.isclose(r["elapsed_s"] * 1e3, r["examiner_steps"], abs_tol=1e-7)
@@ -107,7 +111,8 @@ def measured(raw, ppo_raw):
             fixed_mode = FIXED_MODES.get(method)
             allowed = {fixed_mode} if fixed_mode else {1,2} if method == "Mode-1-Direct" else {1,2,3,5}
             for event in r["switch_events"]:
-                assisted = family != "D" and event["after"] == 5 and event["leg"] == len(fixture.deltas)-1
+                assisted = family != "D" and event["after"] == 5 and (
+                    event["leg"] == len(fixture.deltas)-1 or event["leg"] in turn_exits)
                 if event["after"] not in allowed and not assisted:
                     raise ValueError(f"run left its assigned mode outside shared terminal assistance: {key}")
             finish = r["outcome"] == "success"
@@ -251,7 +256,8 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
               "加固以 170d458 的发布结果为对照。重训使用提前 6 mm 的有条件换模触发，"
               "将时间代价从 0.20 提到 0.40 每秒，并在训练中加入公开预测制动。"
               "留出评测发现窄入口的扫掠插值余量会造成静止死锁，终验按入口几何提高制动扫掠采样精度。"
-              "三套权重和留出夹具均沿用预登记配置。", "",
+              "窄走廊紧接原地转向时，共享执行层还负责在离开转向区前调整横向与航向余差。"
+              "这段居中计入公共执行层。三套权重和留出夹具均沿用预登记配置。", "",
               "| 维度代表指标 | V4-RL (PPO) | 显著领先 | 区间跨零或触零 | 显著落后 |",
               "| --- | ---: | --- | --- | --- |"]
     for dim, metric in zip(modes, PRIMARY, strict=True):
@@ -462,6 +468,8 @@ def publish(args):
                                                      surveyed_centerline_limit_m=.100,
                                                      max_reference_alignment_deg=5.,
                                                      forward_preview_m=.069),
+                    after_rotation_alignment=dict(centerline_limit_m=.080,
+                                                  applies_to="all eight strategies on matching nonterminal intervals"),
                     rollout_budgets=dict(demos_per_level=55, ppo_waves=8,
                                          ppo_runs_per_wave=25, native_runs_per_wave=15))
     (args.assets / "protocol.json").write_text(json.dumps(protocol, indent=2) + "\n", encoding="utf-8")

@@ -48,7 +48,7 @@ class SensorReceipt:
 
 class PredictiveShield:
     def __init__(self, clearance, *, gap=GAP, command_delay_s=MAX_LINK_S,
-                 observation_delay_s=MAX_LINK_S, decel_mps2=DECEL_MPS2, narrow_start=False):
+                 observation_delay_s=MAX_LINK_S, decel_mps2=DECEL_MPS2, refine_close=False):
         if not all(map(math.isfinite,(gap,command_delay_s,observation_delay_s,decel_mps2))):
             raise ValueError("invalid shield configuration")
         if gap < .050 or min(command_delay_s,observation_delay_s) < 0 or decel_mps2 <= 0:
@@ -58,7 +58,7 @@ class PredictiveShield:
         self.command_delay_s = command_delay_s
         self.observation_delay_s = observation_delay_s
         self.mu_hat = min(.28, decel_mps2 / GRAVITY)
-        self.narrow_start = narrow_start
+        self.refine_close = refine_close
 
     def _profile(self, pose, twist, reaction_s):
         from .control import integrate
@@ -73,8 +73,8 @@ class PredictiveShield:
         rotation = reaction_s + w / ANGULAR_DECEL
         duration = max(translation, rotation)
         # Keep the continuous-sweep padding, but refine it when the
-        # surveyed entry cannot reliably absorb the ordinary sample span.
-        precise = self.narrow_start and self.clearance(pose) < self.gap + .015
+        # surveyed entry or turn exit cannot absorb the ordinary sample span.
+        precise = self.refine_close and self.clearance(pose) < self.gap + .015
         step = NARROW_SWEEP_STEP_M if precise else ORDINARY_SWEEP_STEP_M
         count = max(1, math.ceil(duration * span / step))
         dt = duration / count

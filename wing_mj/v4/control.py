@@ -33,15 +33,26 @@ def integrate(pose, command, duration):
     return np.r_[pose[:2] + body(delta, -pose[2]), wrap(pose[2] + angle)]
 
 
+def aligned_corridor(fixture, interval, limit):
+    """Return surveyed centerline clearance for an aligned, constrained interval."""
+    if not fixture.travel[interval]:
+        return None
+    start,end = fixture.knots[interval:interval+2]
+    if max(abs(wrap(p[2]-fixture.tangent[interval])) for p in (start,end))>math.radians(5):
+        return None
+    margin = min(fixture.clearance(p) for p in np.linspace(start,end,9))
+    return margin if margin<limit else None
+
+
 def terminal_corridor(fixture):
-    """Return surveyed centerline clearance for a tight, straight terminal run."""
-    if not fixture.travel[-1]:
-        return None
-    start, end = fixture.knots[-2:]
-    if max(abs(wrap(p[2] - fixture.tangent[-1])) for p in (start, end)) > math.radians(5):
-        return None
-    margin = min(fixture.clearance(p) for p in np.linspace(start, end, 9))
-    return margin if margin < .100 else None
+    return aligned_corridor(fixture,len(fixture.travel)-1,.100)
+
+
+def narrow_turn_exits(fixture):
+    # After a rotation the navigator may carry small lateral/yaw residue into
+    # a new forward corridor. Settle both while still inside the turn pocket.
+    return {i:margin for i in range(1,len(fixture.travel)-1) if not fixture.travel[i-1]
+            if (margin:=aligned_corridor(fixture,i,.080)) is not None}
 
 
 def action_mask(fixture, public, leg, *, corridor_margin=None):
@@ -56,7 +67,7 @@ def action_mask(fixture, public, leg, *, corridor_margin=None):
     terminal = leg == len(fixture.deltas) - 1
     if terminal and position <= CAPTURE_POS and yaw_error <= CAPTURE_YAW:
         return hold
-    if terminal and corridor_margin is not None:
+    if corridor_margin is not None:
         return np.array([False, False, True, False, False])
 
     if fixture.travel[leg] == 0:
@@ -96,7 +107,7 @@ def twist(fixture, public, leg, action, *, corridor_margin=None):
     yaw = float(wrap(goal[2] - pose[2]))
     if action == HOLD or (terminal and distance <= capture and abs(yaw) <= CAPTURE_YAW):
         return np.zeros(3)
-    if terminal and action == OMNI and corridor_margin is not None:
+    if action == OMNI and corridor_margin is not None:
         heading = fixture.tangent[leg]
         along, lateral = body(gap, heading)
         alignment = np.clip(.4 * (corridor_margin - ENVELOPE_GAP), .004, .010)

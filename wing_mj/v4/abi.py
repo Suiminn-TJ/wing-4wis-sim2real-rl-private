@@ -4,7 +4,7 @@ import numpy as np
 
 from wing_mj.v3.route import body, wrap
 
-from .control import CRUISE, HOLD, OMNI, TURN_RADIUS, action_mask, legal_action, terminal_corridor, twist
+from .control import CRUISE, HOLD, OMNI, TURN_RADIUS, action_mask, legal_action, narrow_turn_exits, terminal_corridor, twist
 from .observation import ADVANCE_M, advance_leg, observation
 from .route import Fixture
 from .shield import PredictiveShield, SensorReceipt, narrow_entry
@@ -30,15 +30,21 @@ class ChassisPolicyABI:
         self.route = Fixture("", 0, knots, edges, polygons)
         self.interval = 0
         self.terminal_margin = terminal_corridor(self.route) if center_terminal else None
-        self.shield = PredictiveShield(self.clearance, narrow_start=narrow_entry(self.route))
+        self.turn_exit_margins = narrow_turn_exits(self.route)
+        self.shield = PredictiveShield(self.clearance,
+                                       refine_close=narrow_entry(self.route) or bool(self.turn_exit_margins))
 
     @property
     def terminal(self):
         return self.interval == len(self.route.deltas) - 1
 
     @property
+    def centering_margin(self):
+        return self.terminal_margin if self.terminal else self.turn_exit_margins.get(self.interval)
+
+    @property
     def centering(self):
-        return self.terminal and self.terminal_margin is not None
+        return self.centering_margin is not None
 
     def update(self, public):
         if public.valid and np.isfinite(public.pose).all():
@@ -55,7 +61,7 @@ class ChassisPolicyABI:
         return observation(self.route, public, self.interval, history)
 
     def mask(self, public):
-        return action_mask(self.route, public, self.interval, corridor_margin=self.terminal_margin)
+        return action_mask(self.route, public, self.interval, corridor_margin=self.centering_margin)
 
     def authorize(self, public, action, *, hold_if_masked=False, planned_cruise=False):
         mask = self.mask(public)
@@ -102,7 +108,7 @@ class ChassisPolicyABI:
         if maneuver is not None and action == CRUISE and not self.centering:
             desired = self.bound_maneuver(maneuver(route, public, self.interval))
         else:
-            desired = twist(route, public, self.interval, action, corridor_margin=self.terminal_margin)
+            desired = twist(route, public, self.interval, action, corridor_margin=self.centering_margin)
         gap = self.clearance(public.pose) if gap_m is None else gap_m
         return self.limit_twist(public, desired, observed_s=observed_s, now=now, gap_m=gap)
 

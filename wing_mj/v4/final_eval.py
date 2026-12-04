@@ -14,7 +14,7 @@ import numpy as np
 from gate_b.native import AllocationRejected, allocate
 from gate_b.safety import SteeringSafety
 from wing_mj.v3.route import wrap
-from .control import CRUISE
+from .control import CRUISE, narrow_turn_exits
 from .evaluate import _atomic_json, _controller, _csv
 from .native import NativeWing
 from .route import CONDITIONS, FAMILIES, FIT_SEEDS, HOLDOUT_SEEDS, heldout_fixture
@@ -146,6 +146,8 @@ def group(job):
                 identity["execution_protocol"] = EXECUTION_D if family == "D" else EXECUTION_W
                 if family != "D" and narrow_entry(fixture):
                     identity["refined_braking_sweep"] = True
+                if family != "D" and narrow_turn_exits(fixture):
+                    identity["shared_turn_exit_centering"] = True
                 if family != "D" and method == "Mode-1-Shuffle":
                     identity["bounded_steering_arcs"] = True
                 if file.exists():

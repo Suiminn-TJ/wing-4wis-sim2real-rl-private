@@ -165,7 +165,7 @@ def test_narrow_entry_refines_clearance_sweep_without_lowering_clearance():
     deck=np.array([[-.5,-.276],[2.,-.276],[2.,.276],[-.5,.276]])
     edges=np.stack((deck,np.roll(deck,-1,axis=0)),axis=1)
     abi=ChassisPolicyABI([(0.,0.,0.),(1.4,0.,0.)],edges)
-    assert abi.shield.narrow_start
+    assert abi.shield.refine_close
     ordinary=PredictiveShield(abi.clearance)
     q=np.array([0.,0.,0.])
     u=np.array([.13,0.,0.])
@@ -175,3 +175,19 @@ def test_narrow_entry_refines_clearance_sweep_without_lowering_clearance():
     assert max(pad for _,pad in refined)<.0004
     assert abi.shield.gap==ordinary.gap==.069
     assert abi.shield.limit(public(q),u,SensorReceipt(.90,1.,.071))[0]>.10
+
+
+
+def test_narrow_rotation_exit_is_aligned_through_shared_execution():
+    from wing_mj.v4.control import SPIN,narrow_turn_exits
+
+    fixture=heldout_fixture("W4",HOLDOUT_SEEDS[-1])
+    (exit_interval,margin),=narrow_turn_exits(fixture).items()
+    assert not fixture.travel[exit_interval-1]
+    abi=ChassisPolicyABI(fixture.knots,fixture.deck,fixture.obstacles,center_terminal=False)
+    for pose in fixture.knots[:exit_interval+1]:
+        abi.update(public(pose))
+    p=public(fixture.knots[exit_interval])
+    assert not abi.terminal and abi.centering_margin==pytest.approx(margin)
+    for option in (CRUISE,CRAB,OMNI,SPIN):
+        assert abi.authorize(p,option,hold_if_masked=True)==OMNI
