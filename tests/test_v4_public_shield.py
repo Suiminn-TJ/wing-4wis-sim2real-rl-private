@@ -108,3 +108,12 @@ def test_p4_public_pose_disagreement_keeps_the_less_favorable_radial_estimate():
     np.testing.assert_allclose((np.array(corrected)-wheel)@outward,0.,atol=1.e-10)
     goal=post_turn_target(p4,post)
     assert math.dist(nav,goal)<.018 and math.dist(corrected,goal)>.018
+
+
+    # The other recorded failure was safely outside the original disk but
+    # inside the new control deadband. Both steering and capture use that target.
+    nav=(-37.279183,-92.466549)
+    wheel=(-37.247734,-92.522600)
+    corrected=post_tracking_position(nav,wheel,p4,post)
+    assert math.dist(corrected,p4)>.030
+    assert math.dist(corrected,goal)<.017

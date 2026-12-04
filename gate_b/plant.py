@@ -781,9 +781,14 @@ class Plant:
                     else:
                         self.exiting=True
                         if not qualified:self.true_dwell=None
-            elif xy<=.03:
-                if self.leg!=3 or self.fast_envelope or math.dist(tracking,self.transit_goal())<=.018:
+            elif self.leg == 3 and self.fast_envelope is None:
+                # Use the same capture center as the public controller. A
+                # second disk centered on P4 can strand a robot in the Mode 5
+                # deadband on the safe side of the support post.
+                if math.dist(tracking,self.transit_goal())<=.018:
                     self.leg+=1
+            elif xy<=.03:
+                self.leg+=1
             if self.exiting:continue
             corner=(0<old_leg<4 and prior["corner_m"]>.25>=p["corner_m"] and abs(p["corner_rad"])>.25)
             event=stop_event(action,active_s,error_rad=yawerr,waypoint=self.leg!=old_leg,corner=corner,
