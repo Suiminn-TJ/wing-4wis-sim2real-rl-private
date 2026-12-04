@@ -24,6 +24,10 @@ MODE_COLORS = {1: "#579ce4", 2: "#58d4a7", 3: "#f6af61", 5: "#b799ef"}
 TEXT = "#edf3fa"
 SUBTEXT = "#a8bbcb"
 BACKGROUND = "#101a26"
+WING_SCENE_FILTER = (
+    "[0:v]split[base][panel];[panel]crop=1920:820:0:104,"
+    "eq=gamma=1.6:contrast=1.09:saturation=1.18[lit];[base][lit]overlay=0:104"
+)
 
 
 @lru_cache(maxsize=12)
@@ -165,8 +169,9 @@ def render_video(target, paths, titles, fixture, *, preview_seconds=None):
     rate=min(7_000_000,int(13_500_000*8/duration))
     codec=ffmpeg_binary()
     temporary=target.with_name(target.stem+".partial.mp4")
+    filter_args = [] if fixture is None else ["-filter_complex",WING_SCENE_FILTER]
     args=[codec,"-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","1920x1080","-r",str(FPS),
-          "-i","-","-an","-c:v","libx264","-preset","fast","-b:v",str(rate),"-maxrate",str(rate),
+          "-i","-",*filter_args,"-an","-c:v","libx264","-preset","fast","-b:v",str(rate),"-maxrate",str(rate),
           "-bufsize",str(rate*2),"-pix_fmt","yuv420p","-movflags","+faststart",str(temporary)]
     try:
         with subprocess.Popen(args,stdin=subprocess.PIPE) as encoder, ExitStack() as stack:
@@ -181,16 +186,22 @@ def render_video(target, paths, titles, fixture, *, preview_seconds=None):
                 camera.distance=max(3.3,1.55*np.linalg.norm(np.ptp(path,axis=0)))
             else:
                 camera.distance=3.6
+            stopped_panels = {}
             for frame in range(frames):
                 t=frame/FPS
                 image=Image.new("RGB",SIZE,BACKGROUND)
                 for i,run in enumerate(runs):
                     xyz,rpy,sample,reversals,phase=run.sample(min(t,run.end))
-                    if fixture is None:
-                        camera.lookat[:]=xyz
-                    request_pose(mj,model,data,xyz,rpy)
-                    renderer.update_scene(data,camera=camera)
-                    image.paste(Image.fromarray(renderer.render()),(i*width,104))
+                    panel = stopped_panels.get(i)
+                    if panel is None:
+                        if fixture is None:
+                            camera.lookat[:]=xyz
+                        request_pose(mj,model,data,xyz,rpy)
+                        renderer.update_scene(data,camera=camera)
+                        panel = Image.fromarray(renderer.render())
+                        if t>=run.end:
+                            stopped_panels[i] = panel
+                    image.paste(panel,(i*width,104))
                     hud(ImageDraw.Draw(image),i*width,width,titles[i],sample,reversals,phase,min(t,run.end),
                         t>=run.end,run.record["outcome"],run.end)
                 pen=ImageDraw.Draw(image)
@@ -220,7 +231,11 @@ def embed_preview(root, gif):
     open_tag="<!-- v4-demo-preview -->"
     close_tag="<!-- /v4-demo-preview -->"
     content=readme.read_text(encoding="utf-8") if readme.exists() else "# WingModeRL\n"
+    folder = gif.parent.relative_to(root).as_posix()
     preview=(f"{open_tag}\n![机翼巡检仿真预览]({gif.relative_to(root).as_posix()})\n\n"
+             f"[W4 极端工况分屏]({folder}/demo_w4_side_by_side.mp4) · "
+             f"[W5 侧方泊车分屏]({folder}/demo_w5_parallel_dock.mp4) · "
+             f"[原生 3D 机翼巡检]({folder}/demo_wing_3d_sim2sim.mp4) · "
              f"[V4 基准与验收](docs/v4_final_benchmark.md)\n{close_tag}\n")
     if open_tag in content and close_tag in content:
         start=content.index(open_tag)
