@@ -23,7 +23,7 @@ from .shield import narrow_entry
 METHODS = ("Mode-1-Only", "Mode-1-Shuffle", "Mode-2-Only", "B2",
            "Mode-1-Direct", "B3", "B4", "V4-RL (PPO)")
 RL = METHODS[-1]
-EXECUTION_D = "delayed-shield-d-abi-v1"
+EXECUTION_D = "delayed-shield-d-abi-v2"
 EXECUTION_W = "delayed-shield-v1"
 SCENES = FAMILIES + ("D",)
 TRACE_COLUMNS = ("time_s", "duration_s", "x_m", "y_m", "yaw_rad", "confirmed_mode", "leg",

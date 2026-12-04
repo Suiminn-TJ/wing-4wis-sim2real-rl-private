@@ -91,6 +91,14 @@ def test_scan_survey_cannot_authorize_a_measured_hazard():
                          surveyed_gap=lambda _pose:.70)
     assert not blocked.any()
 
+    grid.obstacle=0
+    gate=(.031,0.,0.)
+    surveyed=lambda _pose:.061
+    np.testing.assert_allclose(scan_command(grid,1.,(0.,0.,0.),gate,(0.,0.,0.),(0,0),
+                                            surveyed_gap=surveyed),gate)
+    assert not scan_command(grid,1.,(0.,0.,0.),gate,(0.,0.,0.),(0,0),
+                            surveyed_gap=surveyed,allow_probe=False).any()
+
 
 def test_p4_public_pose_disagreement_keeps_the_less_favorable_radial_estimate():
     from wing_mj.h16_bridge import LocalSession

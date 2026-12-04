@@ -297,6 +297,8 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
     d_nonfinishes = Counter(r["outcome"] for r in d_learned if not r["finish"])
     lines += ["", "D 使用原生倾斜机翼、P1/P5 交权裁判及原始 1 ms 监护。八个策略都通过 SE(2) 几何掩码，选项由同一原路线执行器执行。"
               "D 单独成层，以保留原路线的传感和交权约束。"
+              "开发复测中有一次支撑柱附近的公开扫描仍有缺口，盲探速度虽仅约 26 mm/s，仍触发了原生 53 mm 预停。"
+              "终验对两套公开位姿均检查支撑柱膨胀包络，进入该包络时要求扫描或勘测提供完整制动见证。"
               f"V4-RL 有 {d_nonfinishes['early_finish']} 次提前交权和 {d_nonfinishes['timeout']} 次超时。"
               "提前交权表示原裁判在交权时未同时确认 P1、终点真实位姿驻留和执行器回中。", "",
               "## 图表与协议", ""]

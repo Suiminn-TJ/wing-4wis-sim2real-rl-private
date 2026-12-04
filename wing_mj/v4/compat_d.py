@@ -24,7 +24,7 @@ from wing_mj.v3.evaluate import Controller, wing_reference
 from wing_mj.v3.route import Public, body, telemetry_row, wrap
 from .baselines import Mode1Shuffle
 from .abi import ChassisPolicyABI
-from .shield import scan_command
+from .shield import outside_surveyed_obstacle, scan_command
 from .evaluate import _onnx
 from .native import TIME_CAP
 from .observation import decoupling, reference_error
@@ -147,6 +147,7 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
     hold = LOCKED.get(method)
     history = deque(maxlen=6 if method == RL else 3)
     public_survey = WingSurface()
+    post = obstacle(-30)
     execution = ChassisPolicyABI(fixture.knots,fixture.deck,fixture.obstacles,center_terminal=False)
     static = Controller(method, None) if method in ("B3", "B4") else None
     actor = _onnx(model) if method == RL else None
@@ -208,8 +209,13 @@ def run_d(fixture, domain, seed, method, model, meter, directory):
                 def surveyed_gap(q):
                     return public_survey.clearance(q[0],q[1],q[2],driver.angle,roll,pitch)["min_m"]
 
+                # A fresh partial sweep can explore open deck slowly. Near the
+                # surveyed column, either public pose estimate can veto an
+                # unsupported probe; measured motion still gets a full sweep.
+                allow_probe = all(outside_surveyed_obstacle(pose,post) for pose in (driver.xy,driver.map_pose))
                 limited = scan_command(driver.map,driver.row.t,driver.map_pose,request,measured,
-                                       cmd["pivot"],entry_prior=prior,surveyed_gap=surveyed_gap)
+                                       cmd["pivot"],entry_prior=prior,surveyed_gap=surveyed_gap,
+                                       allow_probe=allow_probe)
                 mode = cmd["mode"]
                 cmd = encode_body_velocity(driver.units,mode,cmd["pivot"],*map(float,limited),cmd["gear"])
             return unguarded_dispatch(cmd,action)

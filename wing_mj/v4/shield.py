@@ -131,7 +131,13 @@ class PredictiveShield:
         return np.zeros(3)
 
 
-def scan_command(grid, now, pose, requested, measured, pivot, *, entry_prior=None, surveyed_gap=None):
+def outside_surveyed_obstacle(pose, obstacle):
+    """A partially observed probe needs room for the inflated chassis."""
+    return math.dist(pose[:2],obstacle[:2]) > FOOTPRINT_RADIUS + obstacle[2] + GAP + .025
+
+
+def scan_command(grid, now, pose, requested, measured, pivot, *, entry_prior=None, surveyed_gap=None,
+                 allow_probe=True):
     """Conservative stopping sweep on a dated public wing scan grid."""
     from gate_b.motion_guard import partial_witness
     from .control import integrate
@@ -174,7 +180,7 @@ def scan_command(grid, now, pose, requested, measured, pivot, *, entry_prior=Non
             if all(surveyed_gap(integrate(pose,scaled,j/count))>=GAP+.025+.5*rim/count
                    for j in range(count+1)):
                 return True
-        return speed<=.060 and omega<=.10
+        return allow_probe and speed<=.060 and omega<=.10
 
     if not observable(measured,(0,0)):
         return no_motion
