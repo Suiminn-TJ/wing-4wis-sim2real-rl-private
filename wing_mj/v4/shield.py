@@ -15,6 +15,13 @@ MAX_PUBLIC_AGE_S = .200
 # Use an effective bound below the model friction floor and actuator limit.
 DECEL_MPS2 = .85
 ANGULAR_DECEL = .85
+ORDINARY_SWEEP_STEP_M = .010
+NARROW_SWEEP_STEP_M = .00075
+ENTRY_RESERVE_M = .080
+
+
+def narrow_entry(route):
+    return route.clearance(route.knots[0]) < ENTRY_RESERVE_M
 
 
 def braking_distance(speed, latency, mu_hat):
@@ -41,7 +48,7 @@ class SensorReceipt:
 
 class PredictiveShield:
     def __init__(self, clearance, *, gap=GAP, command_delay_s=MAX_LINK_S,
-                 observation_delay_s=MAX_LINK_S, decel_mps2=DECEL_MPS2):
+                 observation_delay_s=MAX_LINK_S, decel_mps2=DECEL_MPS2, narrow_start=False):
         if not all(map(math.isfinite,(gap,command_delay_s,observation_delay_s,decel_mps2))):
             raise ValueError("invalid shield configuration")
         if gap < .050 or min(command_delay_s,observation_delay_s) < 0 or decel_mps2 <= 0:
@@ -51,6 +58,7 @@ class PredictiveShield:
         self.command_delay_s = command_delay_s
         self.observation_delay_s = observation_delay_s
         self.mu_hat = min(.28, decel_mps2 / GRAVITY)
+        self.narrow_start = narrow_start
 
     def _profile(self, pose, twist, reaction_s):
         from .control import integrate
@@ -64,7 +72,11 @@ class PredictiveShield:
         translation = reaction_s + speed / decel
         rotation = reaction_s + w / ANGULAR_DECEL
         duration = max(translation, rotation)
-        count = max(1, math.ceil(duration * span / .010))
+        # Keep the continuous-sweep padding, but refine it when the
+        # surveyed entry cannot reliably absorb the ordinary sample span.
+        precise = self.narrow_start and self.clearance(pose) < self.gap + .015
+        step = NARROW_SWEEP_STEP_M if precise else ORDINARY_SWEEP_STEP_M
+        count = max(1, math.ceil(duration * span / step))
         dt = duration / count
         cushion = .5 * dt * span
         for i in range(count):

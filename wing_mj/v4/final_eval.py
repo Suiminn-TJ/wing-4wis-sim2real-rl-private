@@ -18,6 +18,7 @@ from .control import CRUISE
 from .evaluate import _atomic_json, _controller, _csv
 from .native import NativeWing
 from .route import CONDITIONS, FAMILIES, FIT_SEEDS, HOLDOUT_SEEDS, heldout_fixture
+from .shield import narrow_entry
 
 METHODS = ("Mode-1-Only", "Mode-1-Shuffle", "Mode-2-Only", "B2",
            "Mode-1-Direct", "B3", "B4", "V4-RL (PPO)")
@@ -143,6 +144,8 @@ def group(job):
                                 model_sha256=hashlib.sha256(model.read_bytes()).hexdigest() if fit else None)
                 identity["terminal_corridor_alignment"] = center_terminal and family != "D"
                 identity["execution_protocol"] = EXECUTION_D if family == "D" else EXECUTION_W
+                if family != "D" and narrow_entry(fixture):
+                    identity["refined_braking_sweep"] = True
                 if family != "D" and method == "Mode-1-Shuffle":
                     identity["bounded_steering_arcs"] = True
                 if file.exists():

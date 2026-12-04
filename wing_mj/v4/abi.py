@@ -7,7 +7,7 @@ from wing_mj.v3.route import body, wrap
 from .control import CRUISE, HOLD, OMNI, TURN_RADIUS, action_mask, legal_action, terminal_corridor, twist
 from .observation import ADVANCE_M, advance_leg, observation
 from .route import Fixture
-from .shield import PredictiveShield, SensorReceipt
+from .shield import PredictiveShield, SensorReceipt, narrow_entry
 
 
 class ChassisPolicyABI:
@@ -30,7 +30,7 @@ class ChassisPolicyABI:
         self.route = Fixture("", 0, knots, edges, polygons)
         self.interval = 0
         self.terminal_margin = terminal_corridor(self.route) if center_terminal else None
-        self.shield = PredictiveShield(self.clearance)
+        self.shield = PredictiveShield(self.clearance, narrow_start=narrow_entry(self.route))
 
     @property
     def terminal(self):

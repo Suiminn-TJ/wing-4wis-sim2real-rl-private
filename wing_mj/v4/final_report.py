@@ -16,6 +16,7 @@ import numpy as np
 from .final_eval import EXECUTION_D, EXECUTION_W, METHODS, RL, SCENES
 from .native import TIME_CAP
 from .route import CONDITIONS, FAMILIES, FIT_SEEDS, FLOOR, HOLDOUT_SEEDS, heldout_fixture
+from .shield import narrow_entry
 
 N_BOOT = 10_000
 BOOT_SEED = 2026120405
@@ -95,6 +96,8 @@ def measured(raw, ppo_raw):
             if (r.get("execution_protocol") != protocol or
                     r.get("terminal_corridor_alignment") != (family != "D")):
                 raise ValueError(f"missing shared execution protocol receipt: {key}")
+            if family != "D" and narrow_entry(fixture) and r.get("refined_braking_sweep") is not True:
+                raise ValueError(f"missing refined sweep receipt: {key}")
             if family != "D" and method == "Mode-1-Shuffle" and r.get("bounded_steering_arcs") is not True:
                 raise ValueError(f"missing reversible steering-arc receipt: {key}")
             if (not math.isclose(r["elapsed_s"] * 1e3, r["examiner_steps"], abs_tol=1e-7)
@@ -246,7 +249,9 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
               f"360/360 完赛、69 mm 和零无效换模联合门槛"
               f"{'通过' if len(learned)==360 and all(r['finish'] and r['min_clearance_m']>=.069 and not r['ineffective_switches'] for r in learned) else '未通过'}。", "",
               "加固以 170d458 的发布结果为对照。重训使用提前 6 mm 的有条件换模触发，"
-              "将时间代价从 0.20 提到 0.40 每秒，并在训练和验收中加入同一公开预测制动逻辑。", "",
+              "将时间代价从 0.20 提到 0.40 每秒，并在训练中加入公开预测制动。"
+              "留出评测发现窄入口的扫掠插值余量会造成静止死锁，终验按入口几何提高制动扫掠采样精度。"
+              "三套权重和留出夹具均沿用预登记配置。", "",
               "| 维度代表指标 | V4-RL (PPO) | 显著领先 | 区间跨零或触零 | 显著落后 |",
               "| --- | ---: | --- | --- | --- |"]
     for dim, metric in zip(modes, PRIMARY, strict=True):
@@ -448,7 +453,9 @@ def publish(args):
                     telemetry_period_ms=20, floor_m=FLOOR, capped_s=TIME_CAP,
                     execution_protocol=dict(native=EXECUTION_W,surveyed_wing=EXECUTION_D),
                     shield=dict(clearance_m=.069, inbound_budget_ms=80, outbound_budget_ms=80,
-                                max_public_age_ms=200, effective_decel_mps2=.85),
+                                max_public_age_ms=200, effective_decel_mps2=.85,
+                                ordinary_sweep_step_m=.010, narrow_sweep_step_m=.00075,
+                                narrow_entry_reserve_m=.080),
                     bootstrap_replicates=N_BOOT, bootstrap_seed=BOOT_SEED,
                     locked_reward=dict(time_cost_per_s=.40, stall_cost_per_s=2.4, stall_grace_s=.75),
                     terminal_corridor_alignment=dict(applies_to="all eight strategies on W1–W5",
