@@ -56,17 +56,36 @@
   "telemetry_period_ms": 20,
   "floor_m": 0.05,
   "capped_s": 135.0,
+  "execution_protocol": {
+    "native": "delayed-shield-v1",
+    "surveyed_wing": "delayed-shield-d-abi-v2"
+  },
+  "shield": {
+    "clearance_m": 0.069,
+    "inbound_budget_ms": 80,
+    "outbound_budget_ms": 80,
+    "max_public_age_ms": 200,
+    "effective_decel_mps2": 0.85,
+    "ordinary_sweep_step_m": 0.01,
+    "narrow_sweep_step_m": 0.00075,
+    "narrow_entry_reserve_m": 0.08
+  },
   "bootstrap_replicates": 10000,
   "bootstrap_seed": 2026120405,
   "locked_reward": {
+    "time_cost_per_s": 0.4,
     "stall_cost_per_s": 2.4,
     "stall_grace_s": 0.75
   },
   "terminal_corridor_alignment": {
-    "applies_to": "deployed PPO on W1\u2013W5",
+    "applies_to": "all eight strategies on W1\u2013W5",
     "surveyed_centerline_limit_m": 0.1,
     "max_reference_alignment_deg": 5.0,
     "forward_preview_m": 0.069
+  },
+  "after_rotation_alignment": {
+    "centerline_limit_m": 0.08,
+    "applies_to": "all eight strategies on matching nonterminal intervals"
   },
   "rollout_budgets": {
     "demos_per_level": 55,

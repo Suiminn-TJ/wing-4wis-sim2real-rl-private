@@ -2,8 +2,8 @@
   "v2_passed": 82,
   "v2_formal": 75,
   "v2_extra": 7,
-  "v2_head": "d2060daa17cb28504f2a3e949ffeacff319dff31",
-  "v2_pytest_sha256": "544e46ba2200b00622a13a33b9a4a561fcd9ab47d8950aea10fc049892304bb8",
+  "v2_head": "787c0a509e20b206165b5524fea1f2dad499021f",
+  "v2_pytest_sha256": "15cddf76f69454642c0b5d41cbb6867428e7340786c8ebba56cd62343d933ea5",
   "v2_route_gate": {
     "complete": true,
     "all_safe": true,
@@ -11,11 +11,11 @@
     "required_finishes": 6,
     "passed": true
   },
-  "v2_extra_sha256": "f706d7064b8ab8c7cfec384870fa848396ca62df31f13a7415ef8347430f49ea",
+  "v2_extra_sha256": "98f87c2bf162899217915edca0f3855a1fe2ff57c86a700098359f95ce1a50bd",
   "v3_passed": 8,
-  "v3_pytest_sha256": "8754f08c55cb2a17a37fb1b80c6df3d51a5f27ae8fcbfd3fa5f00ff2eb455710",
+  "v3_pytest_sha256": "b0da16625766cf34e77f0d8cd498ebd6200637c6309f5f209d3b62572229aed9",
   "v4_passed": 20,
-  "v4_pytest_sha256": "ca8c924cd00552e8a9d5cf6a808605e0d9501417cb593686f0301af54aa8dbeb",
+  "v4_pytest_sha256": "ddad3734bff987d0dc092301e0b256d908c371d0ebdad0b3a47566b9142a7ff3",
   "sdk_verified": 40,
   "sdk_lock_sha256": "116a6b7e04b168b3e61bc6ceface91921bacd2d7d5986e407a4e553e07457db5",
   "archive_revisions": {
@@ -24,27 +24,63 @@
     "4a23efd": "4a23efde6d9ec05387a94fbcc3e6df6ce2cb6300",
     "a1a6c4f": "a1a6c4fdb5076d6445c143472214988aafbf4807"
   },
+  "v4_hardening_passed": 10,
+  "v4_hardening_sha256": "9760273e9e00c82a9d721b4dd78068101ae38f299f8d0f67b49ce41eec340867",
   "v2_gazebo_nominal_rechecks": [
     {
-      "reason": "exam_interrupted",
-      "elapsed_s": 73.551,
-      "min_clearance_m": 0.05295785233610381,
+      "reason": "success",
+      "elapsed_s": 90.74,
+      "min_clearance_m": 0.11788034701999317,
       "observed_hits": 0,
-      "result_sha256": "f3cb0e6c4eba7de183b5e56e0b455a1c1be79a1e43c93b11d46547bab59da67e"
-    },
-    {
-      "reason": "exam_interrupted",
-      "elapsed_s": 73.692,
-      "min_clearance_m": 0.05293153875648282,
-      "observed_hits": 0,
-      "result_sha256": "df8e2c1ef0434187e5c87f9a1ce681ed12bd1420956fcc541ec8284680cab15e"
+      "result_sha256": "8355e161045c1f442bb8055c7eb05a782e4421ca3fb3259c23f1a0a2165fbbc2",
+      "case_id": "3391750b8a7244dda1a34770433b8c7f",
+      "native_steps": 90740,
+      "plant_source_sha256": "cf1721d36c12051982789535e88b65afe9f562d8287549502f1f97c271bf5f6c",
+      "both_native_dwells_qualified": true
     },
     {
       "reason": "success",
-      "elapsed_s": 92.08,
-      "min_clearance_m": 0.07082559166155042,
+      "elapsed_s": 91.53999999999999,
+      "min_clearance_m": 0.15820422645493537,
       "observed_hits": 0,
-      "result_sha256": "6854cf2fbd1d467a31e2ff9c21b1591a4e2234a2aeb9f243b087690db50c5c54"
+      "result_sha256": "d596c4f11acd1c91d2ca4e91f310bb7656d49b4a4ba38bcecb09c2e49e7a4853",
+      "case_id": "52efc9555ff7435bb33bb066636460a7",
+      "native_steps": 91540,
+      "plant_source_sha256": "cf1721d36c12051982789535e88b65afe9f562d8287549502f1f97c271bf5f6c",
+      "both_native_dwells_qualified": true
+    },
+    {
+      "reason": "success",
+      "elapsed_s": 92.32000000000001,
+      "min_clearance_m": 0.09602987243844266,
+      "observed_hits": 0,
+      "result_sha256": "046ea4112512a772fdc1d59ce395a7dab7b8b23765fe8c8795d882a9f97de195",
+      "case_id": "7a567ed7abb04dbb9c8772bd3e39fd58",
+      "native_steps": 92320,
+      "plant_source_sha256": "cf1721d36c12051982789535e88b65afe9f562d8287549502f1f97c271bf5f6c",
+      "both_native_dwells_qualified": true
+    },
+    {
+      "reason": "success",
+      "elapsed_s": 92.11999999999999,
+      "min_clearance_m": 0.16014447803403342,
+      "observed_hits": 0,
+      "result_sha256": "20f0e96b97e91d5c8fe5c7a0b7b2f6dca66b037d7e6623e304399ad40ee9c00e",
+      "case_id": "98674dc50115466daf1a8a5cba67ab48",
+      "native_steps": 92120,
+      "plant_source_sha256": "cf1721d36c12051982789535e88b65afe9f562d8287549502f1f97c271bf5f6c",
+      "both_native_dwells_qualified": true
+    },
+    {
+      "reason": "success",
+      "elapsed_s": 92.7,
+      "min_clearance_m": 0.12822115147739302,
+      "observed_hits": 0,
+      "result_sha256": "c96319b889cf26b53aba4170e1a5cdcfc5964830e7fc16c582c75eda1e2ef3e4",
+      "case_id": "d1b73090db52496fbfac3bf93271480c",
+      "native_steps": 92700,
+      "plant_source_sha256": "cf1721d36c12051982789535e88b65afe9f562d8287549502f1f97c271bf5f6c",
+      "both_native_dwells_qualified": true
     }
   ]
 }

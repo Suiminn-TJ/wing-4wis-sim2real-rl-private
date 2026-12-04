@@ -1,14 +1,14 @@
 {
   "seed": 41002,
   "sft": {
-    "transitions": 1694,
+    "transitions": 1684,
     "examples": [
       {
         "level": 0,
         "family": "W1",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 49.031042780967205,
+        "cutoff_return": 38.93930322376141,
         "all_family_outcomes": {
           "success": 55
         }
@@ -18,7 +18,7 @@
         "family": "W2",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 55.11696462624706,
+        "cutoff_return": 51.97056462624706,
         "all_family_outcomes": {
           "success": 55
         }
@@ -28,7 +28,7 @@
         "family": "W3",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 59.03971977850071,
+        "cutoff_return": 54.39325374173745,
         "all_family_outcomes": {
           "success": 55
         }
@@ -38,7 +38,7 @@
         "family": "W4",
         "successful_episodes": 16,
         "top_quartile_kept": 4,
-        "cutoff_return": 55.74348576714553,
+        "cutoff_return": 48.28131696793842,
         "all_family_outcomes": {
           "success": 55
         }
@@ -48,7 +48,7 @@
         "family": "W5",
         "successful_episodes": 15,
         "top_quartile_kept": 4,
-        "cutoff_return": 54.471603073109534,
+        "cutoff_return": 52.377349285236264,
         "all_family_outcomes": {
           "success": 55
         }
@@ -58,7 +58,7 @@
         "family": "W1",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 51.01998310910119,
+        "cutoff_return": 43.27798941553051,
         "all_family_outcomes": {
           "success": 55
         }
@@ -68,7 +68,7 @@
         "family": "W2",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 55.33095646278117,
+        "cutoff_return": 52.19281410912614,
         "all_family_outcomes": {
           "success": 55
         }
@@ -78,7 +78,7 @@
         "family": "W3",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 58.51741703861726,
+        "cutoff_return": 53.34379871933744,
         "all_family_outcomes": {
           "success": 55
         }
@@ -88,7 +88,7 @@
         "family": "W4",
         "successful_episodes": 16,
         "top_quartile_kept": 4,
-        "cutoff_return": 57.59854473193911,
+        "cutoff_return": 47.222219311883975,
         "all_family_outcomes": {
           "success": 55
         }
@@ -98,7 +98,7 @@
         "family": "W5",
         "successful_episodes": 15,
         "top_quartile_kept": 4,
-        "cutoff_return": 55.33375428992311,
+        "cutoff_return": 53.2261849089061,
         "all_family_outcomes": {
           "success": 55
         }
@@ -108,7 +108,7 @@
         "family": "W1",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 49.47973110565106,
+        "cutoff_return": 40.405068720418754,
         "all_family_outcomes": {
           "success": 54,
           "timeout": 1
@@ -119,7 +119,7 @@
         "family": "W2",
         "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 55.36174130052707,
+        "cutoff_return": 51.32251747589499,
         "all_family_outcomes": {
           "success": 54,
           "timeout": 1
@@ -128,9 +128,9 @@
       {
         "level": 2,
         "family": "W3",
-        "successful_episodes": 7,
+        "successful_episodes": 8,
         "top_quartile_kept": 2,
-        "cutoff_return": 58.897265691354,
+        "cutoff_return": 56.44242493764797,
         "all_family_outcomes": {
           "success": 54,
           "timeout": 1
@@ -139,9 +139,9 @@
       {
         "level": 2,
         "family": "W4",
-        "successful_episodes": 16,
+        "successful_episodes": 15,
         "top_quartile_kept": 4,
-        "cutoff_return": 60.057944376739314,
+        "cutoff_return": 48.07126178453517,
         "all_family_outcomes": {
           "success": 54,
           "timeout": 1
@@ -152,20 +152,20 @@
         "family": "W5",
         "successful_episodes": 15,
         "top_quartile_kept": 4,
-        "cutoff_return": 55.37816790754551,
+        "cutoff_return": 53.55846524636814,
         "all_family_outcomes": {
           "success": 54,
           "timeout": 1
         }
       }
     ],
-    "fit_accuracy": 0.9982290267944336,
+    "fit_accuracy": 0.9976246953010559,
     "class_counts": [
-      833,
-      400,
-      199,
-      203,
-      59
+      778,
+      394,
+      253,
+      204,
+      55
     ]
   },
   "warmups": [
@@ -174,13 +174,13 @@
       "outcomes": {
         "success": 10
       },
-      "transitions": 424,
-      "minimum_gap_m": 0.15845476831082372,
-      "confirmed_switches": 64,
-      "sum_return": 484.6219043570274,
+      "transitions": 420,
+      "minimum_gap_m": 0.1514195594035347,
+      "confirmed_switches": 63,
+      "sum_return": 474.58565018164416,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 378.65606689453125,
+        "loss": 373.4005126953125,
         "kl": 0.0,
         "beta": 0.0,
         "aux_samples": 0,
@@ -192,13 +192,13 @@
       "outcomes": {
         "success": 10
       },
-      "transitions": 394,
-      "minimum_gap_m": 0.11346004543819277,
-      "confirmed_switches": 58,
-      "sum_return": 535.2194773503,
+      "transitions": 384,
+      "minimum_gap_m": 0.10295298386345496,
+      "confirmed_switches": 65,
+      "sum_return": 486.38659740681203,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 396.74188232421875,
+        "loss": 360.4051208496094,
         "kl": 0.0,
         "beta": 0.0,
         "aux_samples": 0,
@@ -208,16 +208,15 @@
     {
       "episodes": 10,
       "outcomes": {
-        "success": 9,
-        "timeout": 1
+        "success": 10
       },
-      "transitions": 459,
-      "minimum_gap_m": 0.06545142614958682,
-      "confirmed_switches": 60,
-      "sum_return": 66.1639288641583,
+      "transitions": 491,
+      "minimum_gap_m": 0.0703657043646071,
+      "confirmed_switches": 57,
+      "sum_return": 377.2429933337614,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 1769.616455078125,
+        "loss": 321.6131896972656,
         "kl": 0.0,
         "beta": 0.0,
         "aux_samples": 0,
@@ -231,14 +230,14 @@
       "outcomes": {
         "success": 25
       },
-      "transitions": 1079,
-      "minimum_gap_m": 0.15913125046444054,
-      "confirmed_switches": 156,
-      "sum_return": 1355.2328756077454,
+      "transitions": 1073,
+      "minimum_gap_m": 0.151143295599165,
+      "confirmed_switches": 161,
+      "sum_return": 1247.7269665064523,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 363.45703125,
-        "kl": 7.041586877676309e-05,
+        "loss": 327.60595703125,
+        "kl": 5.150882793714118e-05,
         "beta": 0.08750000000000001,
         "aux_samples": 0,
         "aux_loss": null
@@ -249,10 +248,10 @@
         "outcomes": {
           "success": 10
         },
-        "transitions": 391,
-        "minimum_gap_m": 0.15798841815600728,
-        "confirmed_switches": 54,
-        "sum_return": 528.4487612151626,
+        "transitions": 388,
+        "minimum_gap_m": 0.14731990924604774,
+        "confirmed_switches": 57,
+        "sum_return": 500.72020682824314,
         "native_mode_steps": {}
       }
     },
@@ -261,14 +260,14 @@
       "outcomes": {
         "success": 25
       },
-      "transitions": 1025,
-      "minimum_gap_m": 0.10454926828205693,
-      "confirmed_switches": 146,
-      "sum_return": 1288.1371421238932,
+      "transitions": 1013,
+      "minimum_gap_m": 0.10230808665084061,
+      "confirmed_switches": 158,
+      "sum_return": 1227.1303451855908,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 351.82769775390625,
-        "kl": 0.00018757302132144105,
+        "loss": 319.587158203125,
+        "kl": 0.00016840300850162748,
         "beta": 0.07500000000000001,
         "aux_samples": 0,
         "aux_loss": null
@@ -280,26 +279,25 @@
           "success": 10
         },
         "transitions": 413,
-        "minimum_gap_m": 0.11061605790366869,
-        "confirmed_switches": 61,
-        "sum_return": 499.6499471012532,
+        "minimum_gap_m": 0.10090313098061349,
+        "confirmed_switches": 62,
+        "sum_return": 482.42630112707315,
         "native_mode_steps": {}
       }
     },
     {
       "episodes": 25,
       "outcomes": {
-        "success": 24,
-        "timeout": 1
+        "success": 25
       },
-      "transitions": 1024,
-      "minimum_gap_m": 0.07308019874813565,
-      "confirmed_switches": 149,
-      "sum_return": 1251.248511580869,
+      "transitions": 1103,
+      "minimum_gap_m": 0.07155593691973672,
+      "confirmed_switches": 144,
+      "sum_return": 1182.2463390675775,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 373.3858947753906,
-        "kl": 0.0006651569274254143,
+        "loss": 301.2716979980469,
+        "kl": 0.0003256245909142308,
         "beta": 0.0625,
         "aux_samples": 0,
         "aux_loss": null
@@ -308,29 +306,30 @@
       "validation": {
         "episodes": 10,
         "outcomes": {
-          "success": 10
+          "success": 9,
+          "timeout": 1
         },
-        "transitions": 417,
+        "transitions": 418,
         "minimum_gap_m": 0.06944756848938599,
-        "confirmed_switches": 62,
-        "sum_return": 488.1929029407614,
+        "confirmed_switches": 52,
+        "sum_return": 293.02872927023,
         "native_mode_steps": {}
       }
     },
     {
       "episodes": 25,
       "outcomes": {
-        "success": 24,
-        "timeout": 1
+        "success": 23,
+        "timeout": 2
       },
-      "transitions": 1039,
-      "minimum_gap_m": 0.07201512012557709,
-      "confirmed_switches": 144,
-      "sum_return": 1255.7359865111575,
+      "transitions": 1162,
+      "minimum_gap_m": 0.07001588026503092,
+      "confirmed_switches": 137,
+      "sum_return": 630.6262684250437,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 379.06536865234375,
-        "kl": 0.00047411355626536533,
+        "loss": 855.1336669921875,
+        "kl": 0.000529318225744646,
         "beta": 0.05,
         "aux_samples": 0,
         "aux_loss": null
@@ -341,10 +340,10 @@
         "outcomes": {
           "success": 10
         },
-        "transitions": 394,
+        "transitions": 566,
         "minimum_gap_m": 0.06992387966967999,
-        "confirmed_switches": 57,
-        "sum_return": 548.5914641339097,
+        "confirmed_switches": 49,
+        "sum_return": 191.9634871068607,
         "native_mode_steps": {}
       }
     },
@@ -354,14 +353,14 @@
         "success": 24,
         "timeout": 1
       },
-      "transitions": 1031,
-      "minimum_gap_m": 0.06338123363315101,
-      "confirmed_switches": 143,
-      "sum_return": 1105.1938773213574,
+      "transitions": 1278,
+      "minimum_gap_m": 0.06955838906348394,
+      "confirmed_switches": 140,
+      "sum_return": 754.8112374623207,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 640.2147216796875,
-        "kl": 0.0008800275390967727,
+        "loss": 588.1507568359375,
+        "kl": 0.0007936825713841245,
         "beta": 0.037500000000000006,
         "aux_samples": 0,
         "aux_loss": null
@@ -372,26 +371,27 @@
         "outcomes": {
           "success": 10
         },
-        "transitions": 380,
-        "minimum_gap_m": 0.07156331349385675,
-        "confirmed_switches": 54,
-        "sum_return": 568.8419932695301,
+        "transitions": 388,
+        "minimum_gap_m": 0.07890383928733123,
+        "confirmed_switches": 48,
+        "sum_return": 523.5368926796164,
         "native_mode_steps": {}
       }
     },
     {
       "episodes": 25,
       "outcomes": {
-        "success": 25
+        "success": 23,
+        "timeout": 2
       },
-      "transitions": 1012,
+      "transitions": 1165,
       "minimum_gap_m": 0.06814106987694302,
-      "confirmed_switches": 151,
-      "sum_return": 1356.6193061004315,
+      "confirmed_switches": 136,
+      "sum_return": 544.9213940624993,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 330.0004577636719,
-        "kl": 0.0012290561280678958,
+        "loss": 904.3931274414062,
+        "kl": 0.0012543184566311538,
         "beta": 0.025,
         "aux_samples": 0,
         "aux_loss": null
@@ -402,10 +402,10 @@
         "outcomes": {
           "success": 10
         },
-        "transitions": 418,
-        "minimum_gap_m": 0.07188749139452116,
-        "confirmed_switches": 63,
-        "sum_return": 507.6595976712053,
+        "transitions": 436,
+        "minimum_gap_m": 0.07467840919164631,
+        "confirmed_switches": 56,
+        "sum_return": 497.1525048002016,
         "native_mode_steps": {}
       }
     },
@@ -415,14 +415,14 @@
         "success": 24,
         "timeout": 1
       },
-      "transitions": 1001,
+      "transitions": 1077,
       "minimum_gap_m": 0.06917726549736974,
-      "confirmed_switches": 135,
-      "sum_return": 1254.2844769942608,
+      "confirmed_switches": 140,
+      "sum_return": 986.6965007245121,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 364.676513671875,
-        "kl": 0.001218611840158701,
+        "loss": 427.90826416015625,
+        "kl": 0.0014187739870976657,
         "beta": 0.0125,
         "aux_samples": 0,
         "aux_loss": null
@@ -431,12 +431,13 @@
       "validation": {
         "episodes": 10,
         "outcomes": {
-          "success": 10
+          "success": 9,
+          "timeout": 1
         },
-        "transitions": 396,
-        "minimum_gap_m": 0.0687348540900441,
-        "confirmed_switches": 55,
-        "sum_return": 520.318897102119,
+        "transitions": 539,
+        "minimum_gap_m": 0.07054432948262868,
+        "confirmed_switches": 49,
+        "sum_return": 121.78946863374597,
         "native_mode_steps": {}
       }
     },
@@ -445,13 +446,13 @@
       "outcomes": {
         "success": 25
       },
-      "transitions": 1001,
-      "minimum_gap_m": 0.07067114597887002,
-      "confirmed_switches": 145,
-      "sum_return": 1365.4399930944335,
+      "transitions": 1062,
+      "minimum_gap_m": 0.07089860595067715,
+      "confirmed_switches": 149,
+      "sum_return": 1222.3705862636193,
       "native_mode_steps": {},
       "optimizer": {
-        "loss": 314.2217712402344,
+        "loss": 273.6564025878906,
         "kl": 0.0,
         "beta": 0.0,
         "aux_samples": 0,
@@ -463,10 +464,10 @@
         "outcomes": {
           "success": 10
         },
-        "transitions": 398,
-        "minimum_gap_m": 0.07145470000570725,
-        "confirmed_switches": 58,
-        "sum_return": 579.7441312848165,
+        "transitions": 507,
+        "minimum_gap_m": 0.07073162661961141,
+        "confirmed_switches": 51,
+        "sum_return": 320.57242909852573,
         "native_mode_steps": {}
       }
     }
@@ -475,21 +476,20 @@
     {
       "episodes": 15,
       "outcomes": {
-        "success": 14,
-        "timeout": 1
+        "success": 15
       },
-      "transitions": 787,
-      "minimum_gap_m": 0.06513332781430291,
-      "confirmed_switches": 94,
-      "sum_return": 235.31598075349507,
+      "transitions": 718,
+      "minimum_gap_m": 0.07454614911179508,
+      "confirmed_switches": 85,
+      "sum_return": 676.3821958287393,
       "native_mode_steps": {
-        "1": 184920,
-        "2": 116740,
-        "5": 76620,
-        "3": 36400
+        "1": 126980,
+        "2": 109020,
+        "5": 109580,
+        "3": 35060
       },
       "optimizer": {
-        "loss": 1177.318115234375,
+        "loss": 208.35787963867188,
         "kl": 0.0,
         "beta": 0.0,
         "aux_samples": 0,
@@ -499,20 +499,21 @@
     {
       "episodes": 15,
       "outcomes": {
-        "success": 15
+        "success": 13,
+        "timeout": 2
       },
-      "transitions": 715,
-      "minimum_gap_m": 0.07012452221781065,
-      "confirmed_switches": 87,
-      "sum_return": 752.3159552831363,
+      "transitions": 933,
+      "minimum_gap_m": 0.07126816702826133,
+      "confirmed_switches": 79,
+      "sum_return": -106.66968294168319,
       "native_mode_steps": {
-        "1": 146080,
-        "2": 119840,
-        "5": 75300,
-        "3": 37160
+        "1": 224720,
+        "2": 99860,
+        "5": 110300,
+        "3": 36520
       },
       "optimizer": {
-        "loss": 233.18699645996094,
+        "loss": 1134.469970703125,
         "kl": 0.0,
         "beta": 0.0,
         "aux_samples": 0,
@@ -523,26 +524,25 @@
   "native_validation": {
     "episodes": 10,
     "outcomes": {
-      "success": 9,
-      "timeout": 1
+      "success": 10
     },
-    "transitions": 514,
-    "minimum_gap_m": 0.07229724198316953,
-    "confirmed_switches": 56,
-    "sum_return": 379.41453569514084,
+    "transitions": 580,
+    "minimum_gap_m": 0.07252913218792828,
+    "confirmed_switches": 53,
+    "sum_return": 287.87520018669534,
     "native_mode_steps": {
-      "1": 112140,
-      "2": 71100,
-      "5": 54720,
-      "3": 24120
+      "1": 108460,
+      "2": 71940,
+      "5": 89060,
+      "3": 24180
     }
   },
   "onnx": {
-    "rows": 2208,
-    "same_actions": 2208,
+    "rows": 2264,
+    "same_actions": 2264,
     "observation_width": 270,
     "actions": 5,
-    "sha256": "cbbfd6259b9d6a14e87d8ad06cf8c164c982ebe68f79cb1040b0b239a8b87bb3",
-    "max_probability_error": 2.384185791015625e-07
+    "sha256": "b8d7fc6998bfa6a1609476d37d20ebd1c5d2a2f89efc8019bda0bb35cc1dd2fc",
+    "max_probability_error": 2.980232238769531e-07
   }
 }
