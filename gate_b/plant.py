@@ -171,6 +171,7 @@ class Plant:
         local_exit=bool(options.get("diagnostic_p5",False))
         # This isolated Mode-Switch & Handover FSM test starts at the registered P5 fixture with P1 precompleted.
         self.local_p5_fixture=local_exit
+        self.full_patrol=not (local_exit or self.diag)
         if local_exit and self.diag:raise ValueError("choose one diagnostic fixture")
         if self.diag:
             design=json.loads((Path(__file__).resolve().parents[1]/"evidence/gate-a/mission/design.json").read_text())
@@ -375,7 +376,7 @@ class Plant:
         if self.fast_envelope is None:
             if self.leg == 3:
                 return post_turn_target(target, obstacle(self.angle))
-            if self.leg == 4 and not self.local_p5_fixture:
+            if self.leg == 4 and self.full_patrol:
                 return run_in_target(self.points[-2],target)
         return target
 

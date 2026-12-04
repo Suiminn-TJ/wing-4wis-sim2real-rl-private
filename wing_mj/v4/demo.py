@@ -24,7 +24,7 @@ MODE_COLORS = {1: "#579ce4", 2: "#58d4a7", 3: "#f6af61", 5: "#b799ef"}
 TEXT = "#edf3fa"
 SUBTEXT = "#a8bbcb"
 BACKGROUND = "#101a26"
-WING_SCENE_FILTER = (
+REPLAY_SCENE_FILTER = (
     "[0:v]split[base][panel];[panel]crop=1920:820:0:104,"
     "eq=gamma=1.6:contrast=1.09:saturation=1.18[lit];[base][lit]overlay=0:104"
 )
@@ -169,9 +169,9 @@ def render_video(target, paths, titles, fixture, *, preview_seconds=None):
     rate=min(7_000_000,int(13_500_000*8/duration))
     codec=ffmpeg_binary()
     temporary=target.with_name(target.stem+".partial.mp4")
-    filter_args = [] if fixture is None else ["-filter_complex",WING_SCENE_FILTER]
     args=[codec,"-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","1920x1080","-r",str(FPS),
-          "-i","-",*filter_args,"-an","-c:v","libx264","-preset","fast","-b:v",str(rate),"-maxrate",str(rate),
+          "-i","-","-filter_complex",REPLAY_SCENE_FILTER,"-an","-c:v","libx264",
+          "-preset","fast","-b:v",str(rate),"-maxrate",str(rate),
           "-bufsize",str(rate*2),"-pix_fmt","yuv420p","-movflags","+faststart",str(temporary)]
     try:
         with subprocess.Popen(args,stdin=subprocess.PIPE) as encoder, ExitStack() as stack:
@@ -267,8 +267,11 @@ def main():
     d=args.output/"demo_wing_3d_sim2sim.mp4"
     render_video(d,[paths[0]],("Sloped-wing inspection / MuJoCo",),None)
     gif=args.output/"demo_preview.gif"
-    subprocess.run([ffmpeg_binary(),"-v","error","-y","-ss","4","-t","6","-i",str(d),"-vf",
-                    "fps=10,scale=512:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse",
+    replay = json.loads(paths[0].read_bytes())
+    transition = next((e["sim_s"] for e in replay["switch_events"] if e["sim_s"]>=20.),replay["elapsed_s"]/2)
+    preview_start = max(0,math.floor(transition)-4)
+    subprocess.run([ffmpeg_binary(),"-nostdin","-v","error","-y","-ss",str(preview_start),"-t","6","-i",str(d),"-vf",
+                    "fps=10,scale=600:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse",
                     "-loop","0",str(gif)],check=True)
     if gif.stat().st_size>GIF_LIMIT:
         raise ValueError("GIF exceeds its 5 MB distribution budget")

@@ -145,7 +145,7 @@ def test_legacy_p5_run_in_keeps_the_signed_goal_and_capture_reserve():
 
     a=object.__new__(Plant)
     a.fast_envelope=None
-    a.local_p5_fixture=False
+    a.full_patrol=True
     a.leg=4
     a.points=route(-30)
     p5=np.array(a.points[-1])
@@ -155,7 +155,7 @@ def test_legacy_p5_run_in_keeps_the_signed_goal_and_capture_reserve():
     assert shift@signed > 0.
     assert np.linalg.norm(shift)+P5_CONTROL_M < .050
     np.testing.assert_allclose(a.points[-1],p5)
-    a.local_p5_fixture=True
+    a.full_patrol=False
     np.testing.assert_allclose(a.transit_goal(),p5)
 
 
