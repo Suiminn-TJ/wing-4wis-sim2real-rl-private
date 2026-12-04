@@ -29,7 +29,7 @@ class GateTrace:
         leg = plant.leg
         ingress = leg == 0
         x, y, yaw = plant.xy
-        goal = plant.points[leg]
+        goal = plant.transit_goal() if leg == 4 else plant.points[leg]
         goal_yaw = TAG_YAW if ingress else plant.patrol_heading
         distance = math.dist((x, y), goal)
         yaw_error = math.atan2(math.sin(goal_yaw-yaw), math.cos(goal_yaw-yaw))

@@ -134,3 +134,26 @@ def test_shared_shield_can_accept_a_certified_reverse_arc_instead_of_direct_trac
     lateral=abi.command(sample,CRUISE,observed_s=.9,now=1.,
                         maneuver=lambda *_: np.array([0.,.09,0.]))
     assert not lateral.any()
+
+
+
+def test_legacy_p5_run_in_keeps_the_signed_goal_and_capture_reserve():
+    from wing_mj.h16_bridge import LocalSession
+    from gate_b.plant import Plant
+    from gate_b.onboard_pose import P5_CONTROL_M
+    from gate_scene.geometry import route
+
+    a=object.__new__(Plant)
+    a.fast_envelope=None
+    a.local_p5_fixture=False
+    a.leg=4
+    a.points=route(-30)
+    p5=np.array(a.points[-1])
+    terminal=np.array(a.transit_goal())
+    shift=terminal-p5
+    signed=np.array(a.points[-1])-a.points[-2]
+    assert shift@signed > 0.
+    assert np.linalg.norm(shift)+P5_CONTROL_M < .050
+    np.testing.assert_allclose(a.points[-1],p5)
+    a.local_p5_fixture=True
+    np.testing.assert_allclose(a.transit_goal(),p5)

@@ -36,6 +36,13 @@ from .onboard_pose import endpoint_captured, endpoint_feedback, marker_in_captur
 from wing_mj.p1 import tag_fresh
 
 
+def run_in_target(previous, point, reserve=.012):
+    """Continue along the public terminal approach for a short capture reserve."""
+    dx,dy=point[0]-previous[0],point[1]-previous[1]
+    length=math.hypot(dx,dy)
+    return point[0]+reserve*dx/length,point[1]+reserve*dy/length
+
+
 def post_turn_target(point, post, inward_offset=.026):
     """Aim on the inside of the registered 30 mm P4 disk using the surveyed post."""
     vx,vy=point[0]-post[0],point[1]-post[1]
@@ -365,8 +372,11 @@ class Plant:
 
     def transit_goal(self):
         target=self.points[self.leg]
-        if self.leg == 3 and self.fast_envelope is None:
-            return post_turn_target(target, obstacle(self.angle))
+        if self.fast_envelope is None:
+            if self.leg == 3:
+                return post_turn_target(target, obstacle(self.angle))
+            if self.leg == 4 and not self.local_p5_fixture:
+                return run_in_target(self.points[-2],target)
         return target
 
     def patrol_position(self):
@@ -385,7 +395,7 @@ class Plant:
         # Use the inward part of the same disk for the unguided patrol.
         goal=self.transit_goal()
         near=body(goal)
-        following=body(points[min(4,self.leg+1)])
+        following=near if self.leg==4 else body(points[self.leg+1])
         self.patrol_heading=patrol_reference(points,self.leg,(x,y),math.radians(self.angle))
         turn=0.
         if 0<self.leg<4:
@@ -752,7 +762,7 @@ class Plant:
                         outcome="success" if self.p1_true and self.true_dwell is not None and centered else "early_finish"
                     break
                 continue
-            gx,gy=self.points[self.leg]
+            gx,gy=self.transit_goal() if self.leg==4 else self.points[self.leg]
             tracking=self.patrol_position()
             xy=math.dist(tracking,(gx,gy))
             yawgoal=TAG_YAW if self.leg==0 else self.patrol_heading
@@ -767,7 +777,8 @@ class Plant:
                     self.dwell = None
                 held = reached and fresh and stopped
                 self.dwell=(self.dwell if self.dwell is not None else row.t) if held else None
-                true_ok=(within_truth_tolerance(math.hypot(row.pose[0]-gx,row.pose[1]-gy),
+                truth_x,truth_y=self.points[self.leg]
+                true_ok=(within_truth_tolerance(math.hypot(row.pose[0]-truth_x,row.pose[1]-truth_y),
                                                 yawgoal-row.pose[5],p1=self.leg==0)
                          and max(map(abs,row.rpm))<=.5)
                 self.true_dwell=(self.true_dwell if self.true_dwell is not None else row.t) if true_ok else None
