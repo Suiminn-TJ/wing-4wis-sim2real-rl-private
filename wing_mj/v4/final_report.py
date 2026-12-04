@@ -13,7 +13,7 @@ import warnings
 
 import numpy as np
 
-from .control import narrow_turn_exits
+from .control import narrow_turn_exits, terminal_corridor
 from .final_eval import EXECUTION_D, EXECUTION_W, METHODS, RL, SCENES
 from .native import TIME_CAP
 from .route import CONDITIONS, FAMILIES, FIT_SEEDS, FLOOR, HOLDOUT_SEEDS, heldout_fixture
@@ -86,7 +86,9 @@ def measured(raw, ppo_raw):
     rows = []
     for family, domain, seed, method in product(SCENES, CONDITIONS, HOLDOUT_SEEDS, METHODS):
         fixture = survey() if family == "D" else heldout_fixture(family, seed)
-        turn_exits = {} if family == "D" else narrow_turn_exits(fixture)
+        centered = {} if family == "D" else narrow_turn_exits(fixture)
+        if family != "D" and terminal_corridor(fixture) is not None:
+            centered[len(fixture.deltas)-1] = terminal_corridor(fixture)
         for fit in FIT_SEEDS if method == RL else (0,):
             key = tag(family, seed, domain, method, fit)
             path = (ppo_raw if method == RL else raw) / (key + ".json")
@@ -100,7 +102,7 @@ def measured(raw, ppo_raw):
                 raise ValueError(f"missing shared execution protocol receipt: {key}")
             if family != "D" and narrow_entry(fixture) and r.get("refined_braking_sweep") is not True:
                 raise ValueError(f"missing refined sweep receipt: {key}")
-            if turn_exits and r.get("shared_turn_exit_centering") is not True:
+            if family != "D" and narrow_turn_exits(fixture) and r.get("shared_turn_exit_centering") is not True:
                 raise ValueError(f"missing shared turn-exit centering receipt: {key}")
             if family != "D" and method == "Mode-1-Shuffle" and r.get("bounded_steering_arcs") is not True:
                 raise ValueError(f"missing reversible steering-arc receipt: {key}")
@@ -111,10 +113,11 @@ def measured(raw, ppo_raw):
             fixed_mode = FIXED_MODES.get(method)
             allowed = {fixed_mode} if fixed_mode else {1,2} if method == "Mode-1-Direct" else {1,2,3,5}
             for event in r["switch_events"]:
-                assisted = family != "D" and event["after"] == 5 and (
-                    event["leg"] == len(fixture.deltas)-1 or event["leg"] in turn_exits)
+                assisted = event["after"] == 5 and event.get("decision_leg",event["leg"]) in centered
+                event["shared_centering"] = assisted
                 if event["after"] not in allowed and not assisted:
-                    raise ValueError(f"run left its assigned mode outside shared terminal assistance: {key}")
+                    raise ValueError(f"run left its assigned mode outside shared alignment: {key}")
+            r["shared_centering_switches"] = sum(e["shared_centering"] for e in r["switch_events"])
             finish = r["outcome"] == "success"
             yaw_ok = r["terminal_heading_deg"] <= 3. + 1e-6
             if finish and (r["terminal_position_m"] > .050 + 1e-7 or not yaw_ok):
@@ -247,6 +250,7 @@ def write_doc(path, absolute, effects, metrics, rows, pictures, assets, verifica
               f"监护触停 {sum(r['protection'] for r in rows)} 次。50 mm 和 1 ms 安全门槛{'通过' if safety else '未通过'}。", "",
               f"V4-RL 在 W1–W5 完赛 {sum(r['finish'] for r in learned)}/{len(learned)}，"
               f"常规行驶段有效换模 {sum(r['effective_switches'] for r in learned)} 次。"
+              f"公共居中执行确认 {sum(r['shared_centering_switches'] for r in learned)} 次进入 Mode 5，见逐次换模记录。"
               + "，".join(f"{f} {sum(r['finish'] for r in learned if r['family'] == f)}/"
                          f"{sum(r['family'] == f for r in learned)}" for f in ("W4", "W5")) + "。", "",
               f"PPO 的独立裁判最低净空为 {1000 * min(r['min_clearance_m'] for r in learned):.2f} mm，"
