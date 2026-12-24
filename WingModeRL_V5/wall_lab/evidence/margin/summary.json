@@ -1,0 +1,17 @@
+{
+  "source": "538dba17f513177bb700054c01bab24173f0eba0b7feed809f74f438109eab9e",
+  "records": "995d9fcb695338a171b15b4791d9367dc01c02b32948c3cd8bef043070d62ce2",
+  "code": "5bb0190378f4daefeedc729cefce23d1779f4cb2e72dbaa529a2b463a3d87ba4",
+  "n": 980,
+  "passed": 970,
+  "selected_cases": 80,
+  "post_turn": 110,
+  "events": 110,
+  "previous_outside": 110,
+  "peaks_on_entry": 110,
+  "observed_50mm": 110,
+  "peak_at_50mm_deg": 0.69565977742707,
+  "peak_beyond_50mm_deg": 0.9987320946767038,
+  "latest_50mm_s": 1.2439999999999998,
+  "note": "Post-hoc diagnostic on passing X/Y/yaw truth tests with at least one 2.7 to 3 degree constraint peak. First forward 50 mm on the same leg, within the original interval. All original verdicts and original full-interval maxima stand."
+}

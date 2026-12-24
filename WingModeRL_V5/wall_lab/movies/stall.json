@@ -1,0 +1,12 @@
+{
+  "movie": "stall.mp4",
+  "scene": "P10_1024120",
+  "speed": 2.0,
+  "sha256": "632c71d399da7d2d87b440b24b4f8f2ef4bf80958fe83661fca6e32e76aabd88",
+  "traces": [
+    "P10_1024120__sweep_unknown__1026503__R",
+    "P10_1024120__sweep_unknown__1026503__K17"
+  ],
+  "trace_hashes": "b1ae5ffbda42b254e18dcff23ddfe98242af2ebcf1ff6cc4e7c7fedad1ef8319 | 33aeedee512abbc2115f57f7657743b2d8226cdee4af9f7373bf958aa936aed3",
+  "metric": "speed"
+}

@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "tag": "T7A__position_mm_50__731002__V5-OPT",
+    "lead_ms": 2000,
+    "actual_lead_ms": 2004,
+    "cause": "protection",
+    "original_end_ms": 16664,
+    "cut_ms": 14660,
+    "prefix_sha": "164edddb003972b77e3b83d8b2e3f5b2dca679c40681c03f05d4c2ff13fe084a",
+    "base_sha": "0be0acccbead8d6df4d54a7cb86ac69b6ed77d4073e2790d9b5f0a7d5f774dfe",
+    "code": {
+      "v5_lead.py": "ce0e1171f4e1235dd0a97c263401a34def8c370e27ede0e4bf7f7e4c35ba2c57",
+      "v5_watchdog.py": "62a6f04d021161465f8f5b0ce9f3e4b4da8d2a9af8a7bbe33903ba7843bd0b41",
+      "v5_faults.py": "7153fbf521fed3c125d417c1853fd940b99e4f13172eed3b91999bdaa1a5fe33"
+    },
+    "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4"
+  },
+  "detail": {
+    "fault_time_s": 14.66,
+    "speed_mps": 0.09938676130798872,
+    "yaw_rate_rad_s": -0.012295767714001732,
+    "age_ms": 59.99999999999872,
+    "moving": 1,
+    "trigger_s": 14.66,
+    "detection_ms": 0.0,
+    "stable_ms": 99.99999999999964,
+    "drift_mm": 4.4969074762553465,
+    "rotation_deg": 0.03453789589048602,
+    "post_trigger_mm": 4.4969074762553465,
+    "post_trigger_deg": 0.03453789589048602,
+    "nonzero_after_abort": 0,
+    "stale_nonzero": 0,
+    "elapsed_s": 15.76,
+    "release_s": 1.0999999999999996,
+    "confirmed_end": true,
+    "owner": 0,
+    "safe": 1,
+    "collisions": 0,
+    "floor_m": 0.08961377762703304,
+    "reason": "retrospective_stop",
+    "native_exit": "dock_miss",
+    "ok": 0,
+    "final_speed_mps": 5.052436171007554e-07,
+    "final_yaw_rate_rad_s": 8.416758644578172e-08,
+    "prefix_sha": "164edddb003972b77e3b83d8b2e3f5b2dca679c40681c03f05d4c2ff13fe084a"
+  },
+  "tail_sha": "018e0a22a28ebeba0676705daa5072863e0438d9aa37c7327237c37998d1862c"
+}

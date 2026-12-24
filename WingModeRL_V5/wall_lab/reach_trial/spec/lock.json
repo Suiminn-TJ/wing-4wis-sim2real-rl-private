@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "parent": "8836c2c810f9fcaefb5806c42ae835cff2964c3b383bb5f3dd43251970bb64ce",
+    "scripts": {
+      "sightline.py": "55c710ccec84635c7b5b10031bd819b02465ae85b43ad98c3ddba03f158060fd",
+      "reach_study.py": "419772397273cd581aecd61328e84e048203fe333ca618443fa16c94953921c2"
+    }
+  },
+  "total": 235,
+  "distances": {
+    "R24": 2.4,
+    "R34": 3.4
+  },
+  "controlled_diagnosis": [
+    "P10_1024102",
+    "P10_1024105"
+  ],
+  "question": "After observing failures on the 1.7 m study, can *additional* returns restore localization? A sensitivity study, not a new held-out score.",
+  "fixed": "No change to pose, noise, wall/obstacle geometry, zones, motion, shield, age, scan timing, controller or independent exam.",
+  "compare": "R34 doubles accepted sensor horizon. All 75 fixed and 150 unseen-condition starts. R24 additionally covers only the two development cases.",
+  "preview": "Check noiseless simultaneous geometry every 50 mm of combined translation and rotational sweep. No truth trace, trial results or controller state used. An advisory only.",
+  "caution": "Extra valid returns are an explicit sensor capability hypothesis. The 1.7 m failures remain failures.",
+  "statistics": "10,000 paired resamples. Cross route and seed on all 30 routes. Two-case R24 is descriptive only.",
+  "entries": {
+    "jobs.csv": "dee4bafa802eb8080e4ac8e3e6184f79e3a055a0aee7061907cdc98ec47d0094",
+    "jobs.json": "55e47fb0d7893649c2cc19c7f6d23dc643c1d876e704650238bf515aa4e68815"
+  }
+}

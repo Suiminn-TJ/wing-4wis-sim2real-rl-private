@@ -1,0 +1,7522 @@
+[
+  {
+    "stage": "named",
+    "scene": "P1",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P1__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P1__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P1",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P1__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P1__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P1",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P1__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P1__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P1",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P1__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P1__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P1",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P1__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P1__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P2",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P2__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P2__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P2",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P2__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P2__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P2",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P2__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P2__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P2",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P2__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P2__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P2",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P2__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P2__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P3",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P3__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P3__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P3",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P3__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P3__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P3",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P3__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P3__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P3",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P3__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P3__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P3",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P3__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P3__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026306,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026306__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026306__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026307,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026307__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026307__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026308,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026308__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026308__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026309,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026309__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026309__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P4",
+    "seed": 1026310,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P4__rolling__1026310__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P4__rolling__1026310__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P5",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P5__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P5__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P5",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P5__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P5__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P5",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P5__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P5__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P5",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P5__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P5__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P5",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P5__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P5__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P6",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P6__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P6__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P6",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P6__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P6__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P6",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P6__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P6__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P6",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P6__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P6__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P6",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P6__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P6__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026306,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026306__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026306__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026307,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026307__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026307__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026308,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026308__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026308__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026309,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026309__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026309__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P7",
+    "seed": 1026310,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P7__rolling__1026310__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P7__rolling__1026310__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026306,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026306__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026306__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026307,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026307__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026307__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026308,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026308__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026308__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026309,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026309__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026309__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P8",
+    "seed": 1026310,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P8__rolling__1026310__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P8__rolling__1026310__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026306,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026306__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026306__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026307,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026307__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026307__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026308,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026308__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026308__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026309,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026309__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026309__R"
+  },
+  {
+    "stage": "named",
+    "scene": "P9",
+    "seed": 1026310,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "P9__rolling__1026310__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P9__rolling__1026310__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026301,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026301__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026301__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026302,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026302__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026302__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026303,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026303__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026303__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026304,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026304__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026304__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026305,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026305__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026305__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026306,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026306__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026306__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026307,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026307__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026307__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026308,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026308__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026308__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026309,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026309__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026309__R"
+  },
+  {
+    "stage": "named",
+    "scene": "T7A",
+    "seed": 1026310,
+    "profile": "rolling",
+    "method": "R34",
+    "tag": "T7A__rolling__1026310__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "constant",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "T7A__rolling__1026310__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024100",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024100__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024100__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024100",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024100__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024100__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024100",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024100__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024100__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024100",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024100__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024100__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024100",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024100__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024100__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024101",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024101__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024101__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024101",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024101__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024101__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024101",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024101__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024101__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024101",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024101__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024101__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024101",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024101__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024101__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024102__sweep_unknown__1026501__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024102__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024102__sweep_unknown__1026502__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024102__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024102__sweep_unknown__1026503__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024102__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024102__sweep_unknown__1026504__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024102__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024102__sweep_unknown__1026505__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024102",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024102__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024102__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024103",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024103__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024103__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024103",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024103__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024103__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024103",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024103__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024103__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024103",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024103__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024103__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024103",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024103__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024103__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024104",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024104__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024104__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024104",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024104__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024104__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024104",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024104__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024104__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024104",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024104__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024104__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024104",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024104__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024104__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024105__sweep_unknown__1026501__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024105__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024105__sweep_unknown__1026502__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024105__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024105__sweep_unknown__1026503__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024105__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024105__sweep_unknown__1026504__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024105__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R24",
+    "tag": "P10_1024105__sweep_unknown__1026505__R24",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 2.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024105",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024105__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024105__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024106",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024106__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024106__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024106",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024106__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024106__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024106",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024106__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024106__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024106",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024106__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024106__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024106",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024106__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024106__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024107",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024107__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024107__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024107",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024107__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024107__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024107",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024107__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024107__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024107",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024107__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024107__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024107",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024107__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024107__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024108",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024108__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024108__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024108",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024108__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024108__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024108",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024108__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024108__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024108",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024108__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024108__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024108",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024108__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024108__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024109",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024109__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024109__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024109",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024109__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024109__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024109",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024109__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024109__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024109",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024109__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024109__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024109",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024109__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024109__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024110",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024110__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024110__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024110",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024110__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024110__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024110",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024110__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024110__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024110",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024110__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024110__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024110",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024110__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024110__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024111",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024111__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024111__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024111",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024111__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024111__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024111",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024111__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024111__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024111",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024111__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024111__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024111",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024111__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024111__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024112",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024112__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024112__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024112",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024112__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024112__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024112",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024112__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024112__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024112",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024112__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024112__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024112",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024112__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024112__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024113",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024113__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024113__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024113",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024113__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024113__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024113",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024113__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024113__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024113",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024113__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024113__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024113",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024113__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024113__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024114",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024114__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024114__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024114",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024114__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024114__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024114",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024114__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024114__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024114",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024114__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024114__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024114",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024114__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024114__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024115",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024115__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024115__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024115",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024115__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024115__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024115",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024115__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024115__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024115",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024115__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024115__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024115",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024115__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024115__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024116",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024116__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024116__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024116",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024116__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024116__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024116",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024116__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024116__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024116",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024116__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024116__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024116",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024116__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024116__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024117",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024117__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024117__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024117",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024117__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024117__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024117",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024117__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024117__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024117",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024117__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024117__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024117",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024117__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024117__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024118",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024118__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024118__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024118",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024118__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024118__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024118",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024118__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024118__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024118",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024118__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024118__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024118",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024118__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024118__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024119",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024119__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024119__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024119",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024119__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024119__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024119",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024119__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024119__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024119",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024119__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024119__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024119",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024119__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024119__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024120",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024120__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024120__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024120",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024120__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024120__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024120",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024120__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024120__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024120",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024120__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024120__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024120",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024120__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024120__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024121",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024121__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024121__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024121",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024121__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024121__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024121",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024121__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024121__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024121",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024121__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024121__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024121",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024121__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024121__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024122",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024122__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024122__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024122",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024122__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024122__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024122",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024122__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024122__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024122",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024122__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024122__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024122",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024122__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024122__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024123",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024123__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024123__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024123",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024123__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024123__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024123",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024123__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024123__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024123",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024123__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024123__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024123",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024123__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024123__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024124",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024124__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024124__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024124",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024124__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024124__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024124",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024124__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024124__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024124",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024124__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024124__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024124",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024124__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024124__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024125",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024125__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024125__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024125",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024125__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024125__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024125",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024125__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024125__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024125",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024125__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024125__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024125",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024125__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024125__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024126",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024126__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024126__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024126",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024126__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024126__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024126",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024126__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024126__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024126",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024126__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024126__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024126",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024126__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024126__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024127",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024127__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024127__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024127",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024127__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024127__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024127",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024127__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024127__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024127",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024127__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024127__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024127",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024127__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024127__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024128",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024128__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024128__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024128",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024128__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024128__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024128",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024128__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024128__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024128",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024128__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024128__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024128",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024128__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024128__sweep_unknown__1026505__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024129",
+    "seed": 1026501,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024129__sweep_unknown__1026501__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024129__sweep_unknown__1026501__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024129",
+    "seed": 1026502,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024129__sweep_unknown__1026502__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024129__sweep_unknown__1026502__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024129",
+    "seed": 1026503,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024129__sweep_unknown__1026503__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024129__sweep_unknown__1026503__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024129",
+    "seed": 1026504,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024129__sweep_unknown__1026504__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024129__sweep_unknown__1026504__R"
+  },
+  {
+    "stage": "random",
+    "scene": "P10_1024129",
+    "seed": 1026505,
+    "profile": "sweep_unknown",
+    "method": "R34",
+    "tag": "P10_1024129__sweep_unknown__1026505__R34",
+    "config": {
+      "layer": "D2p"
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 3.0,
+      "dropout": 0.1,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "range_m": 3.4
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "paired": "P10_1024129__sweep_unknown__1026505__R"
+  }
+]

@@ -1,0 +1,20 @@
+article{background:#fff;max-width:1120px;padding:46px 55px 56px;margin:26px auto 60px;border:1px solid #dfe7e9;border-radius:16px;font-size:15.5px;line-height:1.9;color:#2d4551;box-shadow:0 6px 30px #24494c08}
+article h1{font-size:clamp(24px,3.1vw,35px);font-weight:710;line-height:1.48;color:#123447;margin:8px 0 20px;letter-spacing:-.75px}
+article h2{display:block;color:#103948;font-size:22px;font-weight:660;letter-spacing:-.15px;margin:42px 0 14px;border-top:1px solid #dce7eb;padding-top:24px}
+article p,article ul,article ol{margin:13px 0}article li{margin:7px 0}article ul,article ol{padding-left:25px}
+article li::marker{color:#088571;font-weight:700}
+article strong{color:#0b4d4c}
+article a{color:#006d65;font-weight:600;text-underline-offset:4px}
+article a:hover{color:#144ed4}
+article h1+p{background:#eff9f7;padding:15px 20px;border-left:4px solid #0d907b;border-radius:3px 8px 8px 3px}
+article .wideTable{overflow-x:auto;width:100%;border:1px solid #dce4e7;border-radius:8px;margin:18px 0 23px}
+article table{font:13.5px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif;border-collapse:collapse;min-width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+article td,article th{padding:10px 12px;text-align:right;white-space:nowrap}
+article td:first-child,article th:first-child{position:sticky;left:0;text-align:left;background:#f7fafb;color:#1d394c;font-weight:600}
+article th,article th:first-child{background:#163746;color:white;font-size:13px;font-weight:550}
+article tr:nth-child(even) td{background:#f3f8f8}
+article tr:hover td{background:#e6f8f5}
+article code{font:13px/1.75 var(--mono);overflow-wrap:anywhere;color:#09565f}
+article img{display:block;width:100%;height:auto;border:1px solid #e0ebed;border-radius:8px;margin:17px 0 26px}
+@media(max-width:880px){article{padding:23px 18px;font-size:14.5px;margin:12px 6px}article h2{font-size:19px}}
+@media print{header{display:none}article{margin:0;max-width:none;padding:0;border:0;box-shadow:none;font-size:10pt}article table{font-size:7pt}article td,article th,article th:first-child{font-size:7pt;padding:3px 5px;position:static}article .wideTable{overflow:visible}article img,article tr{break-inside:avoid}article h2{break-after:avoid}}

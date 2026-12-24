@@ -1,0 +1,22 @@
+{
+  "lock": "bc10ac343d8f0421bc584d9c3a3528ad7eecd5c7c7896b0d612403bb604f04c4",
+  "sha": "06f25382dfb06efb432e7f21e990b3f940a2e0560666ef2d69918d14d03acd86",
+  "n": 1870,
+  "linked": 725,
+  "truth_steps": 79217140,
+  "ray_cells": 569826720,
+  "methods": {
+    "Z17M": 250,
+    "X17M": 910,
+    "X17P": 300,
+    "X34M": 310,
+    "Z34M": 100
+  },
+  "verdicts": {
+    "success": 1750,
+    "wall_lost": 36,
+    "timeout": 44,
+    "no_progress": 30,
+    "turn": 10
+  }
+}

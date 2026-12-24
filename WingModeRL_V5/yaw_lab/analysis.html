@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>航向偏差复盘 · WingModeRL V5</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="summary.js"></script>
+<script defer src="analysis.js"></script>
+<script defer src="library.js"></script>
+</head>
+<body>
+<header><div>
+ <a class="brand" href="#top"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#123f43"/><path d="M8 23 15 7 23 23 15 19Z" stroke="white" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 19 15 13" stroke="#81ddc6" stroke-width="2"/></svg>WingModeRL <span>V5</span></a>
+ <nav><a href="#top">逐次回放</a><a href="#results">配对结果</a><a href="#library">试次库</a><a href="#cases">失败定位</a><a class="solid" id="editor" href="../index.html">进入仿真 ↗</a></nav>
+</div></header>
+<main id="top">
+ <div class="heading"><div><div class="eyebrow">MUJOCO &nbsp; / &nbsp; 4WID · 4WIS</div>
+ <h1>3° 航向偏差复盘</h1></div><div id="stamp">正在读取本地记录</div></div>
+ <div class="metrics" id="totals"></div>
+ <div class="intro"><span id="intro"></span><a href="evidence/windows.csv" download>下载事件窗口 ↓</a></div>
+ <div class="toolbar">
+ <label>任务<select id="route" aria-label="任务"></select></label><label>配对初态<select id="seed"></select></label>
+ <label>对照方案<select id="method"></select></label><label>时间窗口<select id="win">
+ <option value="limit">原版首次越界附近</option><option value="all">完整任务</option>
+ <option value="entry">进入约束区前后</option><option value="near">最窄处前后</option>
+ <option value="stop">最终停稳前 1 秒</option><option value="exit">开始交权前 1 秒</option>
+ <option value="end">终止前 1 秒</option></select></label>
+ <button id="next" title="切换至下一次原版失败" type="button">下次失败 →</button>
+ </div>
+ <p id="error" role="alert" hidden></p>
+ <div class="review" id="review">
+ <section class="plots">
+   <div class="charthead"><h2>仿真时序</h2><span class="line original">原版</span><span id="legend" class="line alt"></span><span class="bytime" id="align"></span></div>
+   <div class="playbar"><button id="play" title="播放或暂停" aria-label="播放">▶</button><output id="current"></output><input aria-label="时间" id="time" type="range" step=".001" min="0" max="1" value="0"><span id="rate"></span></div>
+   <div id="plots"></div>
+   <small id="note"></small>
+ </section>
+ <aside>
+   <div class="summary"><div class="charthead"><h2>这一组发生了什么</h2><span id="name"></span></div>
+    <div class="map"><canvas id="map"></canvas></div>
+    <div id="verdict"></div><p id="cause"></p>
+    <div class="links"><a id="viewA">原版 3D ↗</a><a id="viewB">对照 3D ↗</a></div>
+    <small id="how"></small>
+   </div>
+   <div class="summary"><h2>读数说明</h2>
+     <p>图中每 20 ms 取样。验收独立读取 1 ms 真值，并插值检查进出边界。曲线空白表示未处于该区间或缺少有序样本。</p>
+     <p>净空实线取每 20 ms 仿真窗口最小值。勾选虚线可查看按当时定位姿态计算的静态净空。69 mm 是预测保护参考线，53 mm 是预停线，50 mm 是底线。</p>
+     <label class="check"><input id="estimated" type="checkbox" checked>叠加定位静态净空</label>
+   </div>
+ </aside>
+ </div>
+ <section id="results" class="lower">
+   <div class="heading"><div><div class="eyebrow">01 · 同一路线与初态</div><h2>哪种方案起了作用</h2></div><a href="evidence/paired.csv">配对差异与区间 ↓</a></div>
+   <div id="modes" class="scroll"></div>
+   <p id="quality"></p>
+  <p id="mechanism"></p>
+   <div class="heading"><div><div class="eyebrow">02 · 适用范围</div><h2>换路线、换偏差后的表现</h2></div><a href="evidence/groups.csv">各条件汇总 ↓</a></div>
+   <div id="groups" class="scroll"></div>
+   <p id="general"></p>
+   <div id="extra"></div>
+   <details><summary>如何理解这些对照</summary>
+     <p>各行的分母为该条件下全部仿真。P3、P5、P6 等从起步就要求朝向，因此单独列出。F 由四轮反馈与带时间戳的独立定位位移估计偏差，校正公共航向，再对跟踪器使用的反馈做互补滤波。保护、交权、进度使用校正后未平滑的公共姿态。F 预标定先用同一偏差、另一初态的 2.4 m 独立直线获得初值。</p>
+     <p>只比较双方都通过的任务时长和运动品质。横向诊断按原始折线有序重算，忽略角度门限，不能代替正式验收。配对区间采用 10,000 次重采样，相同初态种子在各路径间共同抽取，30 条新路径再按整条路径重采样。全通过也不能据此推断实车可靠率。</p>
+     <p>±3° 是施加的独立偏差，定位本身仍有量化误差。若位置系与航向一起旋转，或存在持续侧滑，位移方向不再能单独辨识航向误差。这里的试验均在 MuJoCo 内完成，未接入实车。</p>
+   </details>
+ </section>
+ <section id="library" class="lower">
+  <div class="heading"><div><div class="eyebrow">03 · 仿真试次库</div><h2>按初态检查完整记录</h2></div><span id="libTotal"></span></div>
+  <div class="libselect">
+    <label>任务组<select id="cohort"></select></label>
+    <label>路线<select id="chooseScene"></select></label>
+    <label>初态<select id="chooseSeed"></select></label>
+    <label class="check"><input id="miss" type="checkbox">有方案未通过</label>
+  </div>
+  <div id="catalog" class="scroll"></div>
+  <p id="explain"></p>
+  <small id="libHint"></small>
+ </section>
+ <section id="cases" class="lower">
+  <div class="heading"><div><div class="eyebrow">04 · 六条原始路线</div><h2>逐次判定</h2></div><label class="check"><input type="checkbox" id="failed" checked>仅显示原版失败</label></div>
+  <p>点击初态进入回放。首个失败码按原验收优先级记录，同一试次可以同时违反多个条件。</p>
+  <div class="scroll" id="list"></div>
+ </section>
+ <footer><a href="evidence/yaw3_original.csv">原版 30 次复核</a><a href="evidence/replication.csv">八种方案明细</a><a href="evidence/failures.csv">全部失败</a><a href="evidence/by_scene.csv">分场景结果</a><a href="README.md">复现说明</a><span id="hash"></span></footer>
+</main>
+</body>
+</html>

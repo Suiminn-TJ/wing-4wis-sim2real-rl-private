@@ -1,0 +1,120 @@
+{
+  "identity": {
+    "wheel": "68c4bc4f90aac6db760271f56bffa7ab0fccf3ee80f316986df880acd550ace9",
+    "code": {
+      "ride_spec.py": "127fc77049dd0477a00a4f7a926e04cb40c25561c54ef817e2fe4b9cb92cee92",
+      "ride_study.py": "316cca5d01cbc8e265fae4039ce4bb22c574878356482141364e23da20e275b7",
+      "split_turn.py": "a9e4fc425b09a22747d2c6016fdb14a5d995e5f8218f1bdeb6e62fde141311ec",
+      "innovation.py": "8104a8ca6ca45f25a920a2a6ea3868a47f60efc52e78386ad452401b3fc9e370",
+      "servo_audit.py": "eafb3ae9ce67876e789cef3333b1add1d6ff75a8c50c95a51fa056b4df967f97",
+      "wall_run.py": "c55452283c792c7fd7cdc96cee1e6004827f8f2cd7a6b80c105ab0c41333eae3",
+      "wheel_study.py": "f21fadfd450791a325ffb801831f5bf071a8bfdda1c65649fa300ad91e945573",
+      "station_check.py": "f40d4b74e311da7d755714bc8d95f3fed16943d902917e19d48cd963ec941369",
+      "steering_delay.py": "eebe048217cc5a27073f3f80bf65081a31b40912f83a7b5d07ed840532fa4b6c"
+    },
+    "wall_watch": "ad107ec64320e4ede03fa73fbbfac2dd731132e6a063fd998c03478a12b339c2",
+    "base_control": "178334a7ec410fc01c093c6441c382cdb369566062d1d489f70525bc21ea4148",
+    "plan": "c01ee8aecd86f372c7d9209a2eb22d995a78959b5dee2ef0e2a09b156762cd12",
+    "filter": {
+      "xy": 0.006,
+      "yaw": 0.013089969389957472,
+      "tau": 0.24
+    },
+    "description": {
+      "A": "Public position control and arrival protection.",
+      "W": "A with free yaw assigned to an existing stationary point by the steering cost.",
+      "F": "A with bounded command innovation filtering only.",
+      "G": "W with the same bounded command innovation filtering.",
+      "B": "G with partial moving turns approved by the continuous steering screen."
+    }
+  },
+  "arms": {
+    "A": "Public position control and arrival protection.",
+    "W": "A with free yaw assigned to an existing stationary point by the steering cost.",
+    "F": "A with bounded command innovation filtering only.",
+    "G": "W with the same bounded command innovation filtering.",
+    "B": "G with partial moving turns approved by the continuous steering screen."
+  },
+  "total": 3230,
+  "new": "fresh_ride",
+  "series": 940,
+  "expected_runs": 2117,
+  "archives": 1090,
+  "aliases": 23,
+  "quality": [
+    "no_motion_s",
+    "jerk_rms_m_s3",
+    "steering_total_deg",
+    "slip_mean_m_s"
+  ],
+  "extra": [
+    "xy_still_s",
+    "elapsed_s",
+    "dense_rms_m"
+  ],
+  "comparisons": [
+    [
+      "F",
+      "A"
+    ],
+    [
+      "G",
+      "W"
+    ],
+    [
+      "B",
+      "G"
+    ],
+    [
+      "W",
+      "A"
+    ],
+    [
+      "G",
+      "A"
+    ],
+    [
+      "B",
+      "A"
+    ]
+  ],
+  "method": "Main comparison F vs A. Also G vs W and B vs G. Contrast every proposal against A. Shared nuisance draws, physical state, first scan and calibration; device-angle check and all original gates required. New blind cohort of 30 routes by five starts. Regressions separated. A/F also checked on the two earlier short-transition cohorts plus the three named core tasks and the right-looking device. Repeated names never pooled.",
+  "gate": "At least 95 percent, no new lost starts or protection events in available strata, the 3 core tasks pass at all starts. At least 10 percent improvement in one quality metric with a negative upper bound and no positive lower bound for a quality, elapsed, XY stationary or RMS metric. Use 10000 paired draws, crossing shared starts with routes on the primary population. No change of defaults on insufficient evidence. Experimental multi-modal training remains disabled.",
+  "storage": "Full suffix-compressed tapes for all new cohort runs and every new failure. Original runs and exact aliases are referenced. Retain hashed stats, public replay receipt, and per-run steering/stop diagnostics of other successes, with deterministic rerun option.",
+  "files": {
+    "design.csv": "9325c74f444343a54369144938f4e7b1bdc71420f311c7e86b32586c1e418b62",
+    "jobs.json": "2017923e3ab0001835057486242ecca5b34dfd901a5503ec41118a39023c7541",
+    "plans.json": "795c4e983795a89b29ddc03a95bd8868fd73c3f747382f2d72dddcd8982db7cd",
+    "selection.csv": "2468d2116f7b238e15d2b88a59627027c121f9933ed89f8ccc6db327cb2e7bd8",
+    "tasks/P10_1461001.json": "55c22d7ef73d360b8a3e1b1f279c71ba42c84a90633c2695508b3e178e2bfc25",
+    "tasks/P10_1461002.json": "9f06a42714fb808febfb30a8ab5bd8f7a6bbe7e35445caab3596906186a0dced",
+    "tasks/P10_1461003.json": "9e98a76aa611a5ea3befac7b24fe7c57b8953637116ec4ec985c3b59d568dfde",
+    "tasks/P10_1461004.json": "69c8bcf4cb3bad89ad783fbc68721066b3107ec439de98f0ed471183bb09387c",
+    "tasks/P10_1461005.json": "4306d044559c54038d1de4ee108bad88f87e53a73180430d693ce17825ceb167",
+    "tasks/P10_1461006.json": "ffc7719bfb7d9931b902f81d4bcd2ea4a79a146d3e200cd9542e6144f7f70908",
+    "tasks/P10_1461007.json": "478e6942202c21ee5b80ddde906d01f47f583fcd7c1c36625de3926d875e86cd",
+    "tasks/P10_1461008.json": "cfeccafeffb224e9773b9ddf48107f663cf026dd6fb0fb0e2ad8db0bbfdb50ec",
+    "tasks/P10_1461009.json": "e3e590f80a0b08c16ad4f76283f07e32f3666b45af121a99bca1c714387b33fc",
+    "tasks/P10_1461010.json": "826299f573afb5d2dbc8293712ea3a6bd24222b24f217ee0950d2be356448ff3",
+    "tasks/P10_1461101.json": "2d659fcfb06bd1a7d2571f894351662e52c4631e491091c7a927267542ba6b40",
+    "tasks/P10_1461102.json": "72ef3e5aa4838214dca6db9982195a53ce80536ce8de4d6816a99766a8fed2c8",
+    "tasks/P10_1461103.json": "3a055b4b92c8f96c24af7da6d6222730f0c47266f970dfd7dde14f2419b3d45b",
+    "tasks/P10_1461104.json": "a0be55a1ce519d58bef6ae2d3a27c734f20e6344bfe605b541b7008ba8e836ba",
+    "tasks/P10_1461105.json": "d502add955820e2194139233e429310d3df3b078146cde7ece10f06e46a7dc56",
+    "tasks/P10_1461106.json": "ac60c1c30c910bfbf33454c6440d88638897014cdbca53b9f092234e4a03f1de",
+    "tasks/P10_1461107.json": "9c6fa158b9e30535b42053d7dd727053363f5be222dd4018c76d5dc2db51a106",
+    "tasks/P10_1461108.json": "0d22dab1ac8aaf4ec07c5b3a74786e3643f909df149bc4250aadc7d6135f23df",
+    "tasks/P10_1461109.json": "6e92c41f372ae1ee9c47ee8b4efd7c752998cc1b4f7af39ebcad26602745d797",
+    "tasks/P10_1461110.json": "4f07b2f13dfc03feb3aff2e760cad1da6931fe50cc653340c27cb2df3d9f6d3e",
+    "tasks/P10_1461201.json": "80177fd5f4e8538551497177009ce7bd2266696f8fef780241b4350fe1f9b259",
+    "tasks/P10_1461202.json": "45eaa882fbf9417b26c9326be6865b3434bd092cbaf1e566d01e60074466d1b2",
+    "tasks/P10_1461203.json": "3779c942d89e605283d36bc58e17c1a0ddb3fa185431790ae9d78de8fde5bfdb",
+    "tasks/P10_1461204.json": "7e0472cc6df3d2d49953351f13133cbc8a6ca8c6724361fcda6e3d06db591c17",
+    "tasks/P10_1461205.json": "ac8c0973c1a68a7639c4f913908919dda83c2f5b6154f09c9f041a3fe2833f42",
+    "tasks/P10_1461206.json": "58cc28af1551325731a8caebe58a8762f932c4b31f517764abe2a339bcf8d394",
+    "tasks/P10_1461207.json": "332673f20ee50eea8608d01f76a8b8024d86e55de06ad961c1b22fcab35a00f2",
+    "tasks/P10_1461208.json": "98193c50a3237be545853fb72fda6767e615166264a9b712d8a304ba18617bae",
+    "tasks/P10_1461209.json": "26f94e7f2928b86bbb583dc862b09b9d2bf496cfff8dca276e17b80445fef526",
+    "tasks/P10_1461210.json": "cee45f564a81380cfeb9d0efd6e7c1fdb5fc2398457cbf33ced241bbb5858b79"
+  }
+}

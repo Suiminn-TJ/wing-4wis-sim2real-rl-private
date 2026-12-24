@@ -1,0 +1,14 @@
+{
+  "lock": "a50e1c725b8a88ea88439a56e5e9d6add6ff2a0cceb4aeb06336effc4c3908a5",
+  "sha": "bc38845ab963b0a088c6a81a2307b4d235b8c580842a5d9ca279e13dc5e662af",
+  "n": 75,
+  "linked": 0,
+  "truth_steps": 1634380,
+  "ray_cells": 11749680,
+  "methods": {
+    "V17": 75
+  },
+  "verdicts": {
+    "wall_lost": 75
+  }
+}

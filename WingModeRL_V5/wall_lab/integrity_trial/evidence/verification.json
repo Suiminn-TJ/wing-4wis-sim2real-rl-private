@@ -1,0 +1,22 @@
+{
+  "lock": "0565530712f03b2777f2cb4618643f91e6799c7971d3a684e4505a9df268fd27",
+  "sha": "8ecd981fd71999d363adb86bb6970c32db9e5e1c210516745e743b8d54777d18",
+  "n": 510,
+  "linked": 146,
+  "truth_steps": 17301940,
+  "ray_cells": 124445520,
+  "methods": {
+    "V17": 255,
+    "I17": 255
+  },
+  "verdicts": {
+    "dock_miss": 58,
+    "interval_yaw": 29,
+    "fixed_yaw": 18,
+    "timeout": 10,
+    "turn": 1,
+    "sequence": 2,
+    "success": 282,
+    "direction_conflict": 110
+  }
+}

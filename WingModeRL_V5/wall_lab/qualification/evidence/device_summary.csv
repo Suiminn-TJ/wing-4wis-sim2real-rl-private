@@ -1,0 +1,7 @@
+﻿group,method,runs,total_zones,zones_met,complete_tasks,peak_in_passes,also_met_if_minus3,also_met_if_plus3
+look_right,V17,5,5,5,5,0.0855174005028232,0,2
+look_right,V34,5,5,5,5,0.07039704428933646,0,0
+look_right,L34,5,5,5,5,0.07158306692525684,0,0
+fresh_axis,V17,100,150,150,100,0.3981178376379262,11,7
+fresh_axis,V34,100,150,150,100,0.22051470228484504,13,17
+fresh_axis,L34,100,150,150,100,0.9272733656875403,12,17

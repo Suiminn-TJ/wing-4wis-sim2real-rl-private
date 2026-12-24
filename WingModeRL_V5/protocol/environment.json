@@ -1,0 +1,17 @@
+{
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "executable": "/home/wingrl/wing_mujoco_ws/.venv/bin/python",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "cwd": "/home/wingrl/wing_mujoco_v4",
+  "package": {
+    "mujoco": "3.17.0",
+    "scipy": "1.15.3",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pillow": "12.3.0",
+    "matplotlib": "3.10.9"
+  },
+  "library": "5c7ed4a1bb8a2617c3f59f9f3c88459957f1a9f88edb8aa460387f72766b0a55",
+  "cpu": "AMD Ryzen 7 6800H with Radeon Graphics"
+}

@@ -1,0 +1,12 @@
+{
+  "movie": "moving.mp4",
+  "scene": "P9",
+  "speed": 3.0,
+  "sha256": "ba55f7509bf3c6574ed93d9b28294e1ea9048c2ff6aede9072eaeaf6c636d5d2",
+  "traces": [
+    "P9__rolling__1026301__U",
+    "P9__rolling__1026301__R"
+  ],
+  "trace_hashes": "087f012df0ad5617cc6560abd3041860c70112a1f98e8ae81f2677d93d13c280 | 3f6dd0afd3243c65b230065995e23d504a3454d2d06c26ef8a4e3ba6511573a9",
+  "metric": "scan"
+}

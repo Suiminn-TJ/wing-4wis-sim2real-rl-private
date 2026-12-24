@@ -1,0 +1,50 @@
+{
+  "identity": {
+    "reach": "af579d3fddab0ca587281104b3ca5a584f123bc61f2eba4b730eb40c439d8236",
+    "script": "783a32d750f25e88afa33a09a5cf9a7fc58839c82569bb031c7ad7ad6ab4407d"
+  },
+  "total": 300,
+  "changed": [
+    "P10_1024100",
+    "P10_1024101",
+    "P10_1024105",
+    "P10_1024106",
+    "P10_1024111",
+    "P10_1024115",
+    "P10_1024119",
+    "P10_1024120",
+    "P10_1024122",
+    "P10_1024123",
+    "P10_1024124",
+    "P10_1024125",
+    "P10_1024126",
+    "P10_1024127",
+    "P10_1024128"
+  ],
+  "n_new": 150,
+  "status": "Post-hoc interaction analysis after seeing long stalls on P10_1024120. K was fixed before the original sweep.",
+  "primary": "All 30 previously observed sweep routes and all 5 starts. R vs K17 and R34 vs K34 isolate the free heading plan. K17 vs K34 isolates sensing horizon.",
+  "original": "Same raw ordered polyline, hard heading intervals, spins, controller, shield, public timing, dynamics and independent 1 ms examiner. No new live monitor.",
+  "denominator": "Reference identical plans by original lock, job, start, state and evidence SHA. Do not count as new simulations.",
+  "statistics": "10,000 joint resamples of route and session. Quality on mutual successes only.",
+  "entries": {
+    "jobs.csv": "d8b61b2c5dc5f763db5c69729c128cd9b6c48c4510bf6ec04bd8f75161266a35",
+    "jobs.json": "837e47f2730f95f16b9dedb5a8a01d6ee40c50c4a88a2406427f59ef593bdb47",
+    "plans.json": "3b0778a4f85230d82d7afa1aa97358a53c4516b39d665b94769e32a4254cfb2c",
+    "scenes/P10_1024100.json": "7edce0e600330501be0cf6094796a8ec51096e6aaa3d8c42cfa38ee7c306ba99",
+    "scenes/P10_1024101.json": "3bed313ef9fe386b515a0d60aa98815f442719c4dbfd1e77463711322035394b",
+    "scenes/P10_1024105.json": "07e91a696a6ea65df973b862180fd086749ebace78ac419c35e5f758fada76d2",
+    "scenes/P10_1024106.json": "51031e694d8ae84d9dfd7955593341bc0b28285b0912c430eecaf5f516dd1915",
+    "scenes/P10_1024111.json": "e3e342c6b89312129658d21659cbe5575fbd52d9cccb0b921be26486e6a658ae",
+    "scenes/P10_1024115.json": "72b3ae8a319b8d1bdedfb32c7465454e6e0e434f200daedc4a4fc0f529802719",
+    "scenes/P10_1024119.json": "3fb6f27cb9b21bafff7968f4bef41986172dc977b2513dd611816308dfcd7ea6",
+    "scenes/P10_1024120.json": "6977257dd3705f1444b0dc66a00ec4fcaaecae6c74c0bef7223ea860f13a84b5",
+    "scenes/P10_1024122.json": "ea378b69b3dadfb48198649414cb8143231f6ba35ba0c8bede1a19c310afc6f8",
+    "scenes/P10_1024123.json": "7b639e074eb9ecfefbeb17196647c36ddd20e69e54124272e48fdcca0b285af1",
+    "scenes/P10_1024124.json": "13a741156c473f4d8a959e4fd284f01bcf8af2939debd168f1946d6bcf70ccbe",
+    "scenes/P10_1024125.json": "e476ba5acc9aaf353d61742f7ccabf285769e2f452e9bb3641daa5f585fc608c",
+    "scenes/P10_1024126.json": "ca9c08f4579f92773684b0cd124ddad3b706e738ec2505b248a3d038817407e8",
+    "scenes/P10_1024127.json": "5c1eea8831d1d48f91b8c89a67bcda8eb83dd141f8d36f7a6be6f163260249f0",
+    "scenes/P10_1024128.json": "7e4313ce0c950e0db9d38900cf16a7f1bf19a9a84d92dfb151599f7ad666ee43"
+  }
+}

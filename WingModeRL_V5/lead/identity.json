@@ -1,0 +1,18 @@
+{
+  "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4",
+  "sources": {
+    "v5_lead.py": "ce0e1171f4e1235dd0a97c263401a34def8c370e27ede0e4bf7f7e4c35ba2c57",
+    "v5_watchdog.py": "62a6f04d021161465f8f5b0ce9f3e4b4da8d2a9af8a7bbe33903ba7843bd0b41",
+    "v5_faults.py": "7153fbf521fed3c125d417c1853fd940b99e4f13172eed3b91999bdaa1a5fe33"
+  },
+  "selection": "430e6386170e1e1edea2608e20c6154622ebe1c556e4941020137536a2ed9ef9",
+  "leads_ms": [
+    20,
+    200,
+    1000,
+    2000
+  ],
+  "retrospective": true,
+  "parent_runs": 29,
+  "branches": 116
+}

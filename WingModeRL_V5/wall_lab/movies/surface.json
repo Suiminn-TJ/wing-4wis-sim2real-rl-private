@@ -1,0 +1,12 @@
+{
+  "movie": "surface.mp4",
+  "scene": "P10_998000",
+  "speed": 2.0,
+  "sha256": "d830becdc154ca0e19cdffb02304f7dbd539015cb48140f50dfe8dc8ac6efca4",
+  "traces": [
+    "P10_998000__check_yaw__1000801__H",
+    "P10_998000__check_yaw__1000801__J"
+  ],
+  "trace_hashes": "87c29ac131f3c1a82bfb58b084b440d8ddb1725b8415971b1d73ad97925b400b | cfaa0c56ae468800d4cd12370dcfe589f306d290f70535717c65d98f2c4e7e7c",
+  "metric": "pos"
+}

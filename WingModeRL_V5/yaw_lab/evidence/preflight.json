@@ -1,0 +1,9 @@
+{
+  "new_study": "91207521afbe447401431d391c86e571b49486ef560903b4063deb6447d7a4a8",
+  "old_study": "1859b37b1ef3f72fe83fe73261b4e987b5e4ea44e09d17dae53718f2b6ba73f3",
+  "simulation_outputs": 0,
+  "change": "Correct prior record type check from config object to profile identifier, and separately validate settings against protocol/profiles.json. No test inputs or controller changed.",
+  "new_lock": "88D4456A6D240D10311D6C19F13D98BE92F5F52F12966BC7DCCAAAB50CDB8052",
+  "prior": "2026-12-20T22:50:45.9944911+08:00",
+  "old_lock": "00bc0aebba0dce3857a38275e2c77d8e5702af5c84c421cb101e5010c07ba1cb"
+}

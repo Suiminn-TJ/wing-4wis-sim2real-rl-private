@@ -1,0 +1,12 @@
+{
+  "movie": "map.mp4",
+  "scene": "P1",
+  "speed": 2.0,
+  "sha256": "0bfbee61c7bdff296955faecd2ac6585299c1c995ea210909cd138ac438a7870",
+  "traces": [
+    "P1__rotated_map__986101__Y",
+    "P1__rotated_map__986101__H"
+  ],
+  "trace_hashes": "134185f392260a47c6b51f3d68ba7c2b8795a1b77a819ff82f1cefec54bd021a | ede4ffdcc54f730cc24d3e147c30479689bcfc49c6b4bf416b4258713c7e9bae",
+  "metric": "pos"
+}

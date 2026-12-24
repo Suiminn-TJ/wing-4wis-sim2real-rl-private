@@ -1,0 +1,6 @@
+﻿profile,n,alarms,ever_observable,effective_runs,passed_before,passed_after,released_before,released_after,release_change_pp,low,high,lost_passes,abort_released,unsafe_issue,collision,short_alarms,short_observable,max_alarm_s,max_travel_until_alarm_m,max_post_trigger_mm,max_stable_ms,max_release_s,max_peak_deg
+crawl_m3,25,25,25,25,0,0,25,25,0.0,0.0,0.0,0,25,0,0,0,0,8.0,0.4925058142139952,13.945403373513436,180.0000000000006,4.640000000000001,3.169199555274747
+crawl_p3,25,25,25,25,4,0,25,25,0.0,0.0,0.0,4,25,0,0,0,0,6.3,0.4925962540988821,13.638828000235248,180.0000000000006,4.58,3.1291698318779186
+crawl_zero,25,0,25,5,25,25,25,25,0.0,0.0,0.0,0,0,0,0,0,0,,,,,,
+crawl_m1,25,0,25,5,25,25,25,25,0.0,0.0,0.0,0,0,0,0,0,0,,,,,,
+crawl_p1,25,0,25,5,25,25,25,25,0.0,0.0,0.0,0,0,0,0,0,0,,,,,,

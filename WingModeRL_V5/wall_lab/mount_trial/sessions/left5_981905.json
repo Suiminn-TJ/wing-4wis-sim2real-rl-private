@@ -1,0 +1,21 @@
+{
+  "key": "0b18878507298c4cfc3bd973a62ceb37468711a05d1ad49cd1c453e5ccca4980",
+  "result": {
+    "qualified": true,
+    "seen": 97,
+    "two_axis": 71,
+    "span_m": 2.3840531961711875,
+    "fit_deg": 5.017283151496981,
+    "split_deg": 0.0037364601556287196,
+    "rms_mm": 1.6993417129187693,
+    "reason": "accepted",
+    "calibrated_mount_deg": 5.017283151496981,
+    "seed": 981905,
+    "condition": "left5",
+    "source_sha": "a4a1c33f6323196c1bbed64f2b73ea4f40733724f54e7c82468c5d334119932a",
+    "source_s": 9.6,
+    "injected_deg": 5.0,
+    "residual_deg": 0.01728315149698112
+  },
+  "evidence": "b375cbbe686569d83b1984a979cdb8aac312a40f3f0a201878a34fed7bfb6d3c"
+}

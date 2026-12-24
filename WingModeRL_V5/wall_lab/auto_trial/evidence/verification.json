@@ -1,0 +1,16 @@
+{
+  "lock": "b18e80a71a34842ecb8b7fb80298b51a3544510e5b141c240cd46825eeb7c486",
+  "sha": "08ca1e62eeb9d53a0b03327e97119ec60fdd1aeaad9a3dac99b379b21e2370bf",
+  "n": 300,
+  "linked": 150,
+  "truth_steps": 10774840,
+  "ray_cells": 77495040,
+  "methods": {
+    "K17": 150,
+    "K34": 150
+  },
+  "verdicts": {
+    "success": 290,
+    "wall_lost": 10
+  }
+}

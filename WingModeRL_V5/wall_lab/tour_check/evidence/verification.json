@@ -1,0 +1,18 @@
+{
+  "lock": "2236382c8910042446491b235ed1d55099529e7ba05793e7d4e3f54ebc9ce6e0",
+  "sha": "5d3a1d3489fc4c8ff5c5b9e03249f12444267001827bba243c1b86b5e26e97a7",
+  "n": 450,
+  "linked": 0,
+  "truth_steps": 39624320,
+  "ray_cells": 285161040,
+  "methods": {
+    "X17P": 150,
+    "X17A": 150,
+    "X34A": 150
+  },
+  "verdicts": {
+    "success": 434,
+    "no_progress": 1,
+    "time_reserve": 15
+  }
+}

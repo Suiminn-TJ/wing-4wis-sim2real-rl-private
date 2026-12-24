@@ -1,0 +1,28 @@
+{
+  "receipts": 2515,
+  "by_folder": {
+    "flow_check/delay/cases": 205,
+    "flow_check/runs/fresh_flow": 617,
+    "ride_check/runs/core": 80,
+    "ride_check/runs/fresh_entry": 143,
+    "ride_check/runs/fresh_join": 600,
+    "ride_check/runs/fresh_ride": 745,
+    "ride_check/runs/fresh_tour": 5,
+    "scan_range/cases/fresh_wheel": 120
+  },
+  "origins": {
+    "receipt": 646,
+    "stored": 1421,
+    "parent": 418,
+    "source": 30
+  },
+  "restored_failure_records": 136,
+  "reasons": {
+    "delay/time_reserve": 23,
+    "flow/wall_lost": 27,
+    "ride/wall_lost": 55,
+    "ride/time_reserve": 2,
+    "range/wall_lost": 29
+  },
+  "scope": "Includes referenced parent runs and unfinished comparison arms. Not a success denominator."
+}

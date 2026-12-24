@@ -1,0 +1,41 @@
+{
+  "key": {
+    "script": "62a6f04d021161465f8f5b0ce9f3e4b4da8d2a9af8a7bbe33903ba7843bd0b41",
+    "deps": "7153fbf521fed3c125d417c1853fd940b99e4f13172eed3b91999bdaa1a5fe33",
+    "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4",
+    "original_sha": "4d09087cfe5101523a4f388aece296add1529779647304ab43a478661a9f44be",
+    "digest": "e86c40d7552cdaca2e7dfd823241af365b7d0851991748c020c925d9b55091de",
+    "trigger": "no_progress",
+    "cut_s": 34.0
+  },
+  "detail": {
+    "fault_time_s": 34.0,
+    "speed_mps": 0.0010514175275585338,
+    "yaw_rate_rad_s": -0.000830612829228443,
+    "age_ms": 0.0,
+    "moving": 0,
+    "trigger_s": 34.0,
+    "detection_ms": 0.0,
+    "stable_ms": 0.0,
+    "drift_mm": 0.22181895771090537,
+    "rotation_deg": 0.047177344851086406,
+    "post_trigger_mm": 0.22181895771090537,
+    "post_trigger_deg": 0.047177344851086406,
+    "nonzero_after_abort": 0,
+    "stale_nonzero": 0,
+    "elapsed_s": 37.22,
+    "release_s": 3.219999999999999,
+    "confirmed_end": true,
+    "owner": 0,
+    "safe": 1,
+    "collisions": 0,
+    "floor_m": 0.11181922514768994,
+    "reason": "no_progress",
+    "native_exit": "dock_miss",
+    "ok": 0,
+    "final_speed_mps": 6.306819543940123e-06,
+    "final_yaw_rate_rad_s": 5.783294276064741e-07,
+    "prefix_sha": "e86c40d7552cdaca2e7dfd823241af365b7d0851991748c020c925d9b55091de"
+  },
+  "tail_sha": "447ee90af9efdf3bef66d743ef60ac51829525bcd77f23c153981105fa8b7eb2"
+}

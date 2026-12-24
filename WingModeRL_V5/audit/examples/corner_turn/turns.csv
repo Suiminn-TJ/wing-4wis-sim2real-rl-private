@@ -1,0 +1,2 @@
+﻿leg,start_s,end_s,expected_deg,actual_deg,radius_m,drift_m,reverse_deg,ok
+1,8.623,14.17,-90.0,-86.0124585825069,0.006498615514092234,0.002733457038257648,-0.0,True

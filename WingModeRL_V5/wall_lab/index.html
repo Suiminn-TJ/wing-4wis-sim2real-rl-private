@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>走廊定位与车身姿态 · WingModeRL V5</title>
+<link rel="icon" href="../web/mark.svg"><link rel="stylesheet" href="theme.css">
+<script defer src="catalog.js"></script><script defer src="monitor.js"></script><script defer src="selector.js"></script><script defer src="motion_data.js"></script><script defer src="motion.js"></script>
+</head>
+<body>
+<header>
+ <nav>
+  <a class="brand" href="index.html"><img src="../web/mark.svg" width="30" height="30" alt="">WingMode<span>RL</span><b>V5</b></a>
+  <a href="#player" class="nav current">定位与姿态</a><a class="nav" href="#results">配对结果</a><a class="nav" href="#runs">试次库</a>
+  <a id="studio" href="#how">开始手绘 ↗</a>
+  <span id="host">本机仿真</span>
+  <a class="edit" id="editor" href="../index.html">绘制新路径 <span>↗</span></a>
+ </nav>
+</header>
+<main>
+ <div class="downloads"><strong>V5-OMNI 冻结版</strong><span>手绘路线 290 / 300　核心回归 40 / 40　10 次失锁均已停稳交权</span><a href="frozen/groups.csv">分组数据</a><a href="frozen/changed.csv">平滑对照</a><span>下方保留历史对照。</span></div>
+ <section id="player">
+  <div class="title"><div><div class="eyebrow">CORRIDOR SIMULATION　 /　 M U J O C O</div>
+  <h1>走廊定位与车身姿态</h1></div><div class="chooser"><label for="example">配对回放</label><select id="example"></select></div></div>
+  <div class="jump" aria-label="常用回放">
+   <button data-example="shared">设备向右看</button><button data-example="inspection">多段巡检</button><button data-example="tour">折返与掉头</button><button data-example="entry">进点前定向</button><button data-example="fresh">新折线对照</button><button data-example="coverage">测距与停车</button><button data-example="joined">同向合转</button><button data-example="bend">拐点停转</button><button data-example="neighbor">邻束取样</button><button data-example="nearmiss">覆盖不足</button>
+   <button data-example="lostpair">同机退化</button><button data-example="rangejoint">预检漏报</button><button data-example="veto">掉头超时</button><button data-example="midscan">行驶中断流</button>
+  </div>
+  <div class="intro"><p id="lead">从同一初态重放两次仿真。所有轨迹和测距来自已保存的原始记录。</p><a id="video" href="movies/map.mp4" target="_blank" rel="noopener">观看 3D 视频 ↗</a></div>
+  <div class="readout"><div class="lane a" id="a"></div><div class="lane b" id="b"></div></div>
+  <div class="stage">
+   <div class="map box">
+    <div class="bar"><h2 id="title">车体实际轨迹</h2><div class="toggle" role="group" aria-label="地图图层"><button id="raw" aria-pressed="true">原定位</button><button id="fit" aria-pressed="false">校正后</button><button id="zoom" aria-pressed="false">局部放大</button></div></div>
+    <div class="chartmap"><canvas id="plan" aria-label="俯视图。箭头为车头，虚线为定位输入"></canvas></div>
+    <div class="legend"><i class="gray"></i>原线<i class="amber"></i>强制朝向<i class="blue"></i><span id="mapA">对照</span><i class="green"></i><span id="mapB">候选</span><i class="purple"></i>原定位</div>
+   </div>
+   <div class="scope box">
+    <div class="bar"><h2>测距回波</h2><select id="scanChoice" aria-label="测距回放方案"><option value="1">右侧方案</option><option value="0">左侧方案</option></select></div>
+    <div class="chartscan"><canvas id="scanner" aria-label="传感器坐标下的有限视距回波，前方朝上"></canvas><span id="signal"></span></div>
+    <div class="sensor" id="echo"></div>
+   </div>
+  </div>
+  <div class="timeline box">
+   <div class="controls"><button id="play" title="播放或暂停，空格键">▶</button><output id="clock">0.00 s</output>
+    <input type="range" id="range" aria-label="仿真秒数" step=".02" min="0" max="1" value="0"><span id="duration"></span>
+    <select id="pace" aria-label="回放速度"><option value=".25">0.25×</option><option value="1">1×</option><option value="2" selected>2×</option><option value="4">4×</option></select>
+    <button id="resample" hidden title="跳至下一帧邻束尝试。图顶绿点表示用于更新，褐点表示未采用。">下个邻束帧</button><button id="event">定位到事件</button>
+   </div>
+   <div class="chartbar"><select id="metric" aria-label="切换显示指标"><option value="xy">位置估计误差 / mm</option><option value="yaw">航向估计误差 / °</option><option value="body">车身跟踪角差 / °</option><option value="device">实际设备方向误差 / °</option><option value="gap">真实净空 / mm</option><option value="speed">行驶速度 / m·s⁻¹</option><option value="age">定位观测年龄 / ms</option></select>
+    <div id="cursor"></div></div>
+   <canvas id="curve" tabindex="0" aria-label="按仿真时间绘制指标，单击或用左右键定位"></canvas>
+   <div class="foot" id="note"></div>
+  </div>
+  <div id="message" role="status"></div>
+ </section>
+ <section id="results">
+  <div class="title"><div><div class="eyebrow">MATCHED EVALUATION</div><h2 class="section">相同初态下的表现</h2></div>
+   <select id="compare" aria-label="选择对照组"></select></div>
+  <div id="approachNav"><a href="#direct">精确位姿</a><a href="#selectors">学习与换模</a><a href="#steering">转身时机</a><a href="#servo">轮角反馈</a><a href="#latency">转向延迟</a><a href="#ride">平顺与转身</a><a href="#crossed">偏差组合</a><a href="#returnLimit">有效测距</a><a href="#figures">图表与数据 ↓</a></div>
+  <div class="result box"><div class="score" id="score"></div><div class="scroll"><table><thead><tr><th>方案</th><th>通过 / 总数</th><th>碰撞</th><th>未确认交权</th><th>近停 s</th><th>横向 RMSE mm</th><th>耗时 s</th></tr></thead><tbody id="stats"></tbody></table></div><p id="limits"></p>
+    <details class="qpanel" id="quality"><summary>运动品质与配对差值</summary><div class="scroll"><table>
+    <thead><tr><th>指标</th><th>基准</th><th>对照</th><th>对照减基准</th><th>95% 配对区间</th><th>样本对</th></tr></thead><tbody id="qualityRows"></tbody>
+    </table></div></details>
+  </div>
+  <div class="result box" id="direct" hidden>
+   <div class="title"><div><div class="eyebrow">DIRECT POSE　 /　 D2</div><h3>只看路径规划与控制</h3></div><select id="dcase" aria-label="切换精确定位对照"></select></div>
+   <div class="scroll"><table><thead><tr><th>方案</th><th>通过 / 总数</th><th>碰撞</th><th>未确认交权</th><th>强制区峰值 °</th><th>必经点峰值 mm</th><th>旋转偏移峰值 mm</th><th>横向 RMSE mm</th></tr></thead><tbody id="drows"></tbody></table></div>
+   <p id="dtext" class="foot"></p>
+   <div id="dlaunch" hidden><label>路径 <select id="droute"></select></label><label>初态与结果 <select id="dstart"></select></label>
+    <a id="dold" href="#how">复制原方案</a><a id="dnew" href="#how">复制新方案</a>
+   </div>
+   <details class="qpanel"><summary>共同通过的运动品质</summary><div class="scroll"><table><thead><tr><th>指标</th><th>基准</th><th>对照</th><th>对照减基准</th><th>95% 配对区间</th><th>样本对</th></tr></thead><tbody id="dquality"></tbody></table></div></details>
+  </div>
+  <div class="result box" id="selectors" hidden>
+   <div class="title"><div><div class="eyebrow">SAME PLAN　 /　 D2</div><h3>航向规划相同，换模能改善运动吗</h3></div><select id="mcase" aria-label="选择与全向方案对照的策略"></select></div>
+   <div class="scroll"><table><thead><tr><th>控制方案</th><th>通过 / 总数</th><th>≥2 模态占比</th><th>主动请求</th><th>平均换模</th><th>碰撞</th><th>未交权</th><th>通过组近停 s</th></tr></thead><tbody id="mrows"></tbody></table></div>
+   <p id="mtext" class="foot"></p>
+   <details class="qpanel"><summary>仅在双方都完成时比较运动品质</summary><div class="scroll"><table><thead><tr><th>指标</th><th>全向</th><th>所选方案</th><th>差值</th><th>95% 配对区间</th><th>样本对</th></tr></thead><tbody id="mquality"></tbody></table></div></details>
+   <p id="mfork" class="foot"></p>
+   <p class="foot"><a href="movies/fork.mp4">37.20 秒请求 SPIN 后触发时间保护 ↗</a>　 <a href="movies/saving.mp4">CRAB 节省 0.72 秒的案例 ↗</a></p>
+   <details class="qpanel" id="mexplore"><summary>在同一路线和初态下对比六次执行</summary>
+    <div id="mlaunch"><label>路线 <select id="mroute"></select></label><label>初态 <select id="mstart"></select></label></div>
+    <div class="scroll"><table><thead><tr><th>方案</th><th>结果</th><th>换模</th><th>近停 s</th><th>总时长 s</th><th>横向 RMSE mm</th><th>多选 / 决策</th></tr></thead><tbody id="mruns"></tbody></table></div>
+    <p id="mlink" class="foot"></p>
+   </details>
+   <p class="foot">全向执行不启用选模菜单。多选表示在原动作掩码和执行约束下仍有至少两个运动模态。主动请求只统计当时能保留原模式的换模。PPO 的三个冻结权重共享同样的 150 组初态，置信区间按路线、初态和权重配对重采样。</p>
+  </div>
+  <div class="result box" id="steering" hidden>
+   <div class="title"><div><div class="eyebrow">STEERING　 /　 4WIS</div><h3>把大角度转向安排在起点和拐点</h3></div><select id="scase" aria-label="切换舵轮对照任务"></select></div>
+   <p id="sintro" class="foot"></p>
+   <p class="foot"><a href="movies/axle.mp4">看同一条巡检路线的三维对照与四轮仿真转角 ↗</a></p>
+   <div class="scroll"><table><thead><tr><th>方案</th><th>通过 / 总数</th><th>新增转身</th><th>碰撞</th><th>未交权</th><th>近停 s</th><th>低平移转动 s</th><th>低平移合计 s</th><th>总时长 s</th></tr></thead><tbody id="srows"></tbody></table></div>
+   <p id="stext" class="foot"></p>
+   <details class="qpanel" open><summary>两边都通过的试次</summary><div class="scroll"><table><thead><tr><th>指标</th><th>进点前定向</th><th>舵轮对照</th><th>对照减基准</th><th>95% 配对区间</th><th>样本对</th></tr></thead><tbody id="squality"></tbody></table></div></details>
+   <details class="qpanel" id="sdemo"><summary>按路线查结果并复制到编辑器</summary>
+    <div id="slaunch"><label>路线 <select id="sroute"></select></label><label>初态 <select id="sstart"></select></label></div>
+    <div class="scroll"><table><thead><tr><th>方案</th><th>结果</th><th>已交权</th><th>近停 s</th><th>低平移合计 s</th><th>总时长 s</th></tr></thead><tbody id="sruns"></tbody></table></div>
+    <p id="slink" class="foot"></p></details>
+   <p id="sdiag" class="foot"></p>
+   <p class="foot">近停表示平移速度低于 18 mm/s，且角速度低于 0.035 rad/s。低平移合计还包括原地转身，均扣除任务驻留及退出过程。舵轮大幅回转指一次连续近停中至少一个实测轮角跨度达到 120°。计入这一段的全部时长，仅反映同时出现的现象。</p>
+  </div>
+  <div class="result box tuning" id="servo" hidden>
+   <div class="title"><div><div class="eyebrow">STEERING FEEDBACK　 /　 20 ms</div><h3>右后轮在等待什么</h3></div><a href="movies/axle.mp4">查看这条路线的三维回放 ↗</a></div>
+   <p class="foot">P10_1213209　·　初态 1219701　·　进点前定向。拖动时间轴对比逆解、交给执行器的目标和关节实测值。空缺处缺少可独立复算的目标。</p>
+   <div id="servoLegend"><span>独立复算角</span><span>下发角</span><span>关节反馈</span><span>复算目标跨越 120°</span></div>
+   <div id="servoPlot"><canvas id="servoGraph" aria-label="右后轮转向角时序" role="img"></canvas></div>
+   <div class="opts"><button type="button" id="servoPrev">上一次跳变</button><input type="range" id="servoTime" min="0" step="1" aria-label="逐帧时刻"><button type="button" id="servoNext">下一次跳变</button></div>
+   <div class="readout" id="servoStats" aria-live="polite"></div>
+   <p class="foot" id="servoText"></p>
+  </div>
+  <div class="result box tuning" id="latency" hidden>
+   <div class="title"><div><div class="eyebrow">STEERING LATENCY　 /　 FIFO</div><h3>转向指令晚到会怎样</h3></div>
+    <select id="delayRoute" aria-label="选择延迟测试路线及方案"></select></div>
+   <p class="foot">仅更改转向指令传输时间。每一行都与同一任务、同一初态的 60 ms 标称条件配对。耗时和近停取本行通过者均值，净空取全部试次最小值。</p>
+   <div class="scroll"><table><thead><tr><th>延迟 ms</th><th>通过 / 总数</th><th>新增通过</th><th>新增失败</th><th>耗时 s</th><th>近停 s</th><th>每次目标跳变</th><th>净空 mm</th><th>未交权</th></tr></thead><tbody id="delayRows"></tbody></table></div>
+   <div class="opts"><label>对照延迟 <select id="delayValue"></select></label><label>初态 <select id="delaySeed"></select></label></div>
+   <p class="foot" id="delayDiff"></p><p id="delayCase" class="foot"></p>
+   <details class="qpanel"><summary>逐次结果与计量范围</summary><div class="scroll"><table><thead><tr><th>延迟 ms</th><th>结果</th><th>全程含退出 s</th><th>近停 s</th><th>四轮跳变合计</th><th>净空 mm</th></tr></thead><tbody id="delayTrial"></tbody></table></div><p class="foot" id="delayNote"></p></details>
+  </div>
+  <div class="result box tuning" id="ride" hidden>
+   <div class="title"><div><div class="eyebrow">MOTION QUALITY　 /　 PAIRED TRIALS</div><h3>转身规划与平顺性</h3></div><select id="rideStudy" aria-label="选择运动方案对照"></select></div>
+   <div class="opts"><label>路线集 <select id="rideGroup"></select></label></div>
+   <p class="foot">A 在进点之前调整朝向，W 进一步考虑舵轮反转代价。F 和 G 分别在 A 和 W 上过滤控制修正量，B 在 G 的基础上允许边走边转。联合转身试验中，L 重新分配自由区航向，P 只改自动转身的速度和制动，J 同时应用这两项改动。三者都以 G 为基础。P 在编辑器中记为 X17H。定位时效、进度、安全检查和真值验收使用原数据。</p>
+   <div class="scroll"><table><thead><tr><th>方案</th><th>通过 / 总数</th><th>碰撞</th><th>未交权</th><th>近停 s</th><th>加加速度 m/s³</th><th>轮角变化 °</th><th>耗时 s</th><th>横向 RMSE mm</th></tr></thead><tbody id="rideRows"></tbody></table></div>
+   <div class="opts"><label>对照 <select id="rideCompare"></select></label><span class="foot">运动品质列为各方案通过者均值。配对比较仅计共同通过者。</span></div>
+   <p id="rideSummary" class="foot"></p>
+   <details class="qpanel" open><summary>配对变化及 95% 区间</summary><div class="scroll"><table><thead><tr><th>指标</th><th id="rideBase">基准</th><th id="rideArm">对照</th><th>对照减基准</th><th>95% 配对区间</th><th>样本对</th></tr></thead><tbody id="rideQuality"></tbody></table></div></details>
+   <details class="qpanel" id="rideDetails"><summary>查看具体路线和初态</summary>
+    <div class="opts"><label>路线 <select id="rideRoute"></select></label><label>初态 <select id="rideSeed"></select></label></div>
+    <div class="scroll"><table><thead><tr><th>方案</th><th>结果</th><th>记录</th><th>总时长 s</th><th>近停 s</th><th>加加速度 m/s³</th><th>四轮目标跳变</th><th>净空 mm</th><th>姿态误差 °</th></tr></thead><tbody id="rideRuns"></tbody></table></div>
+    <p id="rideHint" class="foot"></p></details>
+   <p class="foot" id="rideEvidence"></p>
+  </div>
+  <div class="result box tuning" id="crossed" hidden>
+   <div class="title"><div><div class="eyebrow">INSTALLATION　 /　 MAP HEADING</div>
+    <h3>设备装偏和定位偏转分别会怎样</h3></div><select id="crossArm" aria-label="方案"></select></div>
+   <p class="foot">在已知困难路线 P10_1213209 上固定几何和 60 ms 转向延迟。每个条件用相同的 10 个新增初态。设备按标称 +25° 安装，实际角度取 +22° 或 +28°。每种安装误差使用 5 组独立采集的仿真标定记录。</p>
+   <div class="scroll"><table><thead><tr><th>定位系偏转</th><th>设备安装偏差</th><th>通过 / 总数</th><th>新增通过</th><th>新增失败</th><th>通过者最小剩余时间 s</th><th>平均近停 s</th><th>最小净空 mm</th></tr></thead><tbody id="crossRows"></tbody></table></div>
+   <div class="opts"><label>偏差组合 <select id="crossPair"></select></label><label>初态 <select id="crossSeed"></select></label></div>
+   <p class="foot" id="crossHint"></p>
+   <div class="scroll"><table><thead><tr><th>方案</th><th>结果</th><th>执行 s</th><th>退出 s</th><th>剩余 s</th><th>近停 s</th><th>姿态误差 °</th></tr></thead><tbody id="crossTrial"></tbody></table></div>
+   <p class="foot">得失按相同条件对比 A。剩余时间按 125 秒执行预算扣除执行时长，交权单独计时。个别任务接近预算时，一次额外的舵轮调整也可能导致保护退出。已知难例的重复测试只说明该路线的情况。</p>
+  </div>
+  <div class="result box tuning" id="returnLimit" hidden>
+   <div class="title"><div><div class="eyebrow">RANGING　 /　 CLOSED LOOP</div>
+    <h3>定位丢失前还看得到几面墙</h3></div><select id="scanSet" aria-label="有效测距试验组"></select></div>
+   <p class="foot">从起点重跑，改变可用首回波的距离上限。每圈 720 束、100 ms，保持原噪声、丢束、墙面匹配和时效要求。此处的有效测距是假设的可用观测范围，未测量实车。</p>
+   <div class="scroll"><table><thead><tr><th>方案</th><th>距离 m</th><th>通过 / 总数</th><th>定位丢失</th><th>碰撞</th><th>未交权</th><th>近停 s</th><th>航向估计 RMS °</th><th>横向 RMSE mm</th></tr></thead><tbody id="scanRollouts"></tbody></table></div>
+   <p class="foot" id="scanSummary"></p>
+   <div id="rangeCI"><div class="opts"><label>对照 <select id="scanDiff"></select></label></div><p id="scanGain" class="foot"></p>
+    <details class="qpanel"><summary>共同通过者的配对差值</summary>
+    <div class="scroll"><table><thead><tr><th>指标</th><th>基准</th><th>对照</th><th>差值</th><th>95% 配对区间</th><th>样本对</th></tr></thead><tbody id="scanQuality"></tbody></table></div></details></div>
+   <div class="opts"><label>路线 <select id="scanPath"></select></label><label>初态 <select id="scanStart"></select></label><label>方案 <select id="scanLaw"></select></label></div>
+   <p class="foot" id="scanCaption"></p>
+   <div class="scroll"><table><thead><tr><th>距离 m</th><th>整程结果</th><th>含退出 s</th><th>最小净空 mm</th><th>回波数</th><th>线段数</th><th>方向扇区</th><th>最后一帧</th><th>观测年龄 ms</th></tr></thead><tbody id="scanTrial"></tbody></table></div>
+   <p id="scanLast" class="foot"></p>
+  </div>
+  <details><summary>怎么理解这些数值</summary>
+   <p>判定沿原始路段顺序逐毫秒检查。到达终点、满足必经点、强制朝向和指定旋转后还需停稳、完成交权。停车保护触发仍算任务失败。未到达的姿态区不按零误差记录。</p>
+   <p>位置估计误差是定位结果相对仿真真值的平面距离。航向估计误差是估计车头减去真实车头。车身跟踪角差是实际朝向减去当前路段的参考朝向。自由段的参考朝向由规划器给出。转向段按有向角度验收。转动过程中的角差显示到目标角的剩余量，持续朝向要求按标注区间另行检查。</p>
+   <p>69 mm 属于原预测制动检查。53 mm 是仿真真值保护边界，50 mm 是几何底线。曲线使用每个控制周期内的最小真实净空。某侧提前结束后停在该侧末帧，不外推后续运动。</p>
+   <p>额外测距采用 720 束二维仿真，量程 1.7 m，采样 10 Hz，依赖静态正交墙面、可信初始朝向象限和设备外参。测距点始终在传感器坐标内显示。超时、遮挡及外参误差需要单独核查。这些结果不能证明实体雷达或板端性能。</p>
+   <p>“同一台雷达”用于测距与指定方向共用一套安装座的任务。Z17 只将独立标定值用于定位，X17 同时用它换算车头目标。保留车头、过点和交权验收，再按真实设备方向复核每个区间。不同设备需要各自的安装角。</p>
+   <p>手绘仿真默认使用精确定位的 V5-ENTRY。早期墙面实验的 V17 带自由区提前规划、逐束运动校正和停滞保护，假设测距安装参数已知。V34 增加有效测距，L34 另做指令平滑。Z17 使用另一条独立标定路线的结果，标定约 9.5 秒，未计入任务耗时。校准测距方向不会自动校准巡检设备的任务轴。</p>
+   <p>I17 用最近 4 秒核对轮速和墙面位移。D17 可以保留更长的连续历史，最多 15 秒，估计所需的位移跨度仍为 0.45 米。二者只会触发退出。低速、滑移或可见范围不足时可能无法判断，也可能叫停本可完成的任务。历史记录不延长观测时效。</p>
+   <p>R24 和 R34 分别假定有效回波可达 2.4 m 和 3.4 m，只用于分析测距不足。每次试验的结果按各自传感器条件判定，不能替代 1.7 m 下的结果。</p>
+   <p>逐束试验的 G 使用同时采集参考，U 直接使用一圈回波，R 根据采集时刻修正。R 的扫描图用橙色显示原始点，绿色显示校正后的点。三种方案都按第一束计龄。扫描试验的 25° 安装角和 100 ms 周期为仿真假设。</p>
+   <p>H 用三个回波识别墙面。J 还检查两端之间的回波。JC 额外使用独立标定。K 在 J 上调整自由区转向时机。K 与 J 规划完全相同时复用同一份原始轨迹，统计分母保留两种方法各自的试次。</p>
+   <p>P9 掉头后的区间从第一次满足 3° 航向要求时开始计分。临近 3° 的峰值也计入验收。起步受阻的放车提示只使用已知地图和公开反馈，不会改动任务。</p>
+  </details>
+ </section>
+ <section id="runs">
+  <div class="title"><div><div class="eyebrow">RUN ARCHIVE</div><h2 class="section">逐次数据与故障回放</h2></div><span id="count"></span></div>
+  <div class="library box">
+   <div class="filters"><label>场景<input id="scene" placeholder="如 P9 或 998001"></label>
+   <label>条件<select id="condition"><option value="">全部条件</option></select></label>
+   <label>方法<select id="method"><option value="">全部方法</option></select></label>
+   <label>结果<select id="outcome"><option value="">全部结果</option><option value="pass">通过</option><option value="fail">失败</option><option value="owner">未交权</option><option value="stop">主动退出</option></select></label>
+   <label>初态种子<input id="seed" placeholder="全部" inputmode="numeric"></label><button id="reset">重置</button></div>
+   <div class="scroll"><table><thead><tr><th>路线 / 种子</th><th>工况</th><th>方案</th><th>结果</th><th>姿态峰值 °</th><th>净空 mm</th><th>交权</th><th>回放</th></tr></thead><tbody id="records"></tbody></table></div>
+   <div class="pager"><button id="prev">← 上一页</button><span id="page"></span><button id="next">下一页 →</button></div>
+  </div>
+ </section>
+ <section id="figures">
+  <div class="title"><div><div class="eyebrow">FIGURES</div><h2 class="section">实验图与原始数据</h2></div><span>点图打开高清原图</span></div>
+  <div class="gallery">
+   <a href="plots/switch.png" target="_blank" rel="noopener"><img src="plots/switch.png" alt="主动换模的实际时间收益" loading="lazy"><strong>单次换模能省多少时间</strong><small>445 次逐个干预的分支对照</small></a>
+   <a href="plots/delay.png" target="_blank" rel="noopener"><img src="plots/delay.png" alt="转向指令延迟的七档配对结果" loading="lazy"><strong>七档转向延迟与任务边界</strong><small>55 组初态 · 385 个仿真条件</small></a>
+   <a href="plots/servo.png" target="_blank" rel="noopener"><img src="plots/servo.png" alt="按转发记录复核舵角下发和驱动停稳" loading="lazy"><strong>轮角目标为什么来回变化</strong><small>219 帧停稳摆轮复算和延迟对照</small></a>
+   <a href="plots/wheels.png" target="_blank" rel="noopener"><img src="plots/wheels.png" alt="近停时的转角与轮速" loading="lazy"><strong>有速度请求，为什么车没动</strong><small>后轮从接近极限转向另一侧的过程</small></a>
+   <a href="plots/reach.png" target="_blank" rel="noopener"><img src="plots/reach.png" alt="失锁时刻测量核查与全程闭环复跑" loading="lazy"><strong>失锁时可见墙面是否充足</strong><small>末帧诊断与全程复跑分开看</small></a>
+   <a href="plots/matched.png" target="_blank" rel="noopener"><img src="plots/matched.png" alt="短间隔双朝向与进点姿态专项的成功率、停顿、跟踪和净空" loading="lazy"><strong>两轮配对及运动品质</strong><small>同一批初态对照，单列共同通过数</small></a>
+   <a href="plots/entry.png" target="_blank" rel="noopener"><img src="plots/entry.png" alt="进点前两种转向安排的距离与角度" loading="lazy"><strong>进拐点前稳住朝向</strong><small>首次进入 50 mm 范围的实际误差</small></a>
+   <a href="plots/guard.png" target="_blank" rel="noopener"><img src="plots/guard.png" alt="原线与原有 69 毫米保护要求冲突的两个路径点" loading="lazy"><strong>拐点太近时停在哪里</strong><small>保留原路径，指出冲突的具体位置</small></a>
+   <a href="plots/shared.png" target="_blank" rel="noopener"><img src="plots/shared.png" alt="同机三种标定方案的设备真实方向" loading="lazy"><strong>同一台雷达的两个用途</strong><small>设备朝向与车头验收分开核实</small></a>
+   <a href="plots/bend.png" target="_blank" rel="noopener"><img src="plots/bend.png" alt="自由区边走边转与在原拐点转向的速度和验收比较" loading="lazy"><strong>在原来的拐点转好</strong><small>复查超时前的轮速、方向和车心位置</small></a>
+   <a href="plots/neighbor.png" target="_blank" rel="noopener"><img src="plots/neighbor.png" alt="同一次扫描内的回波和合格墙面片段" loading="lazy"><strong>相同的回波能用多少</strong><small>没有延长量程，也没有补造测点</small></a>
+   <a href="plots/comparison.png" target="_blank" rel="noopener"><img src="plots/comparison.png" alt="两批未知任务的配对成功率差与置信区间" loading="lazy"><strong>新折线上的配对验证</strong><small>共用安装角与独立设备分别统计</small></a>
+   <a href="plots/boundary.png" target="_blank" rel="noopener"><img src="plots/boundary.png" alt="带缺测的预检与实际失锁位置对比" loading="lazy"><strong>失锁前的 1 秒</strong><small>回波仍有 161 束，合格线段剩 15 条</small></a>
+   <a href="plots/device.png" target="_blank" rel="noopener"><img src="plots/device.png" alt="车头与设备轴的朝向随里程变化" loading="lazy"><strong>中段看向右墙</strong><small>10 米直线上的车头、设备和轨迹</small></a>
+   <a href="plots/results.png" target="_blank" rel="noopener"><img src="plots/results.png" alt="三套方案的成功分母与平滑控制的配对差值" loading="lazy"><strong>测距与平滑控制</strong><small>成功率和运动品质的配对区间</small></a>
+   <a href="plots/coast.png" target="_blank" rel="noopener"><img src="plots/coast.png" alt="断流时序、车体制动位移和实际净空变化" loading="lazy"><strong>回波中断后的制动</strong><small>75 次故障中的位移和净空变化</small></a>
+   <a href="plots/stall.png" target="_blank" rel="noopener"><img src="plots/stall.png" alt="56 毫米短段上的提前转向对照" loading="lazy"><strong>短段停滞</strong><small>提前转向如何影响通行速度</small></a>
+   <a href="plots/echo.png" target="_blank" rel="noopener"><img src="plots/echo.png" alt="运动补偿前后的回波与原始记录" loading="lazy"><strong>扫描过程中的车体运动</strong><small>按第一束回波计龄</small></a>
+   <a href="plots/range.png" target="_blank" rel="noopener"><img src="plots/range.png" alt="有效测距对墙面可见性的影响" loading="lazy"><strong>可用墙面与测距范围</strong><small>固定运动状态下的回波对照</small></a>
+  </div>
+  <div class="downloads"><a href="frozen/groups.csv">冻结版汇总</a><a href="frozen/paired.csv">冻结版配对区间</a><a href="frozen/trials.csv">冻结版逐次记录</a><a href="frozen/changed.csv">平滑改变结果的四对</a><a href="frozen/failures.csv">冻结版与对照失败清单</a><a href="wheel_check/delay/evidence/groups.csv">七档转向延迟</a><a href="wheel_check/delay/evidence/paired.csv">同初态延迟对照</a><a href="wheel_check/delay/evidence/trials.csv">延迟逐次结果</a><a href="wheel_check/delay/evidence/failures.csv">延迟失败清单</a><a href="wheel_check/evidence/groups.csv">舵轮转向汇总</a><a href="wheel_check/evidence/paired.csv">停顿和转身对照</a><a href="wheel_check/evidence/trials.csv">舵轮逐次结果</a><a href="wheel_check/evidence/failures.csv">舵轮失败清单</a><a href="evidence/steering/servo/window.csv">4.48 秒逐帧复算</a><a href="evidence/steering/servo/groups.csv">四轮目标跳变</a><a href="wheel_check/development/post_claim/groups.csv">单因素延迟对照</a><a href="evidence/steering/pauses.csv">逐次近停与四轮转角</a><a href="mode_check/evidence/groups.csv">同规划选模</a><a href="mode_check/evidence/paired.csv">选模配对区间</a><a href="mode_check/evidence/forks.csv">主动换模逐次干预</a><a href="mode_check/evidence/trials.csv">同规划逐次结果</a><a href="tour_check/evidence/groups.csv">复合巡检</a><a href="tour_check/evidence/paired.csv">巡检对照</a><a href="tour_check/direct/paired.csv">巡检精确定位</a><a href="support_range/evidence/groups.csv">失锁与测距</a><a href="evidence/direct/paired.csv">规划消融</a><a href="evidence/margin/near_limit.csv">转身后姿态余量</a><a href="arrival_direct/spec/clearance.csv">静态净空冲突</a><a href="evidence/support/alerts.csv">预检与实际失锁</a><a href="evidence/support/last_sweep.csv">失锁前一帧复核</a><a href="arrival_check/evidence/paired.csv">进点姿态对照</a><a href="arrival_check/evidence/entries.csv">转向入口验收</a><a href="arrival_check/evidence/effects.csv">进点逐次变化</a><a href="arrival_direct/evidence/paired.csv">进点精确位姿</a><a href="arrival_direct/evidence/effects.csv">精确位姿逐次变化</a><a href="drawing_check/evidence/groups.csv">精确位姿结果</a><a href="drawing_check/evidence/paired.csv">全向规划配对</a><a href="drawing_check/evidence/pairs.csv">精确位姿逐次对照</a><a href="joined_check/evidence/paired.csv">联合转向对照</a><a href="joined_check/evidence/by_route.csv">分路线结果</a><a href="joined_check/evidence/effects.csv">逐次变化</a><a href="station_check/evidence/branches.csv">进度保护分支</a><a href="corner_check/evidence/paired.csv">拐点转向对照</a><a href="corner_check/evidence/standstill.csv">停滞与交权</a><a href="corner_check/evidence/extra_turns.csv">新增转向验收</a><a href="phase_check/evidence/paired.csv">邻束配对数据</a><a href="phase_check/evidence/frames.csv">邻束取样逐帧记录</a><a href="qualification/evidence/paired.csv">封存配对差值</a><a href="qualification/evidence/axes.csv">设备与车身方向</a><a href="qualification/evidence/last_frame.csv">缺测帧复查</a><a href="rolling_mount/evidence/sessions.csv">独立标定</a><a href="same_lidar/evidence/groups.csv">同机试验</a><a href="same_lidar/evidence/effects.csv">同机配对差值</a><a href="same_lidar/evidence/axes.csv">真实设备朝向</a><a href="calibrated_trial/evidence/effects.csv">组合误差配对</a><a href="calibrated_trial/evidence/failures.csv">组合误差失败记录</a><a href="integrity_trial/evidence/timeout.csv">掉头超时</a><a href="travel_trial/evidence/safety.csv">低速检查</a><a href="range_check/evidence/paired.csv">有效测距对照</a><a href="range_check/evidence/alerts_audit.csv">预检漏报与误报</a><a href="range_check/evidence/frame_replay.csv">失锁单帧复查</a><a href="lost_signal/evidence/braking.csv">行驶中断流</a><a href="evidence/library/envelopes.csv">停车包络</a><a href="evidence/public_replay.csv">独立回放</a></div>
+ </section>
+ <div id="how"><strong>本机 MuJoCo 仿真</strong>　双击同一目录的「启动手绘仿真.cmd」，在空白地图或已有走廊绘制折线、标注朝向，再运行三维仿真。用「启动墙面校正仿真.cmd」打开在线回放，可复制登记的折线，结果另存。离线页面支持精选记录和全部分组统计。</div>
+</main>
+<footer><span>WingModeRL V5　 /　 MuJoCo</span><a href="evidence/library/library.csv">逐次数据</a><a href="evidence/library/paired.csv">配对差值</a><a href="mount_trial/evidence/sessions.csv">安装角标定</a><a href="approach_trial/evidence/plan_invariants.csv">原线检查</a><a href="README.md">复现说明</a></footer>
+</body>
+</html>

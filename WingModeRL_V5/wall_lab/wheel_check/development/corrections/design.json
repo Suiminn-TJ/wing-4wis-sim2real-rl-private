@@ -1,0 +1,33 @@
+{
+  "files": {
+    "innovation.py": "8104a8ca6ca45f25a920a2a6ea3868a47f60efc52e78386ad452401b3fc9e370",
+    "correction_pilot.py": "dcb885ef0bf331c2a7e35b943b27cd5f9c404bbdd1526bcb9a55de57e3f706b1",
+    "wheel_pivot.py": "3480d0e110587194516e9367a796e1dfd257a21fbe5589f5de0c94651423df8c",
+    "wheel_pilot.py": "eab7b6d71ceefae1a6de7e0ad49679d3853f7640bdd7428fe8aea51d2e99fabc",
+    "wheel_diagnosis.py": "92926f2148ae5a8277b8c161448003f9eb76dc9e7c6732dbcbd98de4819fb40a"
+  },
+  "prior": "1d22b6759bb3f9210c0a2d462ae156b50884d4756f005f5c589213d2575f17d5",
+  "reference": "base",
+  "variants": [
+    "base",
+    "position",
+    "bearing",
+    "combined"
+  ],
+  "inputs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "plans": [
+    "entry",
+    "wheels"
+  ],
+  "definition": "Comparison with unchanged execution, same ordered path, public pose, sensor seeds, and initial state in each pair. Reobserve axis intervals using device calibration. Filter can only affect the command, not pose validity, estimated geometry, progress or braking. Corpus = development only. Save failed trajectories, hashes of other traces and public-only replay check."
+}

@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "parent": "0565530712f03b2777f2cb4618643f91e6799c7971d3a684e4505a9df268fd27",
+    "software": {
+      "travel_study.py": "dfbc31b7fd9a6d1ec5b494404dd3c306a8336c2979fc2d0ebdefe6ae064efe7f",
+      "distance_check.py": "3cbd736516b3bd7610e8821fbe13ccc9f5e740226e47928defca3862ed563327",
+      "travel_run.py": "4d9be26c900272f6b34a6cf3eee6e38f463fe525695d0f9efb598402bd9f78a5"
+    }
+  },
+  "total": 250,
+  "seeds": [
+    1078201,
+    1078202,
+    1078203,
+    1078204,
+    1078205
+  ],
+  "tasks": [
+    "P3",
+    "P5",
+    "P7",
+    "T7A",
+    "DeviceRight"
+  ],
+  "cap_mps": 0.1,
+  "offsets": {
+    "crawl_m3": -3.0,
+    "crawl_p3": 3.0,
+    "crawl_zero": 0.0,
+    "crawl_m1": -1.0,
+    "crawl_p1": 1.0
+  },
+  "predeclared": "Five fixed tasks and five new starts, five assembly angles, paired in the same combined stress case. Includes the known narrow T7A regression. Both arms cap the same original request at 0.100 m/s; no change to the task clock.",
+  "contrast": "Physically compare V17 vs D17 exit veto. Also score I17 warnings passively from the V17 tape. No inferred I17 stop or release. Carry at most 1 m of motion, at least the latest 4 seconds when available, bounded by 15 seconds of continuous fixes. Fit thresholds unchanged. No retiming of measurement age.",
+  "expected": "Measure signed +/-3 deg alert coverage, invalid commands, abort release and any lost successes. Report zero and +/-1 deg nuisance alarms separately. All aborts count as failures. Same alias rules and seed-block paired sampling as the parent.",
+  "entries": {
+    "jobs.csv": "d5eab61c6aeb44e96953fa6bba03301ce6adaf80aa0cb7d50571e7495ea40c05",
+    "jobs.json": "ecf5c934db4adf997365e122ee5f2c185dea49148326717d2cda899150f0a094"
+  }
+}

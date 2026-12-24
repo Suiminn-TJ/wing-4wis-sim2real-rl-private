@@ -1,0 +1,24 @@
+{
+  "lock": "b9079b48915b6518cfae566a33b5f69c4f9ce24c8d6fb3738388e0f7121434b1",
+  "physical_cases": 1168,
+  "triggers": 69,
+  "prior_success": 1074,
+  "lost": 24,
+  "prior_failures": {
+    "timeout": 34,
+    "success": 24,
+    "no_progress": 11
+  },
+  "before_unreleased": 34,
+  "after_unreleased": 0,
+  "branch_released": 69,
+  "branch_unsafe": 0,
+  "branch_nonzero": 0,
+  "peak_release_s": 4.520000000000003,
+  "peak_coast_mm": 27.120413123697137,
+  "files": {
+    "branches.csv": "2510ed99e08b0a4cf3d678b0eef574066bd35ea9b0bb2f18734123c19be063c5",
+    "groups.csv": "da2ac56b85ffd80d7d85604bce123a00bc5b1eeda31c5a92f5d2a9164feb4bf6",
+    "screen.csv": "4016e3b6554091aa5c3b152caa38ad2872717e1b8d2fbd605e7938e86b57b469"
+  }
+}

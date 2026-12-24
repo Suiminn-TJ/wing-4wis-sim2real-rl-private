@@ -1,0 +1,7502 @@
+[
+  {
+    "scene": "P10_1213001",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213001__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213001__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213001__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213001__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213001__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213001__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213001__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213001__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213001__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213001__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213001__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213001__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213001__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213001__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213001__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213001__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213001__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213001__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213001__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213001__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213001__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213001__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213001__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213001__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213001",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213001__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213002__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213002__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213002__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213002__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213002__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213002__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213002__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213002__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213002__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213002__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213002__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213002__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213002__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213002__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213002__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213002__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213002__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213002__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213002__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213002__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213002__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213002__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213002__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213002__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213002",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213002__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213003__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213003__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213003__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213003__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213003__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213003__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213003__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213003__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213003__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213003__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213003__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213003__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213003__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213003__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213003__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213003__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213003__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213003__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213003__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213003__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213003__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213003__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213003__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213003__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213003",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213003__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213004__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213004__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213004__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213004__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213004__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213004__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213004__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213004__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213004__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213004__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213004__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213004__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213004__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213004__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213004__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213004__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213004__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213004__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213004__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213004__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213004__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213004__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213004__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213004__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213004",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213004__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213005__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213005__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213005__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213005__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213005__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213005__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213005__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213005__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213005__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213005__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213005__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213005__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213005__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213005__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213005__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213005__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213005__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213005__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213005__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213005__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213005__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213005__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213005__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213005__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213005",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213005__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213006__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213006__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213006__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213006__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213006__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213006__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213006__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213006__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213006__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213006__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213006__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213006__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213006__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213006__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213006__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213006__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213006__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213006__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213006__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213006__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213006__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213006__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213006__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213006__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213006",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213006__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213007__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213007__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213007__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213007__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213007__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213007__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213007__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213007__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213007__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213007__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213007__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213007__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213007__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213007__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213007__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213007__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213007__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213007__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213007__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213007__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213007__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213007__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213007__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213007__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213007",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213007__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213008__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213008__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213008__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213008__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213008__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213008__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213008__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213008__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213008__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213008__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213008__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213008__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213008__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213008__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213008__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213008__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213008__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213008__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213008__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213008__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213008__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213008__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213008__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213008__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213008",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213008__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213009__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213009__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213009__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213009__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213009__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213009__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213009__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213009__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213009__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213009__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213009__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213009__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213009__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213009__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213009__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213009__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213009__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213009__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213009__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213009__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213009__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213009__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213009__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213009__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213009",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213009__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213010__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213010__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213010__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213010__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219701,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213010__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213010__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213010__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213010__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213010__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219702,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213010__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213010__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213010__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213010__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213010__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219703,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213010__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213010__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213010__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213010__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213010__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219704,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213010__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213010__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213010__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213010__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213010__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213010",
+    "seed": 1219705,
+    "kind": "return",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213010__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213101__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213101__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213101__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213101__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213101__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213101__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213101__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213101__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213101__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213101__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213101__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213101__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213101__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213101__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213101__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213101__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213101__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213101__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213101__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213101__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213101__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213101__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213101__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213101__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213101",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213101__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213102__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213102__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213102__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213102__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213102__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213102__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213102__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213102__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213102__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213102__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213102__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213102__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213102__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213102__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213102__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213102__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213102__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213102__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213102__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213102__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213102__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213102__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213102__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213102__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213102",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213102__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213103__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213103__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213103__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213103__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213103__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213103__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213103__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213103__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213103__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213103__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213103__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213103__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213103__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213103__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213103__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213103__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213103__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213103__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213103__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213103__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213103__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213103__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213103__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213103__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213103",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213103__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213104__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213104__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213104__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213104__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213104__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213104__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213104__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213104__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213104__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213104__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213104__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213104__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213104__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213104__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213104__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213104__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213104__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213104__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213104__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213104__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213104__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213104__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213104__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213104__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213104",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213104__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213105__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213105__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213105__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213105__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213105__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213105__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213105__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213105__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213105__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213105__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213105__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213105__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213105__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213105__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213105__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213105__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213105__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213105__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213105__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213105__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213105__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213105__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213105__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213105__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213105",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213105__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213106__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213106__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213106__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213106__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213106__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213106__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213106__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213106__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213106__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213106__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213106__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213106__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213106__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213106__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213106__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213106__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213106__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213106__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213106__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213106__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213106__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213106__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213106__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213106__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213106",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213106__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213107__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213107__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213107__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213107__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213107__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213107__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213107__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213107__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213107__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213107__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213107__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213107__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213107__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213107__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213107__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213107__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213107__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213107__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213107__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213107__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213107__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213107__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213107__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213107__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213107",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213107__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213108__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213108__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213108__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213108__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213108__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213108__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213108__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213108__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213108__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213108__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213108__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213108__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213108__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213108__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213108__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213108__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213108__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213108__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213108__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213108__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213108__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213108__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213108__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213108__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213108",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213108__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213109__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213109__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213109__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213109__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213109__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213109__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213109__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213109__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213109__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213109__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213109__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213109__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213109__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213109__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213109__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213109__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213109__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213109__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213109__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213109__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213109__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213109__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213109__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213109__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213109",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213109__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213110__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213110__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213110__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213110__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219701,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213110__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213110__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213110__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213110__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213110__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219702,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213110__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213110__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213110__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213110__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213110__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219703,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213110__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213110__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213110__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213110__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213110__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219704,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213110__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213110__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213110__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213110__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213110__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213110",
+    "seed": 1219705,
+    "kind": "cross",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213110__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213201__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213201__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213201__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213201__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213201__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213201__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213201__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213201__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213201__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213201__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213201__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213201__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213201__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213201__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213201__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213201__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213201__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213201__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213201__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213201__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213201__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213201__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213201__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213201__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213201",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213201__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213202__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213202__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213202__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213202__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213202__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213202__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213202__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213202__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213202__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213202__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213202__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213202__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213202__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213202__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213202__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213202__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213202__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213202__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213202__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213202__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213202__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213202__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213202__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213202__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213202",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213202__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213203__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213203__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213203__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213203__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213203__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213203__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213203__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213203__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213203__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213203__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213203__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213203__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213203__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213203__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213203__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213203__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213203__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213203__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213203__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213203__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213203__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213203__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213203__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213203__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213203",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213203__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213204__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213204__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213204__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213204__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213204__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213204__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213204__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213204__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213204__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213204__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213204__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213204__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213204__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213204__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213204__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213204__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213204__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213204__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213204__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213204__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213204__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213204__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213204__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213204__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213204",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213204__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213205__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213205__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213205__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213205__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213205__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213205__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213205__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213205__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213205__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213205__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213205__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213205__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213205__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213205__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213205__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213205__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213205__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213205__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213205__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213205__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213205__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213205__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213205__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213205__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213205",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213205__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213206__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213206__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213206__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213206__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213206__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213206__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213206__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213206__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213206__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213206__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213206__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213206__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213206__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213206__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213206__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213206__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213206__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213206__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213206__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213206__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213206__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213206__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213206__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213206__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213206",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213206__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213207__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213207__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213207__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213207__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213207__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213207__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213207__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213207__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213207__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213207__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213207__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213207__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213207__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213207__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213207__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213207__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213207__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213207__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213207__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213207__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213207__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213207__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213207__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213207__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213207",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213207__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213208__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213208__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213208__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213208__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213208__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213208__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213208__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213208__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213208__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213208__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213208__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213208__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213208__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213208__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213208__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213208__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213208__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213208__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213208__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213208__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213208__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213208__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213208__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213208__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213208",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213208__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213209__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213209__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213209__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213209__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213209__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213209__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213209__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213209__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213209__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213209__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213209__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213209__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213209__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213209__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213209__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213209__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213209__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213209__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213209__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213209__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213209__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213209__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213209__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213209__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213209",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213209__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213210__D2__1219701__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213210__D2__1219701__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213210__D2__1219701__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213210__D2__1219701__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219701,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213210__D2__1219701__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213210__D2__1219702__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213210__D2__1219702__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213210__D2__1219702__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213210__D2__1219702__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219702,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213210__D2__1219702__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213210__D2__1219703__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213210__D2__1219703__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213210__D2__1219703__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213210__D2__1219703__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219703,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213210__D2__1219703__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213210__D2__1219704__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213210__D2__1219704__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213210__D2__1219704__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213210__D2__1219704__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219704,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213210__D2__1219704__ENTRY-RL-41003",
+    "fit": 41003
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-OPT",
+    "selector": "V5-OPT",
+    "tag": "P10_1213210__D2__1219705__ENTRY-OPT",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-EQUAL",
+    "selector": "V5-EQUAL",
+    "tag": "P10_1213210__D2__1219705__ENTRY-EQUAL",
+    "fit": 0
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41001",
+    "selector": "V5-RL-41001",
+    "tag": "P10_1213210__D2__1219705__ENTRY-RL-41001",
+    "fit": 41001
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41002",
+    "selector": "V5-RL-41002",
+    "tag": "P10_1213210__D2__1219705__ENTRY-RL-41002",
+    "fit": 41002
+  },
+  {
+    "scene": "P10_1213210",
+    "seed": 1219705,
+    "kind": "aisle",
+    "stage": "fresh_tour",
+    "method": "ENTRY-RL-41003",
+    "selector": "V5-RL-41003",
+    "tag": "P10_1213210__D2__1219705__ENTRY-RL-41003",
+    "fit": 41003
+  }
+]

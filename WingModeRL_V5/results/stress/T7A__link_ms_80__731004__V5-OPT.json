@@ -1,0 +1,856 @@
+{
+  "stage": "stress",
+  "scene": "T7A",
+  "profile": "link_ms_80",
+  "seed": 731004,
+  "method": "V5-OPT",
+  "source": "scenes/T7A.json",
+  "tag": "T7A__link_ms_80__731004__V5-OPT",
+  "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4",
+  "started": "2026-12-20T13:56:18+00:00",
+  "completed": "2026-12-20T13:56:38+00:00",
+  "trace_sha": "deb91e60cae8c10895d05903eee7d88db4d6df175969ce3d5809910180ece60f",
+  "outcome": "success",
+  "metrics": {
+    "outcome": "success",
+    "elapsed_s": 88.58,
+    "min_clearance_m": 0.07774182001454899,
+    "collisions": 0,
+    "off_wing": 0,
+    "protection": 0,
+    "examiner_steps": 88580,
+    "max_corner_step_m": 0.00010464161905243578,
+    "cte_rms_m": 0.0026767978955232895,
+    "yaw_rms_deg": 0.10483059980273814,
+    "interlock_blocks": 44,
+    "predictive_fifo_limits": 12,
+    "travelled_m": 2.9598710872679215,
+    "reversals": 0,
+    "switches": 1,
+    "ordinary_switches": 0,
+    "terminal_position_m": 0.020813403821788905,
+    "terminal_heading_deg": 0.02062060462144241,
+    "mode_1_fraction": 0.18853014224429893,
+    "mode_2_fraction": 0.0,
+    "mode_5_fraction": 0.811469857755701,
+    "mode_3_fraction": 0.0,
+    "cte_p95_m": 0.0030952760764386914,
+    "cte_max_m": 0.04906114901165726,
+    "yaw_p95_deg": 0.21252637555295098,
+    "effective_switches": 0,
+    "ineffective_switches": 0,
+    "raw_steering_jump_deg": 179.9123631386618,
+    "steering_excess_s": 2.519999999999996,
+    "raw_steering_intervals": 4219,
+    "allocator_rejections": 0,
+    "decision_p50_ms": 3.58821,
+    "decision_p95_ms": 5.132827599999999,
+    "onnx_p50_ms": null,
+    "onnx_p95_ms": null,
+    "decisions": 195,
+    "method": "V5-OPT",
+    "seed": 731004,
+    "scene": "T7A",
+    "task": "T7",
+    "kind": "V5",
+    "style": "planned",
+    "fit": 0,
+    "elapsed_wall_s": 19.694702830000097,
+    "worker_cpu_s": 19.167451896999864,
+    "rtf": 4.4976560836993125,
+    "setup_wall_s": 0.08785499600071489,
+    "cpu_pct": 97.32287946890423,
+    "peak_worker_MiB": 1102.046875,
+    "sensor_ms": 586.2362979999986,
+    "abort_reason": "",
+    "abort_at_s": null,
+    "native_exit_flag": "success",
+    "ordered": true,
+    "gates_passed": 2,
+    "total_legs": 2,
+    "goal_radius_m": 0.020813403821788905,
+    "goal_yaw_deg": 0.02062060462144241,
+    "progress": 1.0,
+    "station_peak_fraction": 0.9931495106014465,
+    "gate_max_m": 0.04994404055054669,
+    "waypoint_count": 1,
+    "waypoint_max_m": 0.006775669150187126,
+    "waypoint_mean_m": 0.006775669150187126,
+    "corner_count": 1,
+    "overshoot_m": 0.00131282599720417,
+    "wrongway_m": 0.009124415777717759,
+    "spin_count": 0,
+    "spin_seen": 0,
+    "spin_ok": true,
+    "spin_radius_m": null,
+    "spin_offset_m": null,
+    "spin_net_deg": null,
+    "fixed_ok": true,
+    "order_cte_abs_m": 0.0010489086894345404,
+    "order_cte_rms_m": 0.0025733022617796856,
+    "order_cte_peak_m": 0.04707169001042133,
+    "order_yaw_abs_deg": 0.07296394129807159,
+    "order_yaw_rms_deg": 0.1048305998027382,
+    "order_yaw_peak_deg": 0.4733800037134145,
+    "native_leg_disagree_s": 0.019999999999999574,
+    "public_leg_ahead_s": 0.0,
+    "initial_x": 0.001429002596252691,
+    "initial_y": -0.0046668791457889726,
+    "initial_yaw_deg": 0.46331442577864135,
+    "choice_mean": 1.9076923076923078,
+    "legal_mean": 2.9076923076923076,
+    "hold_only": 27,
+    "single_motion": 0,
+    "exactly_one_action": 27,
+    "multi_count": 168,
+    "multi_fraction": 0.8615384615384616,
+    "masked_proposals": 0,
+    "substituted": 0,
+    "center_only_count": 0,
+    "hold_n": 27,
+    "hold_fraction": 0.13846153846153847,
+    "hold_time_s": 15.319999999999936,
+    "longest_hold_s": 4.280000000000001,
+    "discretionary_hold_n": 0,
+    "longest_discretionary_hold_s": 0.0,
+    "multi_disagree": 132,
+    "multi_switch_intent": 1,
+    "requests": 1,
+    "pending_request_n": 0,
+    "decision_inference_p50_ms": 0.61769,
+    "obs_p50_ms": 2.946593,
+    "obs_p95_ms": 3.495173999999999,
+    "decision_full_p50_ms": 3.58821,
+    "decision_full_p95_ms": 5.132827599999999,
+    "decision_max_ms": 7.525133,
+    "option_s_mean": 0.45425641025641017,
+    "option_p95_s": 0.46000000000000796,
+    "policy_anomaly_n": null,
+    "legal_CRUISE": 36,
+    "proposed_CRUISE": 36,
+    "selected_CRUISE": 36,
+    "multi_CRUISE": 36,
+    "legal_CRAB": 168,
+    "proposed_CRAB": 0,
+    "selected_CRAB": 0,
+    "multi_CRAB": 0,
+    "legal_OMNI": 168,
+    "proposed_OMNI": 132,
+    "selected_OMNI": 132,
+    "multi_OMNI": 132,
+    "legal_SPIN": 0,
+    "proposed_SPIN": 0,
+    "selected_SPIN": 0,
+    "multi_SPIN": 0,
+    "legal_HOLD": 195,
+    "proposed_HOLD": 27,
+    "selected_HOLD": 27,
+    "multi_HOLD": 0,
+    "speed_mean_m_s": 0.03338163597209726,
+    "speed_max_m_s": 0.0994993633571433,
+    "accel_rms_m_s2": 0.23910644253806987,
+    "accel_max_m_s2": 1.1535623101178492,
+    "jerk_rms_m_s3": 11.509961059257265,
+    "jerk_p95_m_s3": 30.832392496537214,
+    "steering_peak_deg_s": 292.3968099731998,
+    "slip_mean_m_s": 0.0013218836908130327,
+    "slip_window_rms_m_s": 0.00276306101507782,
+    "slip_peak_m_s": 0.011804286644305885,
+    "contact_slip_peak_m_s": 0.03737133582625407,
+    "slide_wheel_fraction": 0.0,
+    "slide_s": 0.0,
+    "guard_p95_ms": 0.6646453999999998,
+    "control_wall_p95_ms": 6.510873799999999,
+    "age_max_ms": 160.0000000000108,
+    "age_over_200_s": 0.0,
+    "over20_wall_n": 0,
+    "ticks": 4429,
+    "sdk_halt_s": 0.5200000000000031,
+    "public_pos_rms_m": 0.004357173575699538,
+    "public_yaw_rms_deg": 0.1529723869954716,
+    "steer_FL_peak_deg_s": 292.3968099731998,
+    "steer_FL_rms_deg_s": 46.35575247912633,
+    "slip_FL_m_s": 0.001338358314241481,
+    "steer_FR_peak_deg_s": 290.3194185141513,
+    "steer_FR_rms_deg_s": 40.842483936783324,
+    "slip_FR_m_s": 0.0012878557044647776,
+    "steer_RL_peak_deg_s": 285.9150276804335,
+    "steer_RL_rms_deg_s": 46.428715812202796,
+    "slip_RL_m_s": 0.001347542104242611,
+    "steer_RR_peak_deg_s": 286.2399124519125,
+    "steer_RR_rms_deg_s": 43.4939192883069,
+    "slip_RR_m_s": 0.0013137662537005914,
+    "switches_per_m": 0.3378525518565877,
+    "switches_per_min": 0.6773538044705352,
+    "rapid_return_pairs": 0,
+    "request_to_event_s_mean": 0.35999999999999943,
+    "request_to_event_s_max": 0.35999999999999943,
+    "request_to_event_s_sum": 0.35999999999999943,
+    "switch_dv_max_m_s": 0.018312385387336903,
+    "switch_dw_max_rad_s": 0.0019105707544150852,
+    "no_motion_s": 28.199999999999918,
+    "longest_still_s": 1.0,
+    "guard_block_s": 0.10000000000000853,
+    "guard_scaled_s": 72.32,
+    "center_s": 0.0,
+    "center_switches": 0,
+    "hold_in_motion_s": 7.639999999999972,
+    "native_success": 1,
+    "ok": 1,
+    "failure": "success",
+    "safe": 1,
+    "capped_s": 88.58,
+    "strict_capped_s": 88.58,
+    "timeout": 0,
+    "cap_timeout": 0,
+    "collision": 0,
+    "protect_stop": 0,
+    "cte_abs_m": 0.0010598354796812033,
+    "yaw_abs_deg": 0.07296394129807159,
+    "yaw_max_deg": 0.4733800037134145,
+    "clearance_lt69_s": 0.0,
+    "endpoint_error_m": 0.020813403821788905,
+    "endpoint_error_deg": 0.02062060462144241,
+    "contact_substeps": 88580,
+    "angle_limit_rad": 1.7451398827905535,
+    "max_rpm": 18.348656027025118,
+    "start_yaw_req": 0.0,
+    "progress_gap": 0,
+    "hard_hold_s": 4.280000000000001,
+    "v4_engineering_ok": 1,
+    "segment_windows": [
+      [
+        0,
+        0.0,
+        17.1
+      ],
+      [
+        1,
+        17.1,
+        88.58
+      ]
+    ],
+    "angles": [],
+    "turns": [],
+    "gate_distances": [
+      0.006775622062954872,
+      0.020282397067408094
+    ],
+    "gates_verified": true,
+    "directed_ok": true,
+    "intervals_ok": true,
+    "max_constraint_deg": 0.0,
+    "entry_error_deg": 0.0,
+    "arrow_count": 0,
+    "arrows_passed": 0,
+    "gate_peak_m": 0.020282397067408094,
+    "pivot_drift_m": null,
+    "pivot_radius_m": null,
+    "dense_rms_m": 0.0011914807420013108,
+    "dense_peak_m": 0.005205300000000079,
+    "truth_period_ms": 1,
+    "max_stale_motion_mps": 0.0,
+    "stale_nonzero": 0,
+    "final_speed_mps": 5.187810482225277e-06,
+    "owner_end": 0,
+    "released": true,
+    "abort_release_s": null,
+    "menu_multi": 117,
+    "active_switches": 0,
+    "controller_masked": 0,
+    "steering_total_deg": 3448.9334605708086,
+    "spin_worst_deg": 0.0,
+    "segments": [
+      {
+        "leg": 0,
+        "rotation": false,
+        "start_s": 0.02,
+        "last_s": 15.84,
+        "gate_met": true,
+        "gate_s": 15.84,
+        "active_min_m": 0.04906567460712536,
+        "completion": 0.9693367818677142,
+        "gate_m": 0.04906567460712536,
+        "closest_local_m": 0.006775669150187126,
+        "corner_overshoot_m": 0.00131282599720417
+      },
+      {
+        "leg": 1,
+        "rotation": false,
+        "start_s": 15.860000000000001,
+        "last_s": 88.58,
+        "gate_met": true,
+        "gate_s": 70.12,
+        "active_min_m": 0.02028244457885689,
+        "completion": 0.9850901113090302,
+        "gate_m": 0.04994404055054669
+      }
+    ],
+    "stage": "stress",
+    "profile": "link_ms_80",
+    "source": "scenes/T7A.json",
+    "tag": "T7A__link_ms_80__731004__V5-OPT"
+  },
+  "events": [
+    {
+      "sim_s": 16.72,
+      "x": 1.5909366299742413,
+      "y": -0.0005792418203541969,
+      "wing_clearance_m": 0.3384601059433903,
+      "corridor_width_m": 2.535,
+      "decoupling_deg": 90.0,
+      "before": 1,
+      "after": 5,
+      "leg": 1,
+      "ordinary": false,
+      "decision_s": 16.36,
+      "decision_leg": 1,
+      "action": 2,
+      "requested": 5,
+      "decision_station_m": 1.600019641862186,
+      "decision_decoupling_deg": 90.0,
+      "decision_wing_clearance_m": 0.34050051006814674
+    }
+  ],
+  "selection": [
+    {
+      "t": 0.0,
+      "decision": 0,
+      "leg": 0,
+      "before": 1,
+      "selected": 0,
+      "optimizer": 0,
+      "requested": 1,
+      "candidates": {
+        "2": {
+          "score": 52.423003,
+          "seconds": 52.06382,
+          "quality": 0.359182,
+          "limit_mps": 0.33,
+          "steer_s": 0.3,
+          "brake_s": 0.0,
+          "confirm_s": 0.02,
+          "restart_s": 0.12,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        },
+        "0": {
+          "score": 50.909951,
+          "seconds": 49.76977,
+          "quality": 1.14018,
+          "limit_mps": 0.53,
+          "steer_s": 0.0,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.63,
+          "reversals": 0.0
+        },
+        "1": {
+          "score": 52.523003,
+          "seconds": 52.06382,
+          "quality": 0.459182,
+          "limit_mps": 0.37,
+          "steer_s": 0.3,
+          "brake_s": 0.0,
+          "confirm_s": 0.02,
+          "restart_s": 0.12,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 16.36,
+      "decision": 36,
+      "leg": 1,
+      "before": 1,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 35.844326,
+          "seconds": 35.341098,
+          "quality": 0.503228,
+          "limit_mps": 0.33,
+          "steer_s": 0.29719,
+          "brake_s": 0.09211,
+          "confirm_s": 0.47,
+          "restart_s": 0.12,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        },
+        "1": {
+          "score": 35.948274,
+          "seconds": 35.341098,
+          "quality": 0.607176,
+          "limit_mps": 0.37,
+          "steer_s": 0.29719,
+          "brake_s": 0.09211,
+          "confirm_s": 0.47,
+          "restart_s": 0.12,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 71.96,
+      "decision": 157,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 72.88,
+      "decision": 159,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.628452,
+          "seconds": 2.628298,
+          "quality": 0.000153,
+          "limit_mps": 0.33,
+          "steer_s": 0.00028,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 73.0,
+      "decision": 160,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 74.38,
+      "decision": 163,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.658615,
+          "seconds": 2.647758,
+          "quality": 0.010856,
+          "limit_mps": 0.33,
+          "steer_s": 0.01974,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 74.9,
+      "decision": 165,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 75.36,
+      "decision": 166,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.654874,
+          "seconds": 2.645345,
+          "quality": 0.009529,
+          "limit_mps": 0.33,
+          "steer_s": 0.01733,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 75.4,
+      "decision": 167,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 76.78,
+      "decision": 170,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.654874,
+          "seconds": 2.645345,
+          "quality": 0.009529,
+          "limit_mps": 0.33,
+          "steer_s": 0.01733,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 76.9,
+      "decision": 171,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 78.28,
+      "decision": 174,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.677374,
+          "seconds": 2.659861,
+          "quality": 0.017513,
+          "limit_mps": 0.33,
+          "steer_s": 0.03184,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 78.32,
+      "decision": 175,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 78.78,
+      "decision": 176,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.646374,
+          "seconds": 2.639861,
+          "quality": 0.006513,
+          "limit_mps": 0.33,
+          "steer_s": 0.01184,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 78.82,
+      "decision": 177,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 81.58,
+      "decision": 183,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.646374,
+          "seconds": 2.639861,
+          "quality": 0.006513,
+          "limit_mps": 0.33,
+          "steer_s": 0.01184,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 81.62,
+      "decision": 184,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 82.08,
+      "decision": 185,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.628019,
+          "seconds": 2.628019,
+          "quality": 0.0,
+          "limit_mps": 0.33,
+          "steer_s": 0.0,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 82.2,
+      "decision": 186,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 82.66,
+      "decision": 187,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.659019,
+          "seconds": 2.648019,
+          "quality": 0.011,
+          "limit_mps": 0.33,
+          "steer_s": 0.02,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 82.7,
+      "decision": 188,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    },
+    {
+      "t": 84.08,
+      "decision": 191,
+      "leg": 1,
+      "before": 5,
+      "selected": 2,
+      "optimizer": 2,
+      "requested": 5,
+      "candidates": {
+        "2": {
+          "score": 2.659019,
+          "seconds": 2.648019,
+          "quality": 0.011,
+          "limit_mps": 0.33,
+          "steer_s": 0.02,
+          "brake_s": 0.0,
+          "confirm_s": 0.0,
+          "restart_s": 0.0,
+          "next_switch_s": 0.0,
+          "reversals": 0.0
+        }
+      },
+      "feasible_keep": true,
+      "predicted_gain_s": 0.0
+    },
+    {
+      "t": 84.3,
+      "decision": 192,
+      "leg": 1,
+      "before": 5,
+      "selected": 4,
+      "optimizer": 4,
+      "requested": 5,
+      "candidates": {
+        "4": {
+          "score": 0.0,
+          "seconds": 0.0,
+          "limit_mps": 0.0
+        }
+      },
+      "feasible_keep": false,
+      "predicted_gain_s": null
+    }
+  ],
+  "examiner_final_state": [
+    0,
+    88580,
+    0
+  ]
+}

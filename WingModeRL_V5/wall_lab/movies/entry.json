@@ -1,0 +1,12 @@
+{
+  "movie": "entry.mp4",
+  "scene": "P10_1148306",
+  "speed": 1.5,
+  "sha256": "ecc706bdc057af5aa92de3cdf004bbf0bf3aac78037fd231196171e8f55a95a3",
+  "traces": [
+    "P10_1148306__fresh_join__1149701__X17M",
+    "P10_1148306__fresh_join__1149701__X17A"
+  ],
+  "trace_hashes": "a7d5a3f8e73bbe3a72a1378506713d9b733d2d21936d08499ace8d744c7e8288 | 1fbff4992ef51361fa19455503bd9624901c47031a1c7c9ae13a997fab767b54",
+  "metric": "speed"
+}

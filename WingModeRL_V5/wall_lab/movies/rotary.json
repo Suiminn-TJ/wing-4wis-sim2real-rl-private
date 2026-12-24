@@ -1,0 +1,12 @@
+{
+  "movie": "rotary.mp4",
+  "scene": "DeviceRight",
+  "speed": 2.0,
+  "sha256": "7023ea3f5491b821b2bbaa73b46f6f7ad99150f0ca3f4ee103353e568359e087",
+  "traces": [
+    "DeviceRight__rolling_mount__1053901__V17",
+    "DeviceRight__rolling_mount__1053901__Z17"
+  ],
+  "trace_hashes": "b6ce2690bbbb4b70de5c18b105185cf6e00cc75d866d35a49605e85489916e92 | 5de1be3a40b10267a35d692fee695d97541350424349baa1268d7a3fbbc64604",
+  "metric": "task"
+}

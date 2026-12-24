@@ -1,0 +1,25 @@
+{
+  "locks": {
+    "fresh_ride": "623ced8bead47e099c2b603b770df62473969fff9afef2dfee81f46fa2b34099",
+    "fresh_flow": "de689f34f0c1bdc16dba4b42b10c108439c1dc214c476b101a2321dfe69134d8",
+    "core": "623ced8bead47e099c2b603b770df62473969fff9afef2dfee81f46fa2b34099"
+  },
+  "pairs": 340,
+  "trials": 680,
+  "boot": 10000,
+  "contrasts": [
+    "F",
+    "A"
+  ],
+  "stored": 600,
+  "losses": 2,
+  "wins": 2,
+  "files": {
+    "trials.csv": "4ffa024bd4d6eb223e8e8325b50146f95a021ecf7e0f34602eaf1fd12e6b153e",
+    "paired.csv": "585e572b1cfba9856ac2c36f57e131a421bdfe8768e33912acfc5465651f3813",
+    "routes.csv": "2d7604142422026e84f1ba4f2e7e72f51117e9d5f03a7863c15980e792f5f824",
+    "failures.csv": "a5470a6d108d2a278f2ded8c188d423cea97c4904b7d0bd8c2b9b092898f7cec",
+    "changed.csv": "65883ad88ac45aef58b4295bc6d4658710bdf4e52ad24de647f51e2b4506fe85",
+    "groups.csv": "d86f66502030388f3e5b54afa4cab4648e88e0dea15e1e441b82d1a3c39c8a99"
+  }
+}

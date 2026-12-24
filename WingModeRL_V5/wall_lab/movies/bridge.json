@@ -1,0 +1,12 @@
+{
+  "movie": "bridge.mp4",
+  "scene": "P9",
+  "speed": 3.0,
+  "sha256": "04bbdaed1d3a870520e596fc94a8a6812f92622d649f81d8bf710903ef7532ef",
+  "traces": [
+    "P9__typical__994101__W",
+    "P9__typical__994101__H"
+  ],
+  "trace_hashes": "11864f6e49a0621851864eceae77f79095d5e5230e49bd228babff2148622f8a | 5efa788812545af258840518135f930e1ec7e101cc744a1859fe5723715b8b23",
+  "metric": "pos"
+}

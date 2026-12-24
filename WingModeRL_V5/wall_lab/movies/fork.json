@@ -1,0 +1,12 @@
+{
+  "movie": "fork.mp4",
+  "scene": "P10_1213209",
+  "speed": 4.0,
+  "sha256": "b75cc13e4c300195d3213a9889b7a2db0386976cae46e57ba2694434cb5ce901",
+  "traces": [
+    "P10_1213209__D2__1219704__ENTRY-RL-41001",
+    "P10_1213209__D2__1219704__KEEP-41001-82"
+  ],
+  "trace_hashes": "9852807510876080ce7365ada5258634ac6598995a80bdc076d6d5eb74847ffe | 686e0688a417732fe997bed61aaba3a168a3f14f802b7b623b9ece47e02a12db",
+  "metric": "branch"
+}

@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "primary": "0c7eb44d43f7254c83f5c4ca98436261d51266dfff73947569043a52cc6043c0",
+    "code": {
+      "mount_fit.py": "e1c58562fa3f3a9e9ef0dc2d5a182670da693bbc9a7817181c7c2e3e8e9a6b25",
+      "mount_roll.py": "0603323b0937c8db9108836ca76d3b5c716c90c9fc45c58eabfd0ede8f7c39a5",
+      "public_replay.py": "c2be3a2bc0d73b86690a36c4277241738a75f2b9f949d6c4357f4e3c1eb81c46"
+    }
+  },
+  "scenarios": [
+    "DeviceRight",
+    "P1",
+    "P3",
+    "P5",
+    "P7",
+    "P9"
+  ],
+  "seeds": [
+    1053901,
+    1053902,
+    1053903,
+    1053904,
+    1053905
+  ],
+  "total": 60,
+  "sessions": 35,
+  "procedure": "Independent CalLine recordings with five starting seeds. 25 constant offsets incl zero plus 10 negative checks. Calibration fit uses no target, control route, truth or injected error.",
+  "compare": "The physical ranging device is at +28 deg while the nominal prior is +25 deg. V17 keeps nominal; Z17 reuses a +3 deg error calibration from a separate completed recording. Same rotated pose frame (+/-3), robot and raw first sweep.",
+  "caveat": "A separate inspection axis stays at its requested angle. The fit is not a calibration of that axis. Known lever arm, surveyed walls, non-slipping calibration motion, synchronized clocks and a rigid mount are assumptions.",
+  "entries": {
+    "jobs.csv": "edf1340676bf82afcd37c960e95ee0d547f4d30a63c0ea4dc6d558b17cd668aa",
+    "jobs.json": "fc0e06218a32d0b1dd48c66b9dde18eee7e4c70fb9093dfb587d6700f02dcdf1",
+    "sessions.json": "a38cf700f68d3020146de871ef280d670a49e555682cb82f3d6a4405bed46110"
+  }
+}

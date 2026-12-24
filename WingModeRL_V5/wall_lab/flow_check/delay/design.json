@@ -1,0 +1,4370 @@
+{
+  "work": [
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1219701,
+          "profile": "fresh_tour",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_tour__1219701__X17A",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96932520458624,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1219701,
+        "stage": "fresh_tour",
+        "kind": "aisle",
+        "prior": {
+          "stage": "fresh_tour",
+          "profile": "scan",
+          "scene": "P10_1213209",
+          "seed": 1219701,
+          "kind": "aisle",
+          "job": {
+            "stage": "new",
+            "scene": "P10_1213209",
+            "seed": 1219701,
+            "profile": "fresh_tour",
+            "method": "X17A",
+            "tag": "P10_1213209__fresh_tour__1219701__X17A",
+            "config": {
+              "layer": "D2p",
+              "pose_ms": 60,
+              "position_mm": 15,
+              "mu": 0.45,
+              "steering_ms": 60,
+              "drive_ms": 80,
+              "steer_sd_deg": 1.0,
+              "rpm_sd": 1.0
+            },
+            "stim": {
+              "kind": "rotated_map",
+              "deg": -3.0
+            },
+            "sensor": {
+              "noise_mm": 5.0,
+              "dropout": 0.2,
+              "mount_deg": 25.0,
+              "ox": 0.105,
+              "oy": -0.022,
+              "cadence": 1,
+              "lag_ms": 100,
+              "drift_deg": -3.0
+            },
+            "extrinsic": {
+              "yaw": 21.96932520458624,
+              "x": 0.105,
+              "y": -0.022
+            },
+            "direction": 1,
+            "cal_session": "right_981901"
+          },
+          "tag": "P10_1213209__fresh_tour__1219701__X17W",
+          "prior_tag": "P10_1213209__fresh_tour__1219701__X17A"
+        },
+        "methods": [
+          "A",
+          "W",
+          "F",
+          "G",
+          "B"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1219702,
+          "profile": "fresh_tour",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_tour__1219702__X17A",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.985266350098314,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1219702,
+        "stage": "fresh_tour",
+        "kind": "aisle",
+        "prior": {
+          "stage": "fresh_tour",
+          "profile": "scan",
+          "scene": "P10_1213209",
+          "seed": 1219702,
+          "kind": "aisle",
+          "job": {
+            "stage": "new",
+            "scene": "P10_1213209",
+            "seed": 1219702,
+            "profile": "fresh_tour",
+            "method": "X17A",
+            "tag": "P10_1213209__fresh_tour__1219702__X17A",
+            "config": {
+              "layer": "D2p",
+              "pose_ms": 60,
+              "position_mm": 15,
+              "mu": 0.45,
+              "steering_ms": 60,
+              "drive_ms": 80,
+              "steer_sd_deg": 1.0,
+              "rpm_sd": 1.0
+            },
+            "stim": {
+              "kind": "rotated_map",
+              "deg": 3.0
+            },
+            "sensor": {
+              "noise_mm": 5.0,
+              "dropout": 0.2,
+              "mount_deg": 25.0,
+              "ox": 0.105,
+              "oy": -0.022,
+              "cadence": 1,
+              "lag_ms": 100,
+              "drift_deg": 3.0
+            },
+            "extrinsic": {
+              "yaw": 27.985266350098314,
+              "x": 0.105,
+              "y": -0.022
+            },
+            "direction": 1,
+            "cal_session": "left_981902"
+          },
+          "tag": "P10_1213209__fresh_tour__1219702__X17W",
+          "prior_tag": "P10_1213209__fresh_tour__1219702__X17A"
+        },
+        "methods": [
+          "A",
+          "W",
+          "F",
+          "G",
+          "B"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1219703,
+          "profile": "fresh_tour",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_tour__1219703__X17A",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.989549764918593,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1219703,
+        "stage": "fresh_tour",
+        "kind": "aisle",
+        "prior": {
+          "stage": "fresh_tour",
+          "profile": "scan",
+          "scene": "P10_1213209",
+          "seed": 1219703,
+          "kind": "aisle",
+          "job": {
+            "stage": "new",
+            "scene": "P10_1213209",
+            "seed": 1219703,
+            "profile": "fresh_tour",
+            "method": "X17A",
+            "tag": "P10_1213209__fresh_tour__1219703__X17A",
+            "config": {
+              "layer": "D2p",
+              "pose_ms": 60,
+              "position_mm": 15,
+              "mu": 0.45,
+              "steering_ms": 60,
+              "drive_ms": 80,
+              "steer_sd_deg": 1.0,
+              "rpm_sd": 1.0
+            },
+            "stim": {
+              "kind": "rotated_map",
+              "deg": -3.0
+            },
+            "sensor": {
+              "noise_mm": 5.0,
+              "dropout": 0.2,
+              "mount_deg": 25.0,
+              "ox": 0.105,
+              "oy": -0.022,
+              "cadence": 1,
+              "lag_ms": 100,
+              "drift_deg": -3.0
+            },
+            "extrinsic": {
+              "yaw": 21.989549764918593,
+              "x": 0.105,
+              "y": -0.022
+            },
+            "direction": 1,
+            "cal_session": "right_981903"
+          },
+          "tag": "P10_1213209__fresh_tour__1219703__X17W",
+          "prior_tag": "P10_1213209__fresh_tour__1219703__X17A"
+        },
+        "methods": [
+          "A",
+          "W",
+          "F",
+          "G",
+          "B"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1219704,
+          "profile": "fresh_tour",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_tour__1219704__X17A",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.961020652059464,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1219704,
+        "stage": "fresh_tour",
+        "kind": "aisle",
+        "prior": {
+          "stage": "fresh_tour",
+          "profile": "scan",
+          "scene": "P10_1213209",
+          "seed": 1219704,
+          "kind": "aisle",
+          "job": {
+            "stage": "new",
+            "scene": "P10_1213209",
+            "seed": 1219704,
+            "profile": "fresh_tour",
+            "method": "X17A",
+            "tag": "P10_1213209__fresh_tour__1219704__X17A",
+            "config": {
+              "layer": "D2p",
+              "pose_ms": 60,
+              "position_mm": 15,
+              "mu": 0.45,
+              "steering_ms": 60,
+              "drive_ms": 80,
+              "steer_sd_deg": 1.0,
+              "rpm_sd": 1.0
+            },
+            "stim": {
+              "kind": "rotated_map",
+              "deg": 3.0
+            },
+            "sensor": {
+              "noise_mm": 5.0,
+              "dropout": 0.2,
+              "mount_deg": 25.0,
+              "ox": 0.105,
+              "oy": -0.022,
+              "cadence": 1,
+              "lag_ms": 100,
+              "drift_deg": 3.0
+            },
+            "extrinsic": {
+              "yaw": 27.961020652059464,
+              "x": 0.105,
+              "y": -0.022
+            },
+            "direction": 1,
+            "cal_session": "left_981904"
+          },
+          "tag": "P10_1213209__fresh_tour__1219704__X17W",
+          "prior_tag": "P10_1213209__fresh_tour__1219704__X17A"
+        },
+        "methods": [
+          "A",
+          "W",
+          "F",
+          "G",
+          "B"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1219705,
+          "profile": "fresh_tour",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_tour__1219705__X17A",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98700208014331,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1219705,
+        "stage": "fresh_tour",
+        "kind": "aisle",
+        "prior": {
+          "stage": "fresh_tour",
+          "profile": "scan",
+          "scene": "P10_1213209",
+          "seed": 1219705,
+          "kind": "aisle",
+          "job": {
+            "stage": "new",
+            "scene": "P10_1213209",
+            "seed": 1219705,
+            "profile": "fresh_tour",
+            "method": "X17A",
+            "tag": "P10_1213209__fresh_tour__1219705__X17A",
+            "config": {
+              "layer": "D2p",
+              "pose_ms": 60,
+              "position_mm": 15,
+              "mu": 0.45,
+              "steering_ms": 60,
+              "drive_ms": 80,
+              "steer_sd_deg": 1.0,
+              "rpm_sd": 1.0
+            },
+            "stim": {
+              "kind": "rotated_map",
+              "deg": 3.0
+            },
+            "sensor": {
+              "noise_mm": 5.0,
+              "dropout": 0.2,
+              "mount_deg": 25.0,
+              "ox": 0.105,
+              "oy": -0.022,
+              "cadence": 1,
+              "lag_ms": 100,
+              "drift_deg": -3.0
+            },
+            "extrinsic": {
+              "yaw": 21.98700208014331,
+              "x": 0.105,
+              "y": -0.022
+            },
+            "direction": 1,
+            "cal_session": "right_981905"
+          },
+          "tag": "P10_1213209__fresh_tour__1219705__X17W",
+          "prior_tag": "P10_1213209__fresh_tour__1219705__X17A"
+        },
+        "methods": [
+          "A",
+          "W",
+          "F",
+          "G",
+          "B"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149801,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149801__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96932520458624,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981901"
+        },
+        "scene": "P1",
+        "seed": 1149801,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149802,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149802__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.985266350098314,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981902"
+        },
+        "scene": "P1",
+        "seed": 1149802,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149803,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149803__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.989549764918593,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981903"
+        },
+        "scene": "P1",
+        "seed": 1149803,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149804,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149804__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.961020652059464,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981904"
+        },
+        "scene": "P1",
+        "seed": 1149804,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149805,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149805__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98700208014331,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981905"
+        },
+        "scene": "P1",
+        "seed": 1149805,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149806,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149806__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.969287301402275,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981901"
+        },
+        "scene": "P1",
+        "seed": 1149806,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149807,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149807__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98298282892038,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981902"
+        },
+        "scene": "P1",
+        "seed": 1149807,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149808,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149808__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.987716676982537,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981903"
+        },
+        "scene": "P1",
+        "seed": 1149808,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149809,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149809__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96346143063248,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981904"
+        },
+        "scene": "P1",
+        "seed": 1149809,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "P1",
+          "seed": 1149810,
+          "profile": "fixed_body",
+          "method": "Z17M",
+          "tag": "P1__fixed_body__1149810__Z17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.978169571581823,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981905"
+        },
+        "scene": "P1",
+        "seed": 1149810,
+        "stage": "core",
+        "kind": "P1",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149801,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149801__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96932520458624,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981901"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149801,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149802,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149802__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.985266350098314,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981902"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149802,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149803,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149803__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.989549764918593,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981903"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149803,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149804,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149804__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.961020652059464,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981904"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149804,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149805,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149805__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98700208014331,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981905"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149805,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149806,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149806__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.969287301402275,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981901"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149806,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149807,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149807__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98298282892038,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981902"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149807,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149808,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149808__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.987716676982537,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981903"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149808,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149809,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149809__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96346143063248,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981904"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149809,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "queue",
+      "case": {
+        "job": {
+          "stage": "fixed",
+          "scene": "DeviceRight",
+          "seed": 1149810,
+          "profile": "fixed_shared",
+          "method": "X17M",
+          "tag": "DeviceRight__fixed_shared__1149810__X17M",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.978169571581823,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981905"
+        },
+        "scene": "DeviceRight",
+        "seed": 1149810,
+        "stage": "core",
+        "kind": "DeviceRight",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "J"
+      ],
+      "times": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649701,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649701__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96932520458624,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649701,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649701,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649701__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96932520458624,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649701,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649701,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649701__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.969287301402275,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649701,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649701,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649701__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.969287301402275,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649701,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649702,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649702__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98298282892038,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649702,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649702,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649702__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98298282892038,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649702,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649702,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649702__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.985266350098314,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649702,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649702,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649702__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.985266350098314,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649702,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649703,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649703__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.989549764918593,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649703,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649703,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649703__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.989549764918593,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649703,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649703,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649703__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.987716676982537,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649703,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649703,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649703__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.987716676982537,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649703,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649704,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649704__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96346143063248,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649704,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649704,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649704__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96346143063248,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649704,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649704,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649704__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.961020652059464,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649704,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649704,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649704__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.961020652059464,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649704,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649705,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649705__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98700208014331,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649705,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649705,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649705__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98700208014331,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649705,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649705,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649705__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.978169571581823,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649705,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649705,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649705__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.978169571581823,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649705,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649706,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649706__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96932520458624,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649706,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649706,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649706__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96932520458624,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649706,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649706,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649706__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.969287301402275,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649706,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649706,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649706__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.969287301402275,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981901"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649706,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649707,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649707__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98298282892038,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649707,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649707,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649707__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98298282892038,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649707,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649707,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649707__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.985266350098314,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649707,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649707,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649707__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.985266350098314,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981902"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649707,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649708,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649708__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.989549764918593,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649708,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649708,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649708__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.989549764918593,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649708,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649708,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649708__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.987716676982537,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649708,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649708,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649708__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.987716676982537,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981903"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649708,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649709,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649709__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96346143063248,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649709,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649709,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649709__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.96346143063248,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649709,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649709,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649709__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.961020652059464,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649709,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649709,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649709__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.961020652059464,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981904"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649709,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649710,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649710__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98700208014331,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649710,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649710,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649710__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": -3.0
+          },
+          "extrinsic": {
+            "yaw": 21.98700208014331,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "right_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649710,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649710,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649710__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": -3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.978169571581823,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649710,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    },
+    {
+      "cohort": "cross",
+      "case": {
+        "job": {
+          "stage": "new",
+          "scene": "P10_1213209",
+          "seed": 1649710,
+          "profile": "cross",
+          "method": "X17A",
+          "tag": "P10_1213209__fresh_common__1649710__X17",
+          "config": {
+            "layer": "D2p",
+            "pose_ms": 60,
+            "position_mm": 15,
+            "mu": 0.45,
+            "steering_ms": 60,
+            "drive_ms": 80,
+            "steer_sd_deg": 1.0,
+            "rpm_sd": 1.0
+          },
+          "stim": {
+            "kind": "rotated_map",
+            "deg": 3.0
+          },
+          "sensor": {
+            "noise_mm": 5.0,
+            "dropout": 0.2,
+            "mount_deg": 25.0,
+            "ox": 0.105,
+            "oy": -0.022,
+            "cadence": 1,
+            "lag_ms": 100,
+            "drift_deg": 3.0
+          },
+          "extrinsic": {
+            "yaw": 27.978169571581823,
+            "x": 0.105,
+            "y": -0.022
+          },
+          "direction": 1,
+          "cal_session": "left_981905"
+        },
+        "scene": "P10_1213209",
+        "seed": 1649710,
+        "stage": "cross",
+        "kind": "aisle",
+        "prior": null,
+        "methods": [
+          "A",
+          "F"
+        ]
+      },
+      "arms": [
+        "A",
+        "W",
+        "G",
+        "J"
+      ],
+      "times": [
+        60
+      ]
+    }
+  ],
+  "n": 335,
+  "flow": "de689f34f0c1bdc16dba4b42b10c108439c1dc214c476b101a2321dfe69134d8",
+  "old": "eafade556982f1e2d42592e506a4b6ec54acce6793a1e9e60f5e177cea72c1f2",
+  "code": {
+    "pivot_delay.py": "13871c4bd95dce2d0af3947a25de1645d5422eb0d4cb9acabee3bcacf96fbbe5",
+    "steering_delay.py": "eebe048217cc5a27073f3f80bf65081a31b40912f83a7b5d07ed840532fa4b6c",
+    "innovation.py": "8104a8ca6ca45f25a920a2a6ea3868a47f60efc52e78386ad452401b3fc9e370",
+    "pivot_motion.py": "19f0b44272d70ce3fe542b33680f20fb399af7a677e9b9755f85e42c007d40a9"
+  },
+  "queue": "Same five difficult starts and ten starts each of body P1 and DeviceRight. Compare joint control under 0:20:120 ms post-claim steering FIFO, fixed 80 ms drive. Repeat 25 reference starts at 60 ms and demand exact motion equality to flow. Keep the pre-claim queue intact.",
+  "cross": "Same hard route, ten additional paired seeds and five calibration sessions for each mounting sign. Vary simulated localization frame rotation and physical installation independently across +/-3 degrees. Same fiducial, path clicks and thresholds. Within each sign cell compare A W G J at 60 ms. No interpretation as unseen tasks or new independent calibration sessions."
+}

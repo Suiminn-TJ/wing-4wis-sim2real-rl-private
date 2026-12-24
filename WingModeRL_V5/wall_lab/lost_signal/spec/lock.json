@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "parent": "0565530712f03b2777f2cb4618643f91e6799c7971d3a684e4505a9df268fd27",
+    "code": "a918bfea50ad8e35c3c189a14be26d9467ad168b24b01f2535949fe7c5cd1236"
+  },
+  "first_beams_s": {
+    "DeviceRight": 22.0,
+    "P4": 8.1,
+    "P7": 12.0,
+    "T7A": 25.0,
+    "P8": 24.0
+  },
+  "phase_offsets_ms": {
+    "blank_00": 0,
+    "blank_40": 40,
+    "blank_80": 80
+  },
+  "question": "During motion on DeviceRight, P4, P7, T7A and the P8 pivot, how long and how far after a total loss of ranges until command withdrawal, standstill and release?",
+  "matched": "V17 with combined perturbations, surveyed map and correct mounting. Five paired initial states drawn from check_zero. Same physical engine, control, prior noise and shield before onset. Keep mixed frames and all incomplete outcomes. A requested stop has no task credit.",
+  "boundaries": "Synthetic blackout at 0, 40 or 80 ms into a 100 ms horizontal sweep, followed by continuous empty frames, no cable or scheduling model. Fixed fault windows selected from already known control timing. Repeated windows per seed are not independent draws.",
+  "total": 75,
+  "entries": {
+    "jobs.csv": "a7b49214985f5787132d63af50d992519e5f0acb34da6f662deba87d5cd6c289",
+    "jobs.json": "fead9a5a61a5cad5e284cc606e80717ebd4d15ce22099b9675db9cbe926e940d"
+  }
+}

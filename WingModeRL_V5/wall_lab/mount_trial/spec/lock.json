@@ -1,0 +1,639 @@
+{
+  "identity": {
+    "parent": "74a99c3ef7ee1f63b998d77cfa3b88ea83c4c5c0cfa72ad1e8a5a90bfa02c8bc",
+    "files": {
+      "registration.py": "bc28355caf7eff7af260bd96d31540a68a3cd0d425664a354c44355f4cda4413",
+      "calibration.py": "437d51dd7d55577f37723dfe92913479c36c2fd6cd8c6abbe37d2543b4e4dfd1"
+    },
+    "settings": {
+      "observations": 20,
+      "span_m": 1.5,
+      "max_gap_s": 0.2,
+      "max_offset_deg": 7.0,
+      "split_deg": 0.5,
+      "rms_mm": 8.0
+    },
+    "suites": {
+      "nominal": 0.0,
+      "right": -3.0,
+      "left": 3.0,
+      "right5": -5.0,
+      "left5": 5.0,
+      "absent": 0.0,
+      "parallel": 0.0
+    }
+  },
+  "source_seeds": [
+    981901,
+    981902,
+    981903,
+    981904,
+    981905
+  ],
+  "jobs": [
+    {
+      "stage": "stress",
+      "scene": "P1",
+      "seed": 994101,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P1__unknown_mount__994101__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981901,
+      "cal_session": "left_981901",
+      "compare": "P1__unknown_mount__994101__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P1",
+      "seed": 994102,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P1__unknown_mount__994102__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981902,
+      "cal_session": "left_981902",
+      "compare": "P1__unknown_mount__994102__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P1",
+      "seed": 994103,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P1__unknown_mount__994103__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981903,
+      "cal_session": "left_981903",
+      "compare": "P1__unknown_mount__994103__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P1",
+      "seed": 994104,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P1__unknown_mount__994104__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981904,
+      "cal_session": "left_981904",
+      "compare": "P1__unknown_mount__994104__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P1",
+      "seed": 994105,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P1__unknown_mount__994105__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981905,
+      "cal_session": "left_981905",
+      "compare": "P1__unknown_mount__994105__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P3",
+      "seed": 994101,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P3__unknown_mount__994101__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981901,
+      "cal_session": "left_981901",
+      "compare": "P3__unknown_mount__994101__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P3",
+      "seed": 994102,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P3__unknown_mount__994102__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981902,
+      "cal_session": "left_981902",
+      "compare": "P3__unknown_mount__994102__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P3",
+      "seed": 994103,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P3__unknown_mount__994103__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981903,
+      "cal_session": "left_981903",
+      "compare": "P3__unknown_mount__994103__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P3",
+      "seed": 994104,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P3__unknown_mount__994104__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981904,
+      "cal_session": "left_981904",
+      "compare": "P3__unknown_mount__994104__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P3",
+      "seed": 994105,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P3__unknown_mount__994105__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981905,
+      "cal_session": "left_981905",
+      "compare": "P3__unknown_mount__994105__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P7",
+      "seed": 994101,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P7__unknown_mount__994101__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981901,
+      "cal_session": "left_981901",
+      "compare": "P7__unknown_mount__994101__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P7",
+      "seed": 994102,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P7__unknown_mount__994102__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981902,
+      "cal_session": "left_981902",
+      "compare": "P7__unknown_mount__994102__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P7",
+      "seed": 994103,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P7__unknown_mount__994103__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981903,
+      "cal_session": "left_981903",
+      "compare": "P7__unknown_mount__994103__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P7",
+      "seed": 994104,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P7__unknown_mount__994104__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981904,
+      "cal_session": "left_981904",
+      "compare": "P7__unknown_mount__994104__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P7",
+      "seed": 994105,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P7__unknown_mount__994105__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981905,
+      "cal_session": "left_981905",
+      "compare": "P7__unknown_mount__994105__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P9",
+      "seed": 994101,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P9__unknown_mount__994101__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981901,
+      "cal_session": "left_981901",
+      "compare": "P9__unknown_mount__994101__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P9",
+      "seed": 994102,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P9__unknown_mount__994102__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981902,
+      "cal_session": "left_981902",
+      "compare": "P9__unknown_mount__994102__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P9",
+      "seed": 994103,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P9__unknown_mount__994103__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981903,
+      "cal_session": "left_981903",
+      "compare": "P9__unknown_mount__994103__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P9",
+      "seed": 994104,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P9__unknown_mount__994104__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981904,
+      "cal_session": "left_981904",
+      "compare": "P9__unknown_mount__994104__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "P9",
+      "seed": 994105,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "P9__unknown_mount__994105__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981905,
+      "cal_session": "left_981905",
+      "compare": "P9__unknown_mount__994105__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "T7A",
+      "seed": 994101,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "T7A__unknown_mount__994101__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981901,
+      "cal_session": "left_981901",
+      "compare": "T7A__unknown_mount__994101__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "T7A",
+      "seed": 994102,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "T7A__unknown_mount__994102__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981902,
+      "cal_session": "left_981902",
+      "compare": "T7A__unknown_mount__994102__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "T7A",
+      "seed": 994103,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "T7A__unknown_mount__994103__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": -3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981903,
+      "cal_session": "left_981903",
+      "compare": "T7A__unknown_mount__994103__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "T7A",
+      "seed": 994104,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "T7A__unknown_mount__994104__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981904,
+      "cal_session": "left_981904",
+      "compare": "T7A__unknown_mount__994104__J"
+    },
+    {
+      "stage": "stress",
+      "scene": "T7A",
+      "seed": 994105,
+      "profile": "unknown_mount",
+      "method": "JC",
+      "tag": "T7A__unknown_mount__994105__JC",
+      "config": {
+        "layer": "D2p"
+      },
+      "stim": {
+        "kind": "constant",
+        "deg": 3
+      },
+      "sensor": {
+        "noise_mm": 3.0,
+        "dropout": 0.1,
+        "drift_deg": 3.0
+      },
+      "extrinsic": {},
+      "cal_seed": 981905,
+      "cal_session": "left_981905",
+      "compare": "T7A__unknown_mount__994105__J"
+    }
+  ],
+  "question": "Unknown +3 deg scanner mount with simultaneous public +/-3 deg. JC vs J with same dynamics, raw sensor and initial state.",
+  "observe": "One independent 2.4 m route per matched sensor session. Use source wheel velocity, pose prior and simulated scan only.",
+  "diagnostics": "Five angle settings x 5 calibration recordings plus 2 negative controls. Angle is scored only after fit.",
+  "validity": "Same mount in source and task. A moving mount or different wheel/slip model is not covered."
+}

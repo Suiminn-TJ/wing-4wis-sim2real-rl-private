@@ -1,0 +1,14 @@
+{
+  "lock": "dfc22361526c015a7199b350849bf22795691178e3df57b758e2b9365f681c25",
+  "source": "602e8347c6d8f5e5a1191d9eb81ca3c0aa31f3f0c644123105fd615a991a4be4",
+  "code": "49f0986b706203cb99b354d563a96d23619be1a9844bda0ffb39517227969aa2",
+  "scans": 15,
+  "episodes": 450,
+  "condition": "One final frame only, full rolling replay up to stop request. More_range is 3.4 m on this one frame only. Correlated starts. No release or success inferred.",
+  "files": {
+    "alerts.csv": "04e16040d18ccd76e52d20ac26fe9ecac7e69a24fe793c13a9d47cf568223ab3",
+    "last_sweep.csv": "c66b9088237daf2f6a15dcab03300853e34c8d1916658318e47fbe84ae98d3e9",
+    "single_change.csv": "b982c675c7a34a57ef5747df7ce4ce3d8a8188aea492e0fd077c52b9912c886c",
+    "warnings.csv": "5f26034b33b5bf9f9886d3cccfd09fda0a34807263fae3d6fe86426a46021b7f"
+  }
+}

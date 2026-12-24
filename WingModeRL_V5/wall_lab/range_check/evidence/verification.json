@@ -1,0 +1,15 @@
+{
+  "lock": "67e3c4ca9928f763704d8c430b7570b4f9a8beff9cf33eb26a8c116194badc65",
+  "sha": "b9b1c90cc9b3399f571de01013553899700a934782990b0399f45b8c10e3f5a0",
+  "n": 300,
+  "linked": 0,
+  "truth_steps": 12973120,
+  "ray_cells": 93322800,
+  "methods": {
+    "Z34": 150,
+    "X34": 150
+  },
+  "verdicts": {
+    "success": 300
+  }
+}

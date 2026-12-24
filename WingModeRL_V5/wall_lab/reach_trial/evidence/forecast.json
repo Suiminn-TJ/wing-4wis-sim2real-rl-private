@@ -1,0 +1,1376 @@
+{
+  "P1": {
+    "1.7": {
+      "samples": 222,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 222,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 222,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024100": {
+    "1.7": {
+      "samples": 114,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 114,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 114,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024101": {
+    "1.7": {
+      "samples": 151,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 151,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 151,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024102": {
+    "1.7": {
+      "samples": 261,
+      "complete": true,
+      "alerts": [
+        {
+          "segment": 4,
+          "from_m": 1.3626204230852397,
+          "to_m": 1.6059454986361754,
+          "count": 6,
+          "weak_xy": [
+            1.7693738235294119,
+            -3.1049267647058825
+          ],
+          "min_sectors": 0,
+          "first_supported_m": 2.4,
+          "reason": "missing"
+        },
+        {
+          "segment": 5,
+          "from_m": 0.0,
+          "to_m": 0.140338,
+          "count": 4,
+          "weak_xy": [
+            1.73603,
+            -3.06948
+          ],
+          "min_sectors": 0,
+          "first_supported_m": 2.4,
+          "reason": "missing"
+        }
+      ],
+      "message": "第 5 段 1.36～1.61 m 预计缺少独立墙面依据。有效测距按 1.7 m 计算，共 2 处。首处在 2.4 m 试算中恢复匹配，请确认现场有效测距或补充定位依据。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 261,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 261,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024103": {
+    "1.7": {
+      "samples": 125,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 125,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 125,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024104": {
+    "1.7": {
+      "samples": 163,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 163,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 163,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024105": {
+    "1.7": {
+      "samples": 211,
+      "complete": true,
+      "alerts": [
+        {
+          "segment": 0,
+          "from_m": 0.3423823121233904,
+          "to_m": 0.3423823121233904,
+          "count": 1,
+          "weak_xy": [
+            0.32617954545454547,
+            -0.10407954545454547
+          ],
+          "min_sectors": 0,
+          "first_supported_m": 2.4,
+          "reason": "missing"
+        }
+      ],
+      "message": "第 1 段 0.34 m 附近 预计缺少独立墙面依据。有效测距按 1.7 m 计算，共 1 处。首处在 2.4 m 试算中恢复匹配，请确认现场有效测距或补充定位依据。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 211,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 211,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024106": {
+    "1.7": {
+      "samples": 175,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 175,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 175,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024107": {
+    "1.7": {
+      "samples": 169,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 169,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 169,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024108": {
+    "1.7": {
+      "samples": 166,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 166,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 166,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024109": {
+    "1.7": {
+      "samples": 103,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 103,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 103,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024110": {
+    "1.7": {
+      "samples": 127,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 127,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 127,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024111": {
+    "1.7": {
+      "samples": 183,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 183,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 183,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024112": {
+    "1.7": {
+      "samples": 108,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 108,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 108,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024113": {
+    "1.7": {
+      "samples": 198,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 198,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 198,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024114": {
+    "1.7": {
+      "samples": 190,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 190,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 190,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024115": {
+    "1.7": {
+      "samples": 141,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 141,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 141,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024116": {
+    "1.7": {
+      "samples": 145,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 145,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 145,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024117": {
+    "1.7": {
+      "samples": 178,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 178,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 178,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024118": {
+    "1.7": {
+      "samples": 190,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 190,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 190,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024119": {
+    "1.7": {
+      "samples": 217,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 217,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 217,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024120": {
+    "1.7": {
+      "samples": 104,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 104,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 104,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024121": {
+    "1.7": {
+      "samples": 154,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 154,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 154,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024122": {
+    "1.7": {
+      "samples": 100,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 100,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 100,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024123": {
+    "1.7": {
+      "samples": 260,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 260,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 260,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024124": {
+    "1.7": {
+      "samples": 140,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 140,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 140,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024125": {
+    "1.7": {
+      "samples": 165,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 165,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 165,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024126": {
+    "1.7": {
+      "samples": 137,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 137,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 137,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024127": {
+    "1.7": {
+      "samples": 148,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 148,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 148,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024128": {
+    "1.7": {
+      "samples": 181,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 181,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 181,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P10_1024129": {
+    "1.7": {
+      "samples": 181,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 181,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 181,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P2": {
+    "1.7": {
+      "samples": 235,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 235,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 235,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P3": {
+    "1.7": {
+      "samples": 89,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 89,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 89,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P4": {
+    "1.7": {
+      "samples": 205,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 205,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 205,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P5": {
+    "1.7": {
+      "samples": 113,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 113,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 113,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P6": {
+    "1.7": {
+      "samples": 183,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 183,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 183,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P7": {
+    "1.7": {
+      "samples": 113,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 113,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 113,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P8": {
+    "1.7": {
+      "samples": 211,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 211,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 211,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "P9": {
+    "1.7": {
+      "samples": 352,
+      "complete": true,
+      "alerts": [
+        {
+          "segment": 1,
+          "from_m": 1.0723076923076924,
+          "to_m": 1.2130769230769232,
+          "count": 4,
+          "weak_xy": [
+            2.45,
+            1.0723076923076924
+          ],
+          "min_sectors": 7,
+          "first_supported_m": 2.4,
+          "reason": "no_wall"
+        },
+        {
+          "segment": 2,
+          "from_m": 0.0,
+          "to_m": 0.5897003722348189,
+          "count": 18,
+          "weak_xy": [
+            2.8179245283018868,
+            1.6279245283018868
+          ],
+          "min_sectors": 6,
+          "first_supported_m": 2.4,
+          "reason": "no_wall"
+        },
+        {
+          "segment": 5,
+          "from_m": 1.4937630752565816,
+          "to_m": 1.800176013770752,
+          "count": 9,
+          "weak_xy": [
+            2.5583333333333336,
+            1.3683333333333334
+          ],
+          "min_sectors": 7,
+          "first_supported_m": 2.4,
+          "reason": "no_wall"
+        },
+        {
+          "segment": 6,
+          "from_m": 0.0,
+          "to_m": 0.3876923076923077,
+          "count": 9,
+          "weak_xy": [
+            2.45,
+            0.8723076923076922
+          ],
+          "min_sectors": 7,
+          "first_supported_m": 2.4,
+          "reason": "no_wall"
+        }
+      ],
+      "message": "第 2 段 1.07～1.21 m 预计缺少独立墙面依据。有效测距按 1.7 m 计算，共 4 处。首处在 2.4 m 试算中恢复匹配，请确认现场有效测距或补充定位依据。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 352,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 352,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  },
+  "T7A": {
+    "1.7": {
+      "samples": 61,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 1.7 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 1.7,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "2.4": {
+      "samples": 61,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 2.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 2.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    },
+    "3.4": {
+      "samples": 61,
+      "complete": true,
+      "alerts": [],
+      "message": "已采样位置在 3.4 m 内均有墙面匹配。仅为静态可见性提示，不保证实际通过。",
+      "range_m": 3.4,
+      "step": 0.05,
+      "blind_deg": 0.0,
+      "walls_only": false
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "P1_mid_speed_mps": 0.3297483136203859,
+  "P1_signed_against_bias_mm": 4.808839926601468,
+  "P1_velocity_mmps": 0.08456072941257906,
+  "P1_simple_model_mm": 4.80038245532562,
+  "T7A_min_overstatement_mm": 7.454345226417203,
+  "T7A_mean_xy_component_mm": -1.5926829610211057,
+  "T7A_mean_yaw_component_mm": 9.869094159250896
+}

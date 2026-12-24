@@ -1,0 +1,19 @@
+{
+  "lock": "973381a98fbdbf94e401dfd492f71b9dc5f8ee2fcb2afbf810132e466589664b",
+  "sha": "e61edc7bc8262f694c08967b3aac620d962c1b162cfd8d5cd4673d647cdcfd71",
+  "n": 60,
+  "linked": 0,
+  "truth_steps": 2212040,
+  "ray_cells": 15912720,
+  "methods": {
+    "V17": 30,
+    "Z17": 30
+  },
+  "verdicts": {
+    "dock_miss": 11,
+    "success": 30,
+    "interval_yaw": 9,
+    "fixed_yaw": 5,
+    "timeout": 5
+  }
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>WingModeRL V5 · 运动工作台</title>
+<link rel="icon" href="web/mark.svg"><link rel="stylesheet" href="web/studio.css">
+<script defer src="web/catalog.js"></script><script defer src="web/examples.js"></script>
+<script defer src="web/orbit.js"></script><script defer src="web/reserve.js"></script><script defer src="web/studio.js"></script><script defer src="web/canvas.js"></script></head>
+<body><header>
+<a class="brand" href="index.html"><img src="web/mark.svg" width="34" height="34" alt="">WingMode<span>RL</span><b>V5</b></a>
+<nav><a href="index.html" class="active">运动工作台</a><a href="analysis.html">评估与回放</a>
+<a href="report.html">研究报告</a></nav>
+<div class="end"><span id="connection" class="chip">离线编辑</span><button id="help" class="quiet">操作说明</button></div></header>
+<main>
+<div class="banner"><div><div class="eyebrow">MOTION STUDIO &nbsp;/&nbsp; 4WID–4WIS</div><h1>路径与姿态</h1></div>
+<div class="actions"><button id="recent" hidden>最近仿真</button><button id="import">导入任务</button><input id="file" type="file" accept=".json,.csv" hidden>
+<button id="export">保存 JSON</button><button id="check">检查包络</button><button class="primary" id="run"><span class="playIcon">▶</span> 运行仿真</button></div></div>
+<div class="layout">
+<aside class="panel left">
+<div class="section"><h2>仿真场景</h2><label for="scenario" class="sr">切换场景</label><select id="scenario"></select>
+<div class="subtle sceneinfo" id="sceneInfo"></div><div class="row"><button id="fresh" class="stretch">在此图重画</button><button id="reset">还原</button></div></div>
+<div class="section"><h2>有序路径点 <span id="count" class="mono"></span></h2>
+<div class="pointsLabel"><span>点</span><span>X / m</span><span>Y / m</span><span>转向</span></div>
+<div id="points"></div><button id="add" class="wide">＋ 添加路径点</button>
+<div id="pointOptions" hidden><div class="pair"><label>转向角 °<input id="turnAngle" type="number" min="-360" max="360" step="1" value="-180"></label><button id="setTurn">标记停转</button></div>
+<div class="row"><button id="removeSpin">清除停转</button><button id="removeVertex" class="dangerText">删除此点</button></div><p class="subtle">正值逆时针，负值顺时针。所有路径点均为必经点。</p></div></div>
+<div class="section"><h2>起始状态</h2>
+<div class="pair"><label>车头方向 °<input id="start" type="number" value="0" step="5"></label><label>初态种子<input id="seed" type="number" min="0" max="2147483647" value="810001"></label></div>
+<label>控制方案<select id="method"></select></label>
+<label>仿真条件<select id="profile"><option value="D2">D2 · 精确定位</option><option value="D2p">D2p · 估计位姿</option><option value="D3">D3 · 局部扫描</option><option value="position_mm_15">定位偏置 15 mm</option><option value="yaw_deg_1p5">航向偏置 1.5°</option><option value="pose_ms_160">定位延迟 160 ms</option><option value="link_ms_80">双向通信 80 ms</option><option value="asym">转向响应不一致</option><option value="mu_0p45">摩擦系数 0.45</option><option value="combo_mild">组合扰动 1</option><option value="scan_absent">局部扫描缺失</option></select></label>
+</div></aside>
+<section class="center">
+<div class="panel mapbox"><div class="tools">
+<div class="seg" id="tool"><button data-tool="select" class="on">选择</button><button data-tool="draw">画路径</button>
+<button data-tool="arrow">画朝向</button><button data-tool="pan">平移</button></div>
+<div class="row"><button id="undo" title="撤销 Ctrl + Z">↶</button><button id="redo" title="重做 Ctrl + Y">↷</button><button id="fit">适配</button>
+<button id="three" class="outline">3D 视图</button></div></div>
+<div id="surface"><canvas id="map" aria-label="走廊路径和车身姿态画布"></canvas><canvas id="orbit" hidden aria-label="实跑三维车身与轮组"></canvas>
+<div id="mapTop"><b id="sceneCode"></b><span id="source" class="chip"></span></div><div id="xy" class="mono"></div>
+<div id="scale" class="mono"></div></div>
+<div class="legend"><span><i class="line"></i>自由姿态</span><span><i class="line gold"></i>强制朝向</span><span><i class="line blue"></i>实跑轨迹</span><span><i class="solid"></i>障碍</span><label><input type="checkbox" id="envelope" checked>车身包络</label></div>
+</div>
+<div class="panel player">
+<div class="lineup"><button id="play" class="primary round" title="播放或暂停">▶</button>
+<div class="grow"><div class="lineup"><strong id="titleRun">参考姿态预览</strong><span class="mono" id="clock"></span></div>
+<input id="slider" aria-label="回放进度" type="range" value="0" max="1000" min="0" step="1"></div>
+<button id="previous" class="stepButton" title="上一采样帧" aria-label="上一帧">‹</button><button id="following" class="stepButton" title="下一采样帧" aria-label="下一帧">›</button><select id="rate" aria-label="播放倍速"><option value=".5">0.5×</option><option value="1">1×</option><option selected value="2">2×</option><option value="4">4×</option></select></div>
+<canvas id="chart" aria-label="期望与实跑航向曲线"></canvas>
+<div class="lineup caption"><span><i class="line gold"></i>参考车头 &nbsp; <i class="line blue"></i>实际车头</span><span id="chartUnit">角度 / °</span></div>
+<div class="meters"><div>当前模态<strong id="mode">—</strong></div><div>车速 m/s<strong id="velocity">—</strong></div><div>横差 mm<strong id="cte">—</strong></div><div>车头 °<strong id="yaw">—</strong></div><div>净空 mm<strong id="gap">—</strong></div></div>
+<div id="deviceReading" hidden></div><div id="faultBand" hidden></div>
+<details id="feedback" hidden><summary>四轮反馈、定位与交权</summary>
+<div id="posePanel" hidden>
+<label><input type="checkbox" id="estimate"> 在二维图叠加紫色估计轨迹与车头</label>
+<div class="lineup"><span id="poseOffset"></span><span id="angleOffset"></span><span id="authority"></span></div>
+<div class="lineup"><span id="publicXY"></span><span id="truthXY"></span></div>
+<span id="cursorDiff"></span></div>
+<div class="lineup"><span id="intent"></span><span id="goalYaw"></span><span id="age"></span></div>
+<div id="wheelGrid"><small>轮位</small><b>FL 左前</b><b>FR 右前</b><b>RL 左后</b><b>RR 右后</b>
+<small>角度 °</small><span id="d0"></span><span id="d1"></span><span id="d2"></span><span id="d3"></span>
+<small>转速 rpm</small><span id="w0"></span><span id="w1"></span><span id="w2"></span><span id="w3"></span></div></details>
+</div>
+</section>
+<aside class="panel right">
+<div class="section"><h2>路段姿态 <span id="segNo" class="mono"></span></h2>
+<label for="segment" class="sr">路段</label><select id="segment"></select>
+<div id="badges"></div>
+<div id="editArea"><div class="pair"><label>起始 / m<input id="lo" type="number" step=".05" min="0"></label>
+<label>结束 / m<input id="hi" type="number" step=".05" min="0"></label></div>
+<div id="interval"><span id="band"></span><input type="range" id="a0" aria-label="约束起点" min="0" max="1000"><input type="range" id="a1" aria-label="约束终点" min="0" max="1000"></div>
+<div class="lineup caption"><span>从该段起点量起</span><button id="whole" class="link">整段</button></div>
+<label>方向参照<select id="basis"><option value="relative_to_path">相对行进方向</option><option value="world">固定地图方向</option></select></label>
+<div class="pair"><label>控制对象<select id="axis"><option value="body">车头</option><option value="device">设备轴</option></select></label>
+<label>朝向 °<input id="angle" type="number" step="5" value="-90"></label></div>
+<details id="angleOption"><summary>渐变航向与角差容限</summary><div class="pair">
+<label>终止角 °<input type="number" step="1" id="angleEnd" placeholder="保持不变"></label>
+<label>允许误差 °<input type="number" min=".001" max="3" step=".1" value="3" id="tolerance"></label></div>
+<p class="subtle">填写终止角后按本段距离线性变化，单段变化不得超过 180°。</p></details>
+<label id="extrinsic" hidden>设备相对车头安装角 °<input id="offset" type="number" step="1" placeholder="需填写实测值"><span id="angleMap"></span></label>
+<div id="presets" class="seg"><button data-value="90">左侧</button><button data-value="0">正前</button><button data-value="-90">右侧</button><button data-value="180">后方</button></div>
+<div class="row"><button class="outline stretch" id="apply">保存标注</button><button id="remove">删除</button></div>
+<button class="link" id="newArrow">＋ 同一路段追加区间</button>
+</div></div>
+<div class="section"><h2>验证结果</h2><div class="verdict" id="status"></div>
+<div id="reserveWarning" class="verdict bad" hidden></div>
+<button id="acceptSpin" class="outline" hidden>采纳停转建议并复检</button>
+<div class="details" id="stats"></div>
+<a id="faultRef" hidden>查看未断流轨迹 ↗</a>
+<div id="zoneChecks" hidden></div>
+<details id="sensitivity" hidden><summary id="boundCaption">参考净空与误差余量</summary>
+<div class="pair"><label>车心误差 mm<input id="positionBound" type="number" min="0" max="500" value="0" step="5"></label>
+<label>朝向误差 °<input id="angleBound" type="number" min="0" max="180" value="0" step=".5"></label></div>
+<label id="mountRow" hidden>设备安装角不确定度 °<input id="mountBound" type="number" min="0" max="180" value="0" step=".5"></label>
+<p id="boundOutput"></p><p id="taskBudget" aria-live="polite"></p>
+<p class="subtle">输入相对参考的总误差上界，包括跟踪与定位误差。只估算静态余量，不含制动、地图误差和提前进区。仿真输入和验收结果不变。</p></details>
+<a id="goReplay" hidden href="analysis.html">对比本次记录 ↗</a></div>
+ </aside></div>
+<footer><span>仅限 MuJoCo 仿真 · 无 ROS、CAN 或实体底盘接口</span><span id="tip">拖动顶点可编辑路径，双击标注可设置朝向</span></footer>
+</main>
+<dialog id="dialog"><div class="lineup"><h2 id="dialogTitle">操作说明</h2><button id="close">关闭</button></div><div id="content"></div></dialog>
+<div role="status" id="toast" hidden></div></body></html>

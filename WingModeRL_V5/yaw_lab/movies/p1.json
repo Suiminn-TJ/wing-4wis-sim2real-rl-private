@@ -1,0 +1,8 @@
+{
+  "movie": "p1.mp4",
+  "scene": "P1",
+  "speed": 2.0,
+  "sha256": "d6493f806e9be1c1dfe16ddf4bf6325aa9da56ceb9085baeb2bd99bdb43a3244",
+  "traces": "P1__yaw_deg_3__810001__base | P1__yaw_deg_3__810001__F",
+  "trace_hashes": "9b705c825e456922960aceb12ae58e2182a387ecbb3790ebe1c01eb57719d5a0 | 0100b60e168dfd4e5746db067d66aeac98ebf6ceb5455ad1ad722413241466b5"
+}

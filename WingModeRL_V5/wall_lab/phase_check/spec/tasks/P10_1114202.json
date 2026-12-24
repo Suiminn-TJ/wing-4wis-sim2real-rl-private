@@ -1,0 +1,76 @@
+{
+  "id": "P10_1114202",
+  "family": "P10",
+  "label": "未知折线 · 1114202",
+  "path": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.36081,
+      0.55661
+    ],
+    [
+      1.09502,
+      1.3191
+    ],
+    [
+      0.8259,
+      0.54897
+    ]
+  ],
+  "start_yaw_deg": -37,
+  "heading_constraints": [
+    {
+      "segment": 1,
+      "start_m": 0.184053,
+      "end_m": 0.722779,
+      "type": "world",
+      "angle_deg": 90.0,
+      "tolerance_deg": 3,
+      "required": true,
+      "axis": "device"
+    },
+    {
+      "segment": 2,
+      "start_m": 0.288804,
+      "end_m": 0.644647,
+      "type": "relative_to_path",
+      "angle_deg": 135.0,
+      "tolerance_deg": 3,
+      "required": true,
+      "axis": "body"
+    }
+  ],
+  "map": {
+    "free_rects": [
+      [
+        -0.45507,
+        -0.45507,
+        1.13547,
+        0.73337
+      ],
+      [
+        0.22534,
+        -0.17676,
+        1.81588,
+        1.01168
+      ],
+      [
+        0.63995,
+        0.10154,
+        1.81588,
+        1.77417
+      ],
+      [
+        0.37083,
+        0.0939,
+        1.55009,
+        1.77417
+      ]
+    ]
+  },
+  "draw_seed": 1114202,
+  "device_yaw_deg": 25.0
+}

@@ -1,0 +1,3077 @@
+[
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065101,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "DeviceRight__blank_00__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065101__V17",
+    "prior_sha": "84f1090dbbb97a9064d5532debf972c6a3218c45d41ca65b21d9885ccd321ee1"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065101,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "DeviceRight__blank_40__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065101__V17",
+    "prior_sha": "84f1090dbbb97a9064d5532debf972c6a3218c45d41ca65b21d9885ccd321ee1"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065101,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "DeviceRight__blank_80__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065101__V17",
+    "prior_sha": "84f1090dbbb97a9064d5532debf972c6a3218c45d41ca65b21d9885ccd321ee1"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065102,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "DeviceRight__blank_00__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065102__V17",
+    "prior_sha": "ef351e73650af274db988555a17013cdea1e24782c2c066f1d4ac2b6f43b5fc0"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065102,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "DeviceRight__blank_40__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065102__V17",
+    "prior_sha": "ef351e73650af274db988555a17013cdea1e24782c2c066f1d4ac2b6f43b5fc0"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065102,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "DeviceRight__blank_80__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065102__V17",
+    "prior_sha": "ef351e73650af274db988555a17013cdea1e24782c2c066f1d4ac2b6f43b5fc0"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065103,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "DeviceRight__blank_00__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065103__V17",
+    "prior_sha": "b13078aa09157e4709dab2d79c48b8fd918c0bb3de76c4358f03e588d4c5652b"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065103,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "DeviceRight__blank_40__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065103__V17",
+    "prior_sha": "b13078aa09157e4709dab2d79c48b8fd918c0bb3de76c4358f03e588d4c5652b"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065103,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "DeviceRight__blank_80__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065103__V17",
+    "prior_sha": "b13078aa09157e4709dab2d79c48b8fd918c0bb3de76c4358f03e588d4c5652b"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065104,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "DeviceRight__blank_00__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065104__V17",
+    "prior_sha": "1efb575f67f9d7cf0178f042b29c81d5fa3cd87f72f27a183d37bc117576457e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065104,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "DeviceRight__blank_40__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065104__V17",
+    "prior_sha": "1efb575f67f9d7cf0178f042b29c81d5fa3cd87f72f27a183d37bc117576457e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065104,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "DeviceRight__blank_80__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065104__V17",
+    "prior_sha": "1efb575f67f9d7cf0178f042b29c81d5fa3cd87f72f27a183d37bc117576457e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065105,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "DeviceRight__blank_00__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065105__V17",
+    "prior_sha": "9edc993e2b4b9fe894c7515fb1c1d1671e44ca46159fb101d1a4c793a513a85d"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065105,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "DeviceRight__blank_40__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065105__V17",
+    "prior_sha": "9edc993e2b4b9fe894c7515fb1c1d1671e44ca46159fb101d1a4c793a513a85d"
+  },
+  {
+    "stage": "fixed",
+    "scene": "DeviceRight",
+    "seed": 1065105,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "DeviceRight__blank_80__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 22.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "DeviceRight__check_zero__1065105__V17",
+    "prior_sha": "9edc993e2b4b9fe894c7515fb1c1d1671e44ca46159fb101d1a4c793a513a85d"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065101,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P7__blank_00__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065101__V17",
+    "prior_sha": "01f46ccd02a6c28b7962a6238c3665929fe9c7dddf35fac7eca1aad76fbf67ee"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065101,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P7__blank_40__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065101__V17",
+    "prior_sha": "01f46ccd02a6c28b7962a6238c3665929fe9c7dddf35fac7eca1aad76fbf67ee"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065101,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P7__blank_80__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065101__V17",
+    "prior_sha": "01f46ccd02a6c28b7962a6238c3665929fe9c7dddf35fac7eca1aad76fbf67ee"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065102,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P7__blank_00__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065102__V17",
+    "prior_sha": "cfdf68e883412166498f8ba65347b7d822c589044d38a13c29a44c67ae5550eb"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065102,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P7__blank_40__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065102__V17",
+    "prior_sha": "cfdf68e883412166498f8ba65347b7d822c589044d38a13c29a44c67ae5550eb"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065102,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P7__blank_80__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065102__V17",
+    "prior_sha": "cfdf68e883412166498f8ba65347b7d822c589044d38a13c29a44c67ae5550eb"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065103,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P7__blank_00__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065103__V17",
+    "prior_sha": "1746aca0f105d9b5c8c9099b5c0254bf5ea650811fa92897c2b88c8a71a06111"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065103,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P7__blank_40__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065103__V17",
+    "prior_sha": "1746aca0f105d9b5c8c9099b5c0254bf5ea650811fa92897c2b88c8a71a06111"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065103,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P7__blank_80__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065103__V17",
+    "prior_sha": "1746aca0f105d9b5c8c9099b5c0254bf5ea650811fa92897c2b88c8a71a06111"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065104,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P7__blank_00__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065104__V17",
+    "prior_sha": "82895cab11d9ab97aa0b4a9e0291e2d5e18e9bbb882d6666a48a5cffdfbc0728"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065104,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P7__blank_40__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065104__V17",
+    "prior_sha": "82895cab11d9ab97aa0b4a9e0291e2d5e18e9bbb882d6666a48a5cffdfbc0728"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065104,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P7__blank_80__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065104__V17",
+    "prior_sha": "82895cab11d9ab97aa0b4a9e0291e2d5e18e9bbb882d6666a48a5cffdfbc0728"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065105,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P7__blank_00__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065105__V17",
+    "prior_sha": "9ae9430cdf221061f6d0037d0d7dff754ab6c799458c7f96f95c0fda5ea1ced3"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065105,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P7__blank_40__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065105__V17",
+    "prior_sha": "9ae9430cdf221061f6d0037d0d7dff754ab6c799458c7f96f95c0fda5ea1ced3"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P7",
+    "seed": 1065105,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P7__blank_80__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 12.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P7__check_zero__1065105__V17",
+    "prior_sha": "9ae9430cdf221061f6d0037d0d7dff754ab6c799458c7f96f95c0fda5ea1ced3"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065101,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P4__blank_00__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.1
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065101__V17",
+    "prior_sha": "10690bf27593191111c895d77e7255099ea20a7b08ceca07c61faa9c1b8925ee"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065101,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P4__blank_40__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.14
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065101__V17",
+    "prior_sha": "10690bf27593191111c895d77e7255099ea20a7b08ceca07c61faa9c1b8925ee"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065101,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P4__blank_80__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.18
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065101__V17",
+    "prior_sha": "10690bf27593191111c895d77e7255099ea20a7b08ceca07c61faa9c1b8925ee"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065102,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P4__blank_00__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.1
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065102__V17",
+    "prior_sha": "1f196102c6ce28b8042f172086eedb93e5dc7780cb20a06ca968c30643aa1c98"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065102,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P4__blank_40__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.14
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065102__V17",
+    "prior_sha": "1f196102c6ce28b8042f172086eedb93e5dc7780cb20a06ca968c30643aa1c98"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065102,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P4__blank_80__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.18
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065102__V17",
+    "prior_sha": "1f196102c6ce28b8042f172086eedb93e5dc7780cb20a06ca968c30643aa1c98"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065103,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P4__blank_00__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.1
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065103__V17",
+    "prior_sha": "4f869f104b8f40e763b99f669952e128742225b70236ae72d151b952eefec4cd"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065103,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P4__blank_40__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.14
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065103__V17",
+    "prior_sha": "4f869f104b8f40e763b99f669952e128742225b70236ae72d151b952eefec4cd"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065103,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P4__blank_80__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.18
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065103__V17",
+    "prior_sha": "4f869f104b8f40e763b99f669952e128742225b70236ae72d151b952eefec4cd"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065104,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P4__blank_00__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.1
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065104__V17",
+    "prior_sha": "b8b4b6e9316a9aaf64a5352a4d9f0d8e1517c725803845f9d5896ce707f8bd5d"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065104,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P4__blank_40__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.14
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065104__V17",
+    "prior_sha": "b8b4b6e9316a9aaf64a5352a4d9f0d8e1517c725803845f9d5896ce707f8bd5d"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065104,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P4__blank_80__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.18
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065104__V17",
+    "prior_sha": "b8b4b6e9316a9aaf64a5352a4d9f0d8e1517c725803845f9d5896ce707f8bd5d"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065105,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P4__blank_00__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.1
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065105__V17",
+    "prior_sha": "246461026b95e095c5633881e38596635d381f9d996eb4a64c24a7f0d72550ae"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065105,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P4__blank_40__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.14
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065105__V17",
+    "prior_sha": "246461026b95e095c5633881e38596635d381f9d996eb4a64c24a7f0d72550ae"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P4",
+    "seed": 1065105,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P4__blank_80__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 8.18
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P4__check_zero__1065105__V17",
+    "prior_sha": "246461026b95e095c5633881e38596635d381f9d996eb4a64c24a7f0d72550ae"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065101,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P8__blank_00__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065101__V17",
+    "prior_sha": "d10675c3b69f223ca5f70c4d953596ced2b9b856ada8f31c464c540de5413722"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065101,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P8__blank_40__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065101__V17",
+    "prior_sha": "d10675c3b69f223ca5f70c4d953596ced2b9b856ada8f31c464c540de5413722"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065101,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P8__blank_80__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065101__V17",
+    "prior_sha": "d10675c3b69f223ca5f70c4d953596ced2b9b856ada8f31c464c540de5413722"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065102,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P8__blank_00__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065102__V17",
+    "prior_sha": "60706bd48dd09d646a1cea0b3c4332d171d28651f038de01e4ab0e79f060df9e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065102,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P8__blank_40__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065102__V17",
+    "prior_sha": "60706bd48dd09d646a1cea0b3c4332d171d28651f038de01e4ab0e79f060df9e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065102,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P8__blank_80__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065102__V17",
+    "prior_sha": "60706bd48dd09d646a1cea0b3c4332d171d28651f038de01e4ab0e79f060df9e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065103,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P8__blank_00__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065103__V17",
+    "prior_sha": "891b8cabcbfef434ce3e08288fb73784f254e76b9a0ac7b0d1ddc8a2d04c5891"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065103,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P8__blank_40__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065103__V17",
+    "prior_sha": "891b8cabcbfef434ce3e08288fb73784f254e76b9a0ac7b0d1ddc8a2d04c5891"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065103,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P8__blank_80__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065103__V17",
+    "prior_sha": "891b8cabcbfef434ce3e08288fb73784f254e76b9a0ac7b0d1ddc8a2d04c5891"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065104,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P8__blank_00__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065104__V17",
+    "prior_sha": "7a37983c1407fabf7abf0d7cf65fce896477a60982e07473c9e941a116135284"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065104,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P8__blank_40__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065104__V17",
+    "prior_sha": "7a37983c1407fabf7abf0d7cf65fce896477a60982e07473c9e941a116135284"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065104,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P8__blank_80__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065104__V17",
+    "prior_sha": "7a37983c1407fabf7abf0d7cf65fce896477a60982e07473c9e941a116135284"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065105,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "P8__blank_00__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065105__V17",
+    "prior_sha": "456d77b6eb2505c91f75fe37ae570915199d47b25650f5b03816ad2d84c7489e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065105,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "P8__blank_40__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065105__V17",
+    "prior_sha": "456d77b6eb2505c91f75fe37ae570915199d47b25650f5b03816ad2d84c7489e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "P8",
+    "seed": 1065105,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "P8__blank_80__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 24.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "P8__check_zero__1065105__V17",
+    "prior_sha": "456d77b6eb2505c91f75fe37ae570915199d47b25650f5b03816ad2d84c7489e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065101,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "T7A__blank_00__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065101__V17",
+    "prior_sha": "175326c894ef0b428538375029cd1d7deecbe67402fe179207fd41c5c664e82e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065101,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "T7A__blank_40__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065101__V17",
+    "prior_sha": "175326c894ef0b428538375029cd1d7deecbe67402fe179207fd41c5c664e82e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065101,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "T7A__blank_80__1065101__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065101__V17",
+    "prior_sha": "175326c894ef0b428538375029cd1d7deecbe67402fe179207fd41c5c664e82e"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065102,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "T7A__blank_00__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065102__V17",
+    "prior_sha": "a4c818532a815975374683fd86f0ff005907868b0df14a62be59fd12681c4cd5"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065102,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "T7A__blank_40__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065102__V17",
+    "prior_sha": "a4c818532a815975374683fd86f0ff005907868b0df14a62be59fd12681c4cd5"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065102,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "T7A__blank_80__1065102__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065102__V17",
+    "prior_sha": "a4c818532a815975374683fd86f0ff005907868b0df14a62be59fd12681c4cd5"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065103,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "T7A__blank_00__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065103__V17",
+    "prior_sha": "413e6a6f464a1fb00b10081832a3bba5b6a01896b5d0be5f5c32306e3b955119"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065103,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "T7A__blank_40__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065103__V17",
+    "prior_sha": "413e6a6f464a1fb00b10081832a3bba5b6a01896b5d0be5f5c32306e3b955119"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065103,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "T7A__blank_80__1065103__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": -3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065103__V17",
+    "prior_sha": "413e6a6f464a1fb00b10081832a3bba5b6a01896b5d0be5f5c32306e3b955119"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065104,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "T7A__blank_00__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065104__V17",
+    "prior_sha": "9b35b401bae3ec3de7fc45dd79a903b89d312e3ebd5c010f3b880633f08b2340"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065104,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "T7A__blank_40__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065104__V17",
+    "prior_sha": "9b35b401bae3ec3de7fc45dd79a903b89d312e3ebd5c010f3b880633f08b2340"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065104,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "T7A__blank_80__1065104__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065104__V17",
+    "prior_sha": "9b35b401bae3ec3de7fc45dd79a903b89d312e3ebd5c010f3b880633f08b2340"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065105,
+    "profile": "blank_00",
+    "method": "V17",
+    "tag": "T7A__blank_00__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065105__V17",
+    "prior_sha": "406301fd9b1f6cfb96d800ae55e35da05788fdbac31a451cc18576e7c37ce3c6"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065105,
+    "profile": "blank_40",
+    "method": "V17",
+    "tag": "T7A__blank_40__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.04
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065105__V17",
+    "prior_sha": "406301fd9b1f6cfb96d800ae55e35da05788fdbac31a451cc18576e7c37ce3c6"
+  },
+  {
+    "stage": "fixed",
+    "scene": "T7A",
+    "seed": 1065105,
+    "profile": "blank_80",
+    "method": "V17",
+    "tag": "T7A__blank_80__1065105__V17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0,
+      "blackout_s": 25.08
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1,
+    "prior_tag": "T7A__check_zero__1065105__V17",
+    "prior_sha": "406301fd9b1f6cfb96d800ae55e35da05788fdbac31a451cc18576e7c37ce3c6"
+  }
+]

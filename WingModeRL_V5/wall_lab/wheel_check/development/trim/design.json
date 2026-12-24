@@ -1,0 +1,19 @@
+{
+  "code": {
+    "trim_control.py": "fdf905b8676aea0d139729ff26905a1053c22fcbed18378b2c45ceb3759828ca",
+    "trim_pilot.py": "b1461a82e38736d60f86a433669e2d1859fb44b3000079bb32ca2ae4f839938e",
+    "servo_audit.py": "eafb3ae9ce67876e789cef3333b1add1d6ff75a8c50c95a51fa056b4df967f97",
+    "wheel_pivot.py": "3480d0e110587194516e9367a796e1dfd257a21fbe5589f5de0c94651423df8c"
+  },
+  "reference": "1d22b6759bb3f9210c0a2d462ae156b50884d4756f005f5c589213d2575f17d5",
+  "runs": 9,
+  "plans": [
+    "entry",
+    "wheels"
+  ],
+  "changes": [
+    "side",
+    "both"
+  ],
+  "description": "Development drawings only, same calibration, path, environment and initial state. Hold all arms fixed except upstream low-speed tracking gain in free changing-yaw intervals. Record failed tapes, individual command replay and physical hash."
+}

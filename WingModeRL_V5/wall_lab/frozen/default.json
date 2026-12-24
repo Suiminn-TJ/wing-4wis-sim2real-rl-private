@@ -1,0 +1,105 @@
+{
+  "schema": "wing-omni-sim/1",
+  "date": "2026-12-21",
+  "target": "simulation_only",
+  "controller": "V5-OMNI",
+  "web_method": "WALL-OMNI",
+  "cli_variant": "OMNI",
+  "default_profile": "same_zero",
+  "profiles": [
+    "same_zero",
+    "same_m3",
+    "same_p3",
+    "check_zero",
+    "check_m3",
+    "check_p3"
+  ],
+  "approved": [
+    "phase_neighbor_sampling",
+    "shared_scanner_yaw",
+    "merge_corners_and_set_heading_before_entry",
+    "smooth_controller_corrections_only"
+  ],
+  "routing": {
+    "same_scanner_and_device_arrow": "X17F",
+    "other": "Z17F",
+    "nominal_simulated_scanner_yaw_deg": 25,
+    "study_arm": "F",
+    "control_without_smoothing": "A"
+  },
+  "execution": {
+    "startup_sdk": 1,
+    "requested_sdk": 5,
+    "hold": "no_new_request",
+    "active_switches": false,
+    "learned_policy": false,
+    "training": false
+  },
+  "protection": {
+    "envelope_gap_m": 0.069,
+    "max_age_ms": 200,
+    "min_chords": 16,
+    "min_sectors": 3,
+    "total_sectors": 12,
+    "unfiltered_feedback_and_original_stamps": true,
+    "require_stopped_release": true
+  },
+  "controller_filter": {
+    "tau_s": 0.24,
+    "position_cap_m": 0.006,
+    "yaw_cap_deg": 0.75
+  },
+  "simulation_assumptions": {
+    "effective_range_m": 1.7,
+    "active_budget_s": 125,
+    "stall_s": 15,
+    "receipt_tick_ms": 20,
+    "scan_duration_ms": 100
+  },
+  "platform": {
+    "wsl": "WingModeRL-22.04",
+    "user": "wingrl",
+    "v4_checkout": "/home/wingrl/wing_mujoco_v4",
+    "branch": "feat/v4-wing-multimode-decision",
+    "v4_head": "70c6c5fd2e2f76d692722aad61d184d7f3ce1a58",
+    "simulation": {
+      "mujoco": "3.17.0",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3"
+    },
+    "offline": {
+      "python": "3.10.12",
+      "numpy": "1.26.4",
+      "matplotlib": "3.10.9"
+    }
+  },
+  "manifest_sha256": {
+    "v5": "470757cf380d7ed70328506c6cd6d24a1a314dbd156fa83267ce84f3fe2758dc",
+    "yaw_lab": "0b3f59f95514585edc9168b0f389f478cc7d411d098725337f9ee88593e3359b",
+    "v5_before_launcher_readme": "7e557adda70125f8c3061749d5924534a18cc241d30702f191ebc1a5c6c38483"
+  },
+  "registrations": {
+    "fresh_ride": "623ced8bead47e099c2b603b770df62473969fff9afef2dfee81f46fa2b34099",
+    "fresh_flow": "de689f34f0c1bdc16dba4b42b10c108439c1dc214c476b101a2321dfe69134d8"
+  },
+  "frozen_counts": {
+    "fresh_ride": [
+      145,
+      150
+    ],
+    "fresh_flow": [
+      145,
+      150
+    ],
+    "core": [
+      40,
+      40
+    ]
+  },
+  "smoothing_reversals": {
+    "wins": 2,
+    "losses": 2
+  },
+  "real_data": "pending",
+  "control_outputs": "none"
+}

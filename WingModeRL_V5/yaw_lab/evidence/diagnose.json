@@ -1,0 +1,8 @@
+{
+  "fail_start": 5,
+  "over_before_fit": 5,
+  "p8": 20,
+  "entry_equal_match": 20,
+  "peak_after_50mm_deg": 0.7416453700642499,
+  "delayed_timeout_max_speed_mm_s": 7.410080538361569
+}

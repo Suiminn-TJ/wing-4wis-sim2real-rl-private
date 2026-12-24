@@ -1,0 +1,133 @@
+{
+  "identity": {
+    "tour": "2236382c8910042446491b235ed1d55099529e7ba05793e7d4e3f54ebc9ce6e0",
+    "direct": "1eacf18a828d141c575b01f9497b446fa71bc82089ff91b5565e04916c09842b",
+    "arrival": "dfc22361526c015a7199b350849bf22795691178e3df57b758e2b9365f681c25",
+    "inputs": {
+      "tour_check/evidence/summary.json": "802d2b5d8d48b004318e9c0231081c7b15a2dec7a7c258f25f36ef9c88d9225e",
+      "tour_check/direct/summary.json": "845d54c2eb4d56eff363b14aab27da8b02ea327fba9b59555ca1bcefb4e2a824",
+      "arrival_check/evidence/summary.json": "fe9141c70c3f3ae3024f35664007fc96e22f2036e9f393075d9478fdeb54fadc",
+      "arrival_direct/evidence/summary.json": "bda77dfc4c0729dcfca48530b743eec1a9061fdc0c7e3e80a9d732fbe4f15ef2"
+    },
+    "code": {
+      "wheel_spec.py": "f2fbaa5c8ea7c002b7c485d412ff9c80e6f634f31be2162bc686d19199e7be0e",
+      "wheel_study.py": "f21fadfd450791a325ffb801831f5bf071a8bfdda1c65649fa300ad91e945573",
+      "wheel_diagnosis.py": "92926f2148ae5a8277b8c161448003f9eb76dc9e7c6732dbcbd98de4819fb40a",
+      "wheel_pivot.py": "3480d0e110587194516e9367a796e1dfd257a21fbe5589f5de0c94651423df8c",
+      "wheel_yaw.py": "1df821d05fd53f6a6ae8c225fb120c98aeb0acaafcce435d8d998ca53d42ae05"
+    }
+  },
+  "total": 2030,
+  "fresh": 30,
+  "unique": 962,
+  "variants": {
+    "D2": "V5-WHEEL",
+    "scan": "X17W"
+  },
+  "reference": {
+    "D2": "V5-ENTRY",
+    "scan": "X17A"
+  },
+  "rule": "priced",
+  "method": "Preserve original clicks, input headings, angle winding, initial and final pose, existing directed spins, cumulative requested angular travel, and all controls. Price steering branch changes before execution. A rotation is added only at a mandatory change of direction or the initial stationary position. Same sweep, braking, wheel, stale input and stopping guards. Only free yaw and associated speed profile can differ.",
+  "design": "New primary cohort: first ten independent feasible drawings in each of three families: return, crossing, aisle. Five paired starts per path, no screening on sensor support or policy outcomes. D2 and 1.7 m rolling scan with shared mount calibration are separate. Reuse prior calibration captures. Older clusters for regression only, including every observed time-reserve failure. Exactly unchanged plans use the verified source trajectory and do not count as new runs.",
+  "criteria": "Success and safety on all matched starts. Reuse V5 10000 paired resamples including route and start levels. Quality on common successes only. Report moving-center and angular standstill separately. No promotion with any lost safety, new failed start, rapid return, or clear degradation of duration, near stops, XY stationary time including on-site turns, jerk, steering travel, slip or tracking. Require at least 10% improvement of a primary motion-quality metric with 95% interval excluding no benefit. Pre-existing failures retain full weight. The reserve cutoff stays 125 s.",
+  "cells": [
+    {
+      "stage": "nominal",
+      "profile": "D2",
+      "n": 240,
+      "modified": 70
+    },
+    {
+      "stage": "regression",
+      "profile": "D2",
+      "n": 290,
+      "modified": 0
+    },
+    {
+      "stage": "short_gap",
+      "profile": "D2",
+      "n": 300,
+      "modified": 0
+    },
+    {
+      "stage": "fresh_entry",
+      "profile": "D2",
+      "n": 150,
+      "modified": 10
+    },
+    {
+      "stage": "fresh_join",
+      "profile": "scan",
+      "n": 300,
+      "modified": 0
+    },
+    {
+      "stage": "fresh_entry",
+      "profile": "scan",
+      "n": 150,
+      "modified": 0
+    },
+    {
+      "stage": "fresh_tour",
+      "profile": "D2",
+      "n": 150,
+      "modified": 150
+    },
+    {
+      "stage": "fresh_tour",
+      "profile": "scan",
+      "n": 150,
+      "modified": 150
+    },
+    {
+      "stage": "fresh_wheel",
+      "profile": "D2",
+      "n": 150,
+      "modified": 150
+    },
+    {
+      "stage": "fresh_wheel",
+      "profile": "scan",
+      "n": 150,
+      "modified": 150
+    }
+  ],
+  "files": {
+    "design.csv": "6b9ce3e41d72d60e5f0a63a7d087e1141e28fd8d6c460a6c7a345233a88b0cde",
+    "jobs.json": "85306d1637cee7b27bfbf64bc240fe059510a4aa293232f36abfc427c162ea4e",
+    "plans.json": "4795d69a58b89daf1ef772565e6eb33339fd91a2d558c4018eabc97b7007989e",
+    "selection.csv": "3bd0ba70a18e000f81bce486f5aa117612dbaddb10d8eb1dce5ffa2a8fc803a2",
+    "tasks/P10_1341001.json": "08cf97e7b9c0f42139425afc918c778efc1dfaa95d84546bedcf0925be4a5974",
+    "tasks/P10_1341002.json": "14c7e5c07885f538105d84a10857715ebdf731f73dbcbbde24aaf5d8b073544f",
+    "tasks/P10_1341003.json": "adcdb161595e6134ac07a5a1920501e9fdb44278d5df1a1008b017dce9ce88ad",
+    "tasks/P10_1341004.json": "8a7a153311f0923d595246c73f8292e6228b7758becb10d54fd6af682b5fe7eb",
+    "tasks/P10_1341005.json": "8a29bdca3ce325869457dcc72cbccdbb7cd343b4ff5a803bbcc41c9e57c4ebbd",
+    "tasks/P10_1341006.json": "9806c5cdb1afeb29e1c79f782317e37d7770ebf5569d7ebdc8751c1f8f440ebe",
+    "tasks/P10_1341007.json": "fc8aaab4b48478bbbdb7edb8183b9474148cdc50cedcca656fb1d8b2452cd76b",
+    "tasks/P10_1341008.json": "1c6b8eb03625e0b811178ce524465837ee5812e167d2a87ed4b14d01e6d838bc",
+    "tasks/P10_1341009.json": "ee79c826fb4d6837cb9f442d3cf7bd79355292fe682fefcb5b76fa22157027b4",
+    "tasks/P10_1341010.json": "52c1c904be8e9d03dc84717824c706f5ce4678259c4525e679cc206e4c4c358a",
+    "tasks/P10_1341101.json": "3940fff4bf9a523e98476317d3ed5141e54eb035354c57bef459aabf95f953bc",
+    "tasks/P10_1341102.json": "19b6a26f602756f3220fb1edd0072dcb2f32c514044bffd8772c2ec06ffbc7d9",
+    "tasks/P10_1341103.json": "2706737f403cc01c3558e71fa5fd71c0f0baf5c7702450247d7faf702427ea24",
+    "tasks/P10_1341104.json": "32b8fe082b320150198dde3adf4ff51626cb23c0d0afd9e3fd960050281fdd74",
+    "tasks/P10_1341105.json": "827ead3928be97d86567a40470fabe1d4e0e8b8cdb638e1385bba231e016a755",
+    "tasks/P10_1341106.json": "cbaaee9e78c2dd6b64dc39ccffee6309476a1cf979c1b239cf5a3ac1b43ef95e",
+    "tasks/P10_1341107.json": "3080f749678a478328f4e9890c018e7c80783658afdec94bfb82ddbf8f56c1d7",
+    "tasks/P10_1341108.json": "92fd660ef9e49d243ffd717f52801d0c91c9757dacec6ee234f3e6ab63ee6df5",
+    "tasks/P10_1341109.json": "932cf98f2fd9557f66580f39c42c6837b30448e181e34dcb700e35e102fcc3b2",
+    "tasks/P10_1341110.json": "9f69ed6feecf1cbe70dba038fdafd730a763a8b34ec1d34dbbfb9fb48aa49adf",
+    "tasks/P10_1341201.json": "f56b703d92b1966944b774a110d91332b1693fc750b9ecd8681d46fb3bd6fa11",
+    "tasks/P10_1341202.json": "fa0df463ca75830572090d82d126c02774efd5da3b587186412ff76c728680bd",
+    "tasks/P10_1341203.json": "da91ef6749f21828e4586deb04c949e10193f43cf88707602f98fdf2e2eb686b",
+    "tasks/P10_1341204.json": "ea0154f3b17d5a314d353756405d08c0be5f80f9935b104df9d2c5e82b1546e0",
+    "tasks/P10_1341205.json": "43c24ca7a4273ac3c7e6090ce28b222730fd01bf68cd5003be7d0a55b4ef5165",
+    "tasks/P10_1341206.json": "6f88ac7976978a117a4cd7049b15522fdf6a281ffb7ed94d2710906cd5389cba",
+    "tasks/P10_1341207.json": "ab8449938b0b8fcc7c474e9b8c85227dca40f40238e0523b3f0a16e817a985b0",
+    "tasks/P10_1341208.json": "3239e755f45174be350e9d7449071cca68edc0005ba992935d1d2affb3067efd",
+    "tasks/P10_1341209.json": "e6008dade3c0243aebf15a0138dd8c4971118765e20ebeba548e5b32bc5636d8",
+    "tasks/P10_1341210.json": "9e1e997eac8dbe74922e3847816023588705a6aa41ee124a17626d7c62767e41"
+  }
+}

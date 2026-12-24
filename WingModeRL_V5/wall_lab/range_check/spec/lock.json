@@ -1,0 +1,17 @@
+{
+  "identity": {
+    "common": "08b9e2f40db7b1eb669c40f6b5b28a32da9c9414fe84896fbbb5b0e9362383f0",
+    "software": {
+      "distance_trial.py": "75aa5cbd948c9a4eeb4a8e489a16d4a9108ea7d6856729ed536a9c456608d439",
+      "signal_preview.py": "5d1e82c25ce35cc256cae8f5ce8e4db7fa3a73b9641e3f4e5b798454549efb74"
+    }
+  },
+  "total": 300,
+  "contrast": "Each calibrated controller on all 30 x 5 pairs. No censoring. Compare fixed 1.7 vs 3.4 m; X uses one sensor, Z independent. Same mounting record, path, free heading plan, noise and dynamics. Simulated range only. No recalibration or changes of velocity, validity thresholds, clearance or scoring.",
+  "design": "Follow-up motivated by two unseen drawings with complete loss in fresh_service. All other cases retained to detect regressions. Separate scores per cohort. 10000 crossed route/start paired resamples.",
+  "prediction": "Additional static stress warning. Every 10 cm (including turns and knots), repeat 8 public-map predictions with specified independent dropout and noise. Alert on any unsupported static observation. Compare the ideal visibility gap, weak 3-sector criterion and stress alarm against dynamic wall_lost on both cohorts. No online intervention. No exemption from failure.",
+  "files": {
+    "jobs.json": "53cc290ceaaa15941cfab6bf54b5346bd4f858df699b6d71bea260f7dd893dcb",
+    "jobs.csv": "b378939634a17eaa854ae3f55428a535c5e1e01f5abfe51df711ac714deba32f"
+  }
+}

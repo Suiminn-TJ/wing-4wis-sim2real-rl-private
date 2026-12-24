@@ -1,0 +1,20 @@
+{
+  "lock": "08b9e2f40db7b1eb669c40f6b5b28a32da9c9414fe84896fbbb5b0e9362383f0",
+  "sha": "0e8c409d9f1fe6061770640ed4d23f3dd7b68ca796882e01ea0f8aee52880989",
+  "n": 495,
+  "linked": 0,
+  "truth_steps": 19463760,
+  "ray_cells": 139999680,
+  "methods": {
+    "V17": 165,
+    "Z17": 165,
+    "X17": 165
+  },
+  "verdicts": {
+    "interval_yaw": 73,
+    "device_axis": 131,
+    "success": 190,
+    "dock_miss": 71,
+    "wall_lost": 30
+  }
+}

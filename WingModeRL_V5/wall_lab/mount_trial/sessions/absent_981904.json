@@ -1,0 +1,16 @@
+{
+  "key": "0b18878507298c4cfc3bd973a62ceb37468711a05d1ad49cd1c453e5ccca4980",
+  "result": {
+    "qualified": false,
+    "seen": 0,
+    "two_axis": 0,
+    "reason": "missing_normals",
+    "seed": 981904,
+    "condition": "absent",
+    "source_sha": "9357a582b8f96ff33003157fc7b5381de60573d51a2f95adbbf34893a83ae276",
+    "source_s": 9.56,
+    "injected_deg": 0.0,
+    "residual_deg": null
+  },
+  "evidence": "ad4c9e42581c3abcb33613bd63a466118dcc823abcc39b118abb8706bcd43168"
+}

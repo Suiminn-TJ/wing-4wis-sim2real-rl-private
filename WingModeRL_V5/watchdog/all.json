@@ -1,0 +1,16 @@
+{
+  "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4",
+  "script": "62a6f04d021161465f8f5b0ce9f3e4b4da8d2a9af8a7bbe33903ba7843bd0b41",
+  "stall_s": 15.0,
+  "budget_s": 125.0,
+  "step_m": 0.012,
+  "screened": 4510,
+  "original_pass": 3925,
+  "no_handoff": 94,
+  "fired": 72,
+  "lost": 7,
+  "released": 72,
+  "unsafe": 0,
+  "original_idle_missed": 29,
+  "residual_commands": 0
+}

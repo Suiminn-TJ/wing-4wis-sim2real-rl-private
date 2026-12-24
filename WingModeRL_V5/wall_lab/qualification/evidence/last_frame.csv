@@ -1,0 +1,6 @@
+﻿tag,change,sector_min,frame,stop,route_segment,episode_released,aligned_age_at_cut_ms,echoes,distance_limit,signal,stamp_s,sectors,support,concentration,match_count,overlap,age_ms,abort,valid
+P10_1045603__fresh_axis__1046705__V17,original,3,25.1,25.22,2,True,220,149,1.7,ambiguous,25.1,2,40,0.9993057691584929,0,0,220,wall_lost,False
+P10_1045603__fresh_axis__1046705__V17,no_noise,3,25.1,25.22,2,True,220,149,1.7,ambiguous,25.1,2,41,0.9999161444840116,0,0,220,wall_lost,False
+P10_1045603__fresh_axis__1046705__V17,no_dropout,3,25.1,25.22,2,True,120,167,1.7,valid,25.1,3,60,0.9992765383501802,60,0,120,,True
+P10_1045603__fresh_axis__1046705__V17,clean,3,25.1,25.22,2,True,120,167,1.7,valid,25.1,3,61,0.9999144375598974,61,0,120,,True
+P10_1045603__fresh_axis__1046705__V17,more_range,3,25.1,25.22,2,True,120,655,3.4,valid,25.1,12,223,0.9991015675064633,223,0,120,,True

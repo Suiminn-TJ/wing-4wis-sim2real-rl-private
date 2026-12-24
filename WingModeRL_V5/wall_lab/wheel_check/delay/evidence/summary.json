@@ -1,0 +1,19 @@
+{
+  "code": "bce685c0a96cc70cb33ac07da0851a32d3022c05edc95d82acd6a819d6ff426c",
+  "source": "974b1b4aedc5c59576b39a478af1673a02b37b1e14cfd61bc0883d848ca14ccc",
+  "files": {
+    "failures.csv": "3b9bf5b75cc0771afd6d042d4deafbe3ba6033152ab4535a215dbecdbc089301",
+    "groups.csv": "60005ce86ee0ca11355f4e7270bd9aa22156b4b6e6c004c844d91f68a4691b6e",
+    "paired.csv": "40f245f24da31ddb5379a2e04d894b342e8ad4497c5e8c4d3ef762db22c4979b",
+    "trials.csv": "4291a4476637d7de03af69a97654330ce8b4623fb791615455f12bade6fcf256"
+  },
+  "n": 385,
+  "failures": 51,
+  "unreleased": 0,
+  "queue_ticks": 1054653,
+  "collision": 0,
+  "unsafe": 0,
+  "stale": 0,
+  "boot": 10000,
+  "meaning": "Separate curves, no pooling. Reference 60 ms in each named drawing. 10000 paired draws of the observed starts conditional on their corresponding calibration. Seven samples of a steering FIFO, not a continuous or real-world delay bound. Small denominators and reuse of the same two inspection routes preclude population claims. A degenerate interval for a perfect or failed group does not identify the population risk."
+}

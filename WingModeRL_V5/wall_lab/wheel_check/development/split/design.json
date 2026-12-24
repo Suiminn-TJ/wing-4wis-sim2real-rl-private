@@ -1,0 +1,24 @@
+{
+  "parent": "75d40042cedbde6246099733db489849f4a18c3728ea878e00b940797acea491",
+  "code": {
+    "split_turn.py": "a9e4fc425b09a22747d2c6016fdb14a5d995e5f8218f1bdeb6e62fde141311ec",
+    "split_pilot.py": "be3ec8dbe7b392d39da528e552892ac6859f70c6a8f5182bb6f60fc04ca9023e",
+    "trim_pilot.py": "b1461a82e38736d60f86a433669e2d1859fb44b3000079bb32ca2ae4f839938e",
+    "wheel_pivot.py": "3480d0e110587194516e9367a796e1dfd257a21fbe5589f5de0c94651423df8c",
+    "wheel_yaw.py": "1df821d05fd53f6a6ae8c225fb120c98aeb0acaafcce435d8d998ca53d42ae05",
+    "servo_audit.py": "eafb3ae9ce67876e789cef3333b1add1d6ff75a8c50c95a51fa056b4df967f97"
+  },
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "profile": "same monitor, planning inputs, world, steering delay, device axis, and start as the development wheels trial",
+  "changes": "Reallocate part of an automatic pivot to adjacent, free, turning translations. No changes to the prescribed direction, input constraints, total angular travel, speed limits or safety."
+}

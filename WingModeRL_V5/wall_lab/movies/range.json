@@ -1,0 +1,12 @@
+{
+  "movie": "range.mp4",
+  "scene": "P10_1024102",
+  "speed": 2.0,
+  "sha256": "9924d5492235667fcc33baaa2e6c1862b39694629b4486d73d8558fcaebae756",
+  "traces": [
+    "P10_1024102__sweep_unknown__1026501__R",
+    "P10_1024102__sweep_unknown__1026501__R34"
+  ],
+  "trace_hashes": "c3d1b4671ca5ef9bfc847b49cb6a7f652dc81214bebe8bc803318c06c2eb532b | 21b01b3ba2b8c8ea3ac5a7540ad30b81186669f2ef73d00ee50282c411a6198e",
+  "metric": "scan"
+}

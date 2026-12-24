@@ -1,0 +1,12 @@
+{
+  "movie": "bend.mp4",
+  "scene": "P10_1114229",
+  "speed": 2.0,
+  "sha256": "e74ab55a24e8d33ffb98dafcea4e4934baeee238d72b4927101677a472960bc4",
+  "traces": [
+    "P10_1114229__fresh_phase__1116104__X17P",
+    "P10_1114229__fresh_phase__1116104__X17C"
+  ],
+  "trace_hashes": "920a9f8dc70832448d1b48d404f43dd8a32283ec4bc5b00b8ab2a6ba14896c8c | d6f203faf7775481b9f39630c4077a76aa6e602191664cd5907eb90a2b949218",
+  "metric": "speed"
+}

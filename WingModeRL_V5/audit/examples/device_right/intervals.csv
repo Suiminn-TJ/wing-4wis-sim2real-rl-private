@@ -1,0 +1,2 @@
+﻿index,segment,start_s,end_s,peak_s,peak_deg,entry_deg,exit_deg,tolerance_deg,samples,reached,ok,reason
+0,0,15.316820228183781,21.684991504854366,15.339,0.0020546384861283872,0.00184998319128975,0.00011114197945843071,3.0,6370,True,True,ok

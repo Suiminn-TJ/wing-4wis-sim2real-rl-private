@@ -1,0 +1,12 @@
+{
+  "movie": "start.mp4",
+  "scene": "P5",
+  "speed": 2.0,
+  "sha256": "62b9895af8c04917d5e47c4f724750ec99835af8f79b814ad14bf16008c30e2d",
+  "traces": [
+    "P5__typical__994105__S",
+    "P5__typical__994105__H"
+  ],
+  "trace_hashes": "c715ee8c38052e327fcc8cbc024b3da331b83ea2818c3518fb140154f2aaa098 | 5ae1bd65d5cba41909ba01286b47585b8c05b4dc66c9910e348ff96052e4bf93",
+  "metric": "task"
+}

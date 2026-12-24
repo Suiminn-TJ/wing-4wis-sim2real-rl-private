@@ -1,0 +1,56 @@
+{
+  "identity": {
+    "previous": "973381a98fbdbf94e401dfd492f71b9dc5f8ee2fcb2afbf810132e466589664b",
+    "software": {
+      "integrity.py": "bbbaa6baf82abd07d1c44b137dc3cf60176abe0c56595a337a6e9ef787836c09",
+      "integrity_run.py": "78d5c6b2ad2650b836fe290c744006a7f7c10d86fc62652eb51e97e172441324",
+      "integrity_study.py": "2614ef2619fb5ef3030e76a439db91f4448263f4f588b554de398eea2d5582d4"
+    }
+  },
+  "total": 510,
+  "tasks": [
+    "DeviceRight",
+    "P1",
+    "P3",
+    "P5",
+    "P7",
+    "P9",
+    "P4",
+    "P8",
+    "T7A"
+  ],
+  "seeds": [
+    1065101,
+    1065102,
+    1065103,
+    1065104,
+    1065105
+  ],
+  "limits": {
+    "samples": 18,
+    "maximum": 41,
+    "normal_support": 8,
+    "span_m": 0.45,
+    "spread_m": 0.125,
+    "rms_mm": 5.0,
+    "split_deg": 0.6,
+    "discrepancy_deg": 1.5,
+    "sustained": 3
+  },
+  "profile_offsets": {
+    "check_m3": -3.0,
+    "check_p3": 3.0,
+    "check_zero": 0.0,
+    "check_m1": -1.0,
+    "check_p1": 1.0
+  },
+  "paired": "Known route regressions on the 30 earlier +3 deg nominal missions. Separate prospective 9 fixed routes x 5 new starts x 5 assembly errors under joint drive perturbation. All V17 and I17 share the same sensor and physical dynamics.",
+  "purpose": "Veto only. Check for persistent disagreement between wall-normal motion and wheel odometry. An abort is never a success. Same 200 ms timeout and 69 mm protective rule. Do not infer cause or auto-correct mounting.",
+  "outcomes": "Alarm rate at +/-3. No extra aborts at zero. Report +/-1 separately, including any failed goals despite no alarm. Release and post-trigger motion verified on every alarm, with identical 1 ms prefix. 10000 paired seed-block bootstrap for task success and release.",
+  "economy": "Replay each public sequence causally. Simulate all interventions and the first start of every task/profile even without intervention. For remaining non-triggering pairs cite the original evidence with no new trial credit. No archive deletion.",
+  "limitations": "Fixed routes and simulated error levels. Does not certify calibration, detect errors at rest, or independently verify the inspection device angle.",
+  "entries": {
+    "jobs.csv": "2fd2e95ad631014b0f9198779e5f06d0ffa1a1b7c3e9f519d2b21c168ea15969",
+    "jobs.json": "16b2da8ce14132769e08153aa784a8976644669370a5e167c8d2a6790e993bce"
+  }
+}

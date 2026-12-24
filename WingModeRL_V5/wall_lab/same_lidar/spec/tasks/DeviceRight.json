@@ -1,0 +1,76 @@
+{
+  "id": "DeviceRight",
+  "family": "P1",
+  "label": "向右看 · 设备轴与车头相差 25°",
+  "path": [
+    [
+      0,
+      0
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "start_yaw_deg": 0,
+  "heading_constraints": [
+    {
+      "segment": 0,
+      "start_m": 3,
+      "end_m": 7,
+      "type": "relative_to_path",
+      "angle_deg": -90,
+      "tolerance_deg": 3,
+      "required": true,
+      "axis": "device"
+    }
+  ],
+  "spins": [],
+  "map": {
+    "free_rects": [
+      [
+        -0.8,
+        -0.85,
+        10.8,
+        0.85
+      ]
+    ],
+    "objects": [
+      {
+        "rect": [
+          4.6,
+          0.49,
+          5.4,
+          0.84
+        ],
+        "z": [
+          0.0,
+          0.65
+        ],
+        "kind": "block"
+      },
+      {
+        "rect": [
+          8.6,
+          -0.83,
+          9.2,
+          -0.49
+        ],
+        "z": [
+          0.115,
+          0.46
+        ],
+        "kind": "overhang"
+      }
+    ]
+  },
+  "allow_path_deviation": false,
+  "allow_stop_and_rotate": true,
+  "unconstrained_heading": "auto",
+  "mandatory_vertices": [
+    0,
+    1
+  ],
+  "schema": 1,
+  "device_yaw_deg": 25.0
+}

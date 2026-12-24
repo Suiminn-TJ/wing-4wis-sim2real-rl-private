@@ -1,0 +1,12 @@
+{
+  "movie": "jump.mp4",
+  "scene": "P1",
+  "speed": 2.0,
+  "sha256": "debadee821d514febf5e2bd12de4b5117358595ef4e04d0442924c5775eec6dd",
+  "traces": [
+    "P1__jump__986101__S",
+    "P1__jump__986101__H"
+  ],
+  "trace_hashes": "6daea58087179b4f7870d72d0b8798f0d995d1b37107ab7f37d05481f273fa1c | 4665fed18b4a37412a99e20a023664ab86ee6067161e9c463f83d860ace5f357",
+  "metric": "yaw"
+}

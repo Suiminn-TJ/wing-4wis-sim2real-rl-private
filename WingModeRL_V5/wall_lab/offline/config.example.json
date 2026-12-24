@@ -1,0 +1,40 @@
+{
+  "schema": "wing-corridor-log/1",
+  "timestamp_basis": "header_first_ray",
+  "topics": {
+    "pose": "/dlio/odom_node/odom",
+    "wheel": "/chassis/state",
+    "imu": "/ouster/imu",
+    "scan": "/ouster/points"
+  },
+  "frames": {
+    "map": "map",
+    "pose": "odom",
+    "child": "base_link",
+    "scan": "os_lidar",
+    "imu": "os_imu"
+  },
+  "stamp_to_recv_ns": {
+    "pose": null,
+    "wheel": null,
+    "imu": null,
+    "scan": null
+  },
+  "map_from_pose_xy_deg": null,
+  "body_from_child_xy_deg": null,
+  "scanner_in_body_xy_prior_deg": null,
+  "body_from_imu_rpy_deg": null,
+  "cloud": {
+    "time_field_ns": "t",
+    "deskewed_to_first": false,
+    "level_roll_pitch_deg": null,
+    "z_slice_m": null
+  },
+  "wheel_radius_m": [
+    0.0535,
+    0.0535,
+    0.0535,
+    0.0535
+  ],
+  "mount_reference": null
+}

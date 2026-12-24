@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "prior": "bc10ac343d8f0421bc584d9c3a3528ad7eecd5c7c7896b0d612403bb604f04c4",
+    "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4",
+    "files": {
+      "drawing_mode.py": "940d9c37f24570d2f229ad158258af63d2ed7f1eddb1f28f823664ab9ed9336f",
+      "drawing_check.py": "09ac048970bce91c3c96eaeddba36bbad454e11f4e5318219f4b75ada08ae96c"
+    }
+  },
+  "total": 830,
+  "stages": {
+    "nominal": 240,
+    "regression": 290,
+    "short_gap": 300
+  },
+  "question": "D2 only. The same original clicks and device angles, no external scans or simulated registration error. Compare the original full V5-OMNI against V5-OMNI+ with an anticipatory free heading plan, conservative stops at existing turns and both progress monitors. Keep 1ms examiner, all actions, deadline, masks, wheel allocation and all drawing constraints. No training.",
+  "baselines": "530 previously archived D2 runs on P and T families. 300 new D2 baselines for the separately registered short-gap drawings. Run all 830 plus cases physically. Differential storage may share exact prefixes only; retain all changed bytes. Bootstrap 10000 with frozen v5_stats.paired. Separate three denominators; do not pool copies across D2 and sensor studies.",
+  "files": {
+    "plans.json": "d71e19d372204df893c8f2b98c30ca6eecdbc4a650741cf0c535442027ff5512",
+    "pairs.csv": "a0f785582dd2d7659ce115b578c44fc0005597a262323dded0134775fd655a76",
+    "refusals.csv": "3191ecb0b723e4a659c51122dd6532a019bdfd6a8d9b657330c03b87c12415f2"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "script": "e695a01c0879bdc9280e123715ee00bd1373fbdd51f31b19ce8dd308237c7ce5",
+  "baseline": "1d22b6759bb3f9210c0a2d462ae156b50884d4756f005f5c589213d2575f17d5",
+  "parent": "2236382c8910042446491b235ed1d55099529e7ba05793e7d4e3f54ebc9ce6e0",
+  "profiles": {
+    "full": {},
+    "steer_now": {
+      "steering_ms": 0
+    },
+    "drive_now": {
+      "drive_ms": 0
+    },
+    "both_now": {
+      "drive_ms": 0,
+      "steering_ms": 0
+    },
+    "pose_now": {
+      "pose_ms": 0
+    },
+    "position_clean": {
+      "position_mm": 0
+    },
+    "angle_clean": {
+      "steer_sd_deg": 0.0
+    },
+    "rpm_clean": {
+      "rpm_sd": 0.0
+    },
+    "friction": {
+      "mu": 1.0
+    }
+  },
+  "population": "Nine development drawings and fixed starts. Same X17A, physical installation, independent calibration, localization and scan seed in every pair. Parameter values zeroed, not dropped, to preserve public-noise random draws. Use the same motor FIFO and friction for reset and claim, change these only at the start of the episode. Friction reset to nominal 1.0. Both delays removed is a separate interaction. No fitting on held-out outcomes.",
+  "scores": "Full counts, paired deltas on both successes only, all old failures retained. Store physical hashes for exact repeat, raw failure trajectories and per-pause diagnostics."
+}

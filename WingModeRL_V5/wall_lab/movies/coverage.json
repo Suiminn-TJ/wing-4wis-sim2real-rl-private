@@ -1,0 +1,12 @@
+{
+  "movie": "coverage.mp4",
+  "scene": "P10_1148304",
+  "speed": 2.0,
+  "sha256": "28d648b82bed6928f325e9d5d89aea9e2cbc5b24518d9bce5373726e82805f9d",
+  "traces": [
+    "P10_1148304__fresh_join__1149701__X17A",
+    "P10_1148304__fresh_join__1149701__X34A"
+  ],
+  "trace_hashes": "d1636ed0b081715a72ef0e200f9bc82eaf4f45c379a3dfd3f417e84de3d13b8d | 683c77d80670c9ef693a4df9e171777bdd243f6f73e35e4956ca8533889f957e",
+  "metric": "speed"
+}

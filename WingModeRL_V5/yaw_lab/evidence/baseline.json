@@ -1,0 +1,27 @@
+{
+  "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4",
+  "counts": {
+    "interval_yaw": 12,
+    "dock_miss": 10,
+    "turn": 1,
+    "sequence": 3,
+    "success": 4
+  },
+  "checks": {
+    "released": 30,
+    "stop": 0,
+    "timeout": 0,
+    "contact": 0,
+    "guard_scaled_s": 0.0,
+    "guard_block_s": 0.0,
+    "has_angle_excess": 25,
+    "xy_only_visited": 30,
+    "final_stopped": 30,
+    "final_position_pass": 30,
+    "final_yaw_pass": 20,
+    "avg_xy_mm": 3.2459360989615536,
+    "max_xy_mm": 13.4779,
+    "max_gap_error_mm": 15.913607788019817,
+    "under69_s": 60.679999999999964
+  }
+}

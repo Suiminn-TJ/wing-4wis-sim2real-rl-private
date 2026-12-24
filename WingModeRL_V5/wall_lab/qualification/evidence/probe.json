@@ -1,0 +1,8 @@
+{
+  "key": "0c7eb44d43f7254c83f5c4ca98436261d51266dfff73947569043a52cc6043c0",
+  "test": "9a4c7eb6159dc0f3f058a245539be995599d04729ded27e3c6c8953615b978ef",
+  "draws": 8,
+  "seed": 1077051,
+  "assumption": "1.7 m stationary scan, 10% missing, 3 mm independent range noise, every 50 mm of combined sweep, no overlap or map drift. Post-hoc warning only.",
+  "summary": "33bb504a90ebda779602d5d93ef354ecc0bbfd23581879641a8b9651877f0f5e"
+}

@@ -1,0 +1,17 @@
+﻿tag,checked,short_s,distance_s,notes
+DeviceRight__same_m3__1105201__Z17,,,,no_alarm_in_supported_windows
+DeviceRight__same_m3__1105201__X17,,,,no_alarm_in_supported_windows
+P10_1091215__fresh_service__1092401__Z34,,,,no_alarm_in_supported_windows
+P10_1091215__fresh_service__1092401__Z17,,,,no_alarm_in_supported_windows
+P10_1103400__fresh_common__1105101__X17,,,,no_alarm_in_supported_windows
+P10_1103400__fresh_common__1105101__X34,,,,no_alarm_in_supported_windows
+P9__check_p3__1065101__Z17,,,,no_alarm_in_supported_windows
+DeviceRight__blank_40__1065101__V17,,,,no_alarm_in_supported_windows
+P10_1091200__fresh_service__1092401__V17,,2.7,2.7,direction_conflict
+P10_1091200__fresh_service__1092401__Z17,,,,no_alarm_in_supported_windows
+P9__rolling_mount__1053901__I17,short,2.4,2.4,direction_conflict
+P9__rolling_mount__1053901__V17,,2.4,2.4,direction_conflict
+T7A__crawl_m3__1078201__D17,distance,,5.6000000000000005,direction_conflict
+T7A__crawl_m3__1078201__V17,,,5.6000000000000005,direction_conflict
+P3__crawl_zero__1078201__D17,distance,,,no_alarm_in_supported_windows
+DeviceRight__rolling_mount__1053901__Z17,,,,no_alarm_in_supported_windows

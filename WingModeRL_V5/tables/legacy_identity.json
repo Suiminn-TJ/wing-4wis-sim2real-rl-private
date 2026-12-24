@@ -1,0 +1,10 @@
+{
+  "source": "/home/wingrl/wing_corridor_20261218/tables/episodes.csv",
+  "sha256": "263dad3ca3ad27c21f357a422b140e0cfa1dbfc421724434ea4d71056c1b5c7d",
+  "exclusions": [
+    "T10_681128"
+  ],
+  "historical": 290,
+  "aliases": 20,
+  "eligible": 265
+}

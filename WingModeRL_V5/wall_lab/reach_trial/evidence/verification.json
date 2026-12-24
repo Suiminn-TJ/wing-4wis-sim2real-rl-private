@@ -1,0 +1,16 @@
+{
+  "lock": "af579d3fddab0ca587281104b3ca5a584f123bc61f2eba4b730eb40c439d8236",
+  "sha": "fcd354c7b15938cac6ce2dd2884fd1ec9fe6cdfb655f38658f6dc3149aa09adf",
+  "n": 235,
+  "linked": 0,
+  "truth_steps": 9127200,
+  "ray_cells": 65649600,
+  "methods": {
+    "R34": 225,
+    "R24": 10
+  },
+  "verdicts": {
+    "success": 232,
+    "timeout": 3
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lock": "dfc22361526c015a7199b350849bf22795691178e3df57b758e2b9365f681c25",
+  "sha": "602e8347c6d8f5e5a1191d9eb81ca3c0aa31f3f0c644123105fd615a991a4be4",
+  "n": 900,
+  "linked": 571,
+  "truth_steps": 34265480,
+  "ray_cells": 246436560,
+  "methods": {
+    "X17A": 450,
+    "X34A": 300,
+    "X17M": 150
+  },
+  "verdicts": {
+    "success": 829,
+    "wall_lost": 20,
+    "turn": 51
+  }
+}

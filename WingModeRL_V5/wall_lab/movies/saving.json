@@ -1,0 +1,12 @@
+{
+  "movie": "saving.mp4",
+  "scene": "P10_1213203",
+  "speed": 2.0,
+  "sha256": "b450639bb1335a64096a9eb787cf1cd6508bdf767da0f6ccb2a43ca672d0fecd",
+  "traces": [
+    "P10_1213203__D2__1219703__ENTRY-RL-41003",
+    "P10_1213203__D2__1219703__KEEP-41003-44"
+  ],
+  "trace_hashes": "f827cd0b26d1be3e4e7f12ea3e96777d3d87261da01bbc4323105764d57ea4c4 | 475b0eb147ca24cd96933f02083db16d4203c7ce0b297c62aed001b02788d1b8",
+  "metric": "branch"
+}

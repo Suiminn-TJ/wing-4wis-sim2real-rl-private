@@ -1,0 +1,3 @@
+﻿group,source,variant,metric,matched,paired_pass,gained,lost,n,mean_source,mean_variant,delta,low,high,valid_boot,reps,paired_scope
+rolling_mount,V17,Z17,success_pp,30,0,30,0,30,0.0,100.0,100.0,100.0,100.0,10000,10000,all
+rolling_mount,V17,Z17,strict_capped_s,30,0,30,0,30,135.0,36.9066667,-98.0933333,-98.1046667,-98.082,10000,10000,all

@@ -1,0 +1,24 @@
+{
+  "code": {
+    "arrivals": "dfc22361526c015a7199b350849bf22795691178e3df57b758e2b9365f681c25",
+    "direct": "e7796d08bf5672bd0e90843d350e18273df0e866a6913121064c303055c47223",
+    "code": {
+      "arrival_direct.py": "5fa19885d014a4323d36cda90e3bd9324a7d171271eefb1db6abb54064c1d6a5",
+      "guard_witness.py": "80e1c718520067b9ba18d5d8df784d7f6ca68735481197d46c233fab0b09d715"
+    }
+  },
+  "total": 980,
+  "distribution": {
+    "nominal": 240,
+    "regression": 290,
+    "short_gap": 300,
+    "fresh_entry": 150
+  },
+  "question": "D2 precise state. 830 prior plus cases (regression only) and a separate 30 by 5 mechanism challenge. No scan. Only move residual free yaw to an already planned pivot. No reference substitution except exact same plan and command path. No changes to controller, protection, ordered gates, axes, 1 ms truth tests or stored verdicts. 10000 paired replicates by the original D2 protocol. Static any-yaw survey conflicts are retained in failure denominators.",
+  "files": {
+    "clearance.csv": "3ff8144d69f7437641e1e96d653dfbc04e9624657ff37e7329a5c4ed7ceaf353",
+    "pairs.csv": "63711af1cefcb3e2688ed6d7a4d61655d6276b83402cc80b85533f668df21713",
+    "plans.json": "2508a1a31e02c6e7575fa3967f6f7144a30e8507e02daea9fc2fd64ac990e0f7",
+    "refusals.csv": "3191ecb0b723e4a659c51122dd6532a019bdfd6a8d9b657330c03b87c12415f2"
+  }
+}

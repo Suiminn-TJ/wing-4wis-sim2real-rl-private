@@ -1,0 +1,17 @@
+{
+  "code": {
+    "earlier": "dfc22361526c015a7199b350849bf22795691178e3df57b758e2b9365f681c25",
+    "selection": "04e16040d18ccd76e52d20ac26fe9ecac7e69a24fe793c13a9d47cf568223ab3",
+    "code": "c2a84abc5ce7286883f930c2cd8433cd4ff580c8da4a9b5d9d71a98dc10b55f9"
+  },
+  "n": 15,
+  "new": 35,
+  "radii_dm": [
+    17,
+    20,
+    24,
+    34
+  ],
+  "archive": "1799d9297e2ab0f06ba0f391c271220cbdff08838b8493cd793d07408a64b27a",
+  "scope": "All X17A trials which lost observation in fresh_join or fresh_entry. Test only these affected routes. Identical sensor origin, timing, motion, hardware errors, plan, calibration, safety and scoring. Simulated radius replaces 1.7 m for the entire closed loop. One extra physical endpoint parity run per original profile, with no duplicate trajectory saved. Other profiles excluded. These four grid values are not guarantees, and episodes sharing a route are correlated."
+}

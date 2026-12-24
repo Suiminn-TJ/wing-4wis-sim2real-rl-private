@@ -1,0 +1,32 @@
+{
+  "parent": {
+    "parent": "2236382c8910042446491b235ed1d55099529e7ba05793e7d4e3f54ebc9ce6e0",
+    "code": {
+      "entry_modes.py": "527ef356786870a4ce86671da6b629108b3c8675d067ce808726074b22d95759",
+      "mode_study.py": "76b8679dcf0495e9f6def9359420b46b27c4303504b74e1c0b1216a7a07aa857"
+    },
+    "source": {
+      "v5_control.py": "178334a7ec410fc01c093c6441c382cdb369566062d1d489f70525bc21ea4148",
+      "v5_watchdog.py": "62a6f04d021161465f8f5b0ce9f3e4b4da8d2a9af8a7bbe33903ba7843bd0b41",
+      "v5_exam.py": "62ce69807333de9a8f6ca7086ae50cbd77fdfcf561c3a849e636890c8d283ef3",
+      "v5_select.py": "8034da2948d62e25659c6b6cda2ed957055a397e143dac34eb833a95deb2268b",
+      "v5_run.py": "dd6354a4081c3d83cd210fee6a39b494b3783e9bba4429312c0540d93c039cc1",
+      "v5_recovery.py": "f96ebae83c3e21fa4bc4ac63334e3a0f3ea64e25692e88c1af5edf25df3c7e50",
+      "v5_stats.py": "886b66e5f5c24d8af53a5123d2b87bec0cedfca63ca37a00ce0e763e66fec183"
+    },
+    "weights": {
+      "41001": "9675d9423b50026d095885a6cebd86df1ea08cbc76644d8db0cdfab20c72a0dc",
+      "41002": "b8d7fc6998bfa6a1609476d37d20ebd1c5d2a2f89efc8019bda0bb35cc1dd2fc",
+      "41003": "3e36364a7f78a57960ae4e61caab1185d6d0cdfe18999977bb5c8a48cfe61bb6"
+    }
+  },
+  "total": 750,
+  "cases": 150,
+  "protocol": "Secondary paired experiment on all 30 fresh_tour routes and 5 starts each. D2 ground-truth input only. V5-ENTRY reference from tour_study, original V5-OPT, V5-EQUAL and V4 PPO fits 41001/41002/41003 under the unmodified V5 selector menu. No retraining. No exclusions for success, length or predicted mode use. No additional safety authority. Full trajectories stored as lossless array suffixes to V5-ENTRY. Host timing not a platform estimate.",
+  "estimand": "All methods use identical planned x,y,yaw and the same stopping supervisors. Selectors may change commands. Count independent starts separately from actor fits. Primary motion-quality comparisons conditional on paired success; 10000 paired bootstrap with actor seeds per v5_stats. A promotion requires no safety or success loss plus at least 10 percent improvement in a main quality index with no clear quality regression, or at least 10 percent faster under the same guardrails. No promotion based on post-hoc subgroups.",
+  "interventions": "For every voluntary request in the optimizer and equal-speed control, keep the previous mode on that leg until infeasible or next leg. Replay other decisions. Hash prefix up to the fork and retain both outcomes. Optional diagnostics for the actor use the same rule. Prior benchmark and new planning comparisons remain separate.",
+  "files": {
+    "jobs.csv": "a9ac15f7e8892e7c67d7e9b5e9891dac0d0f864096657652330beeabe57492de",
+    "jobs.json": "de24d9e489f102dc2287b360e70a83c87bd401c2707a5a368e5d3b20bc157a1a"
+  }
+}

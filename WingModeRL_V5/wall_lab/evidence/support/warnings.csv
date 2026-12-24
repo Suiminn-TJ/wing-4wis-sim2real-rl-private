@@ -1,0 +1,9 @@
+﻿profile,test,n,lost,hit,missed,warned_but_no_loss,quiet_success,affected_paths
+fresh_join,static,300,10,10,0,0,290,1
+fresh_join,thin,300,10,10,0,10,280,1
+fresh_join,noisy,300,10,10,0,10,280,1
+fresh_join,joint,300,10,10,0,15,275,1
+fresh_entry,static,150,5,5,0,0,145,1
+fresh_entry,thin,150,5,5,0,0,145,1
+fresh_entry,noisy,150,5,5,0,0,145,1
+fresh_entry,joint,150,5,5,0,0,145,1

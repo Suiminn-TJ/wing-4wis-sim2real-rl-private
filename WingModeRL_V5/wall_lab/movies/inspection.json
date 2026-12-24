@@ -1,0 +1,12 @@
+{
+  "movie": "inspection.mp4",
+  "scene": "P10_1213206",
+  "speed": 3.0,
+  "sha256": "86b98b027d5aca6971fa00cc3b5e1af668ab8509e1f394e25fcc01f63f2e8b7d",
+  "traces": [
+    "P10_1213206__fresh_tour__1219701__X17P",
+    "P10_1213206__fresh_tour__1219701__X17A"
+  ],
+  "trace_hashes": "9d1460ce2a8b4b6985d409664454222c5c10766de16865f581a008c512ea334f | 682d9252341e684f0808cf2d6691c15d9cc031054428ba437afb84ed3411e405",
+  "metric": "speed"
+}

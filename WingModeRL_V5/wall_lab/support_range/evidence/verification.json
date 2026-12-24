@@ -1,0 +1,9 @@
+{
+  "lock": "2ed35a1696b47f430fed32ad409a3c61330f343abe6a5abcf67e72395247121e",
+  "n": 60,
+  "physical": 35,
+  "files": {
+    "groups.csv": "525f6597c3fb7f80612c995eb3e7ede0040170626e5ea634c673c35af586f14f",
+    "trials.csv": "7f0ae94f870d4c8078b527dc191aff77081744942e36ea4674c522bdd1b63144"
+  }
+}

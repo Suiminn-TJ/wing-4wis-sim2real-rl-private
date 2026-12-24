@@ -1,0 +1,5 @@
+﻿group,source,variant,metric,matched,paired_pass,gained,lost,n,mean_source,mean_variant,delta,low,high,valid_boot,reps,paired_scope,handover_pp,handover_low,handover_high
+check_m3,V17,Z17,success_pp,45,3,42,0,45,6.6666667,100.0,93.3333333,88.8888889,97.7777778,10000,10000,all,0.0,0.0,0.0
+check_p3,V17,Z17,success_pp,45,3,42,0,45,6.6666667,100.0,93.3333333,88.8888889,97.7777778,10000,10000,all,11.11111111111111,11.11111111111111,11.11111111111111
+check_zero,V17,Z17,success_pp,45,45,0,0,45,100.0,100.0,0.0,0.0,0.0,10000,10000,all,0.0,0.0,0.0
+fresh_service,V17,Z17,success_pp,150,1,139,0,150,0.6666667,93.3333333,92.6666667,82.6666667,100.0,10000,10000,all,0.0,0.0,0.0

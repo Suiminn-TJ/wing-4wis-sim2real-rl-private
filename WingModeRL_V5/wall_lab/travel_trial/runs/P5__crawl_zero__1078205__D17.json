@@ -1,0 +1,43 @@
+{
+  "registration": "57411278fc81bd3f64f96331b967255427a0d5c768ab0115c061131a6a4e7099",
+  "job": {
+    "stage": "fixed",
+    "scene": "P5",
+    "seed": 1078205,
+    "profile": "crawl_zero",
+    "method": "D17",
+    "tag": "P5__crawl_zero__1078205__D17",
+    "config": {
+      "layer": "D2p",
+      "pose_ms": 60,
+      "position_mm": 15,
+      "mu": 0.45,
+      "steering_ms": 60,
+      "drive_ms": 80,
+      "steer_sd_deg": 1.0,
+      "rpm_sd": 1.0
+    },
+    "stim": {
+      "kind": "rotated_map",
+      "deg": 3.0
+    },
+    "sensor": {
+      "noise_mm": 5.0,
+      "dropout": 0.2,
+      "mount_deg": 25.0,
+      "ox": 0.105,
+      "oy": -0.022,
+      "cadence": 1,
+      "lag_ms": 100,
+      "drift_deg": 0.0
+    },
+    "extrinsic": {
+      "yaw": 25.0,
+      "x": 0.105,
+      "y": -0.022
+    },
+    "direction": 1
+  },
+  "ref": "P5__crawl_zero__1078205__V17",
+  "evidence": "9c02dc8ab37ed6173a55838b6118b67b7042983fc82c4df5c241f5329e3251b6"
+}

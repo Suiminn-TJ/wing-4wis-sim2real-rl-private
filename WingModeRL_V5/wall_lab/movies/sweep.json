@@ -1,0 +1,12 @@
+{
+  "movie": "sweep.mp4",
+  "scene": "P1",
+  "speed": 2.0,
+  "sha256": "b8f851da388600eb18918e4770887a54737759337c61dc5a70dd330eb49e5b0d",
+  "traces": [
+    "P1__rolling__1026301__U",
+    "P1__rolling__1026301__R"
+  ],
+  "trace_hashes": "f07053ae1ef2c367ce68592b50f38740f990d20f465e13e87f1a4ee34fbe9b48 | 53bdd66da37aef91895bc788d9ebba78167c89ad39d2b87f3f770d3cdc5f11da",
+  "metric": "scan"
+}

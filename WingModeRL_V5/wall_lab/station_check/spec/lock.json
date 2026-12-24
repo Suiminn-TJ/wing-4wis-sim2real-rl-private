@@ -1,0 +1,15 @@
+{
+  "code": {
+    "parent": "8a1645a9882271946ddb3baca8fe50b7919e4c69182c15d8a1d2e0fce79efa2e",
+    "modules": {
+      "station_guard.py": "ad107ec64320e4ede03fa73fbbfac2dd731132e6a063fd998c03478a12b339c2",
+      "station_check.py": "f40d4b74e311da7d755714bc8d95f3fed16943d902917e19d48cd963ec941369"
+    }
+  },
+  "jobs": "4dabd4888236950e7e372a1f9c0bf1f476efde275a3872e9f9b57a9106726442",
+  "n": 1168,
+  "hypothesis": "Public ordered projection watchdog only. No steering change. Same 15 s silence and >12 mm increment as V5. No relaxation of the original 20 s native termination. Do not touch any previous trial. The existing guard wins ties. Re-run all new triggers through the native release, verify identical physical prefix and retain the complete braking tail.",
+  "scope": "Every physical phase_check and corner_check record. Exclude 482 already identical plan aliases. Includes a known development timeout on P10_1114229. Count all triggered prior successes as lost. Failure remains failure with or without release. An earlier halt cannot convert a lost task into a pass.",
+  "step": 0.012,
+  "stall": 15.0
+}

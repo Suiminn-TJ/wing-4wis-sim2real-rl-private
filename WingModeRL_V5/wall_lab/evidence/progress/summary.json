@@ -1,0 +1,16 @@
+{
+  "code": {
+    "v5_watchdog.py": "62a6f04d021161465f8f5b0ce9f3e4b4da8d2a9af8a7bbe33903ba7843bd0b41",
+    "v5_faults.py": "7153fbf521fed3c125d417c1853fd940b99e4f13172eed3b91999bdaa1a5fe33",
+    "progress_guard.py": "33cc2b0400f83d97c518c1fa6541c87c369a44a30804945b34a961435a81ccd3"
+  },
+  "n": 750,
+  "triggers": 8,
+  "would_interrupt_pass": 2,
+  "handoff": 8,
+  "nonzero": 0,
+  "remaining_unreleased": [],
+  "release_max_s": 4.460000000000001,
+  "travel_max_mm": 1.2017131313255005,
+  "sha": "b450b63ad05dfb695dc8642ce8ac11757904a80caa41b92b41a1177457f03be2"
+}

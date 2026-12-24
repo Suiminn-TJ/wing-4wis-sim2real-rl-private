@@ -1,0 +1,126 @@
+{
+  "versions": {
+    "reference": "623ced8bead47e099c2b603b770df62473969fff9afef2dfee81f46fa2b34099",
+    "code": {
+      "flow_plan.py": "91a71793652050040ff4e7dd287a5d9362733f6227bb2b43561983f43db4643f",
+      "pivot_motion.py": "19f0b44272d70ce3fe542b33680f20fb399af7a677e9b9755f85e42c007d40a9",
+      "flow_spec.py": "6fddd72b7a9a6e8a3112bd5fc388e2c16add4ef3bc3d5cb97761542896f7094f",
+      "flow_study.py": "4b5202991614703686b55165762fd2d04e1b04d567327fd21b0b400b7ed618da",
+      "wheel_pivot.py": "3480d0e110587194516e9367a796e1dfd257a21fbe5589f5de0c94651423df8c",
+      "wheel_yaw.py": "1df821d05fd53f6a6ae8c225fb120c98aeb0acaafcce435d8d998ca53d42ae05",
+      "arrival_plan.py": "67336986378d785b320e89f207cfe794432fa6e899423408d896a1710f8bb240",
+      "corner_plan.py": "9c58e791e855f156766c9fe2e195b90ce5b11d2a8d249d998f8b1499984aea8a",
+      "sweep_audit.py": "e9989d5b18b69334bf07fe943a9936e7d49c2fd5fe7fb99d725f6591e2f283d2"
+    }
+  },
+  "series": 1090,
+  "rows": 5070,
+  "counts": {
+    "new": 1908,
+    "alias": 832,
+    "previous": 2330
+  },
+  "population": "fresh_flow",
+  "pairs": [
+    [
+      "J",
+      "A"
+    ],
+    [
+      "J",
+      "F"
+    ],
+    [
+      "J",
+      "G"
+    ],
+    [
+      "J",
+      "L"
+    ],
+    [
+      "J",
+      "P"
+    ],
+    [
+      "P",
+      "G"
+    ],
+    [
+      "L",
+      "G"
+    ],
+    [
+      "F",
+      "A"
+    ],
+    [
+      "G",
+      "F"
+    ]
+  ],
+  "arms": {
+    "A": "Existing station approach, public pose",
+    "F": "A + bounded correction filter",
+    "G": "F + wheel price at existing stops",
+    "L": "G + monotone free yaw scheduling",
+    "P": "G + automatic pivot braking and velocity allocation",
+    "J": "L + automatic pivot braking and velocity allocation"
+  },
+  "quality": [
+    "no_motion_s",
+    "jerk_rms_m_s3",
+    "steering_total_deg",
+    "slip_mean_m_s"
+  ],
+  "extra": [
+    "xy_still_s",
+    "elapsed_s",
+    "dense_rms_m"
+  ],
+  "seed": [
+    1589701,
+    1589702,
+    1589703,
+    1589704,
+    1589705
+  ],
+  "gate": "J vs A, intention to execute. All core and at least 95% new pass. No lost starts, collisions, release or safety violations, immediate returns or measured accuracy breaches across cohorts. At least 10% improvement with upper bound below zero for at least one quality measure and no positive lower bound for any quality or extra measure, in paired passes on new routes. 10k crossed paired bootstrap, ties retained. Previously diagnosed hard task is regression only.",
+  "storage": "Full arrays for new drawings, known timeout and all new failures. Old trials and identical arms by reference. Deterministic replay receipts on other successes.",
+  "files": {
+    "design.csv": "1c9595c8bbf5aad3b035a89c77fd7615d3436b3bf17bfd28eeb2c27290e406d7",
+    "jobs.json": "bb40d8db790dbd7848ff9a39f9ea1ae2539c08e54ef8c0b864b1a6d29fd9d3aa",
+    "plans.json": "69bc798db6772392eeeaee046f6767a3794b1312788df83e1a75f1a498f69f0f",
+    "selection.csv": "773a1ebcb5d41b8cb9e110538d46483568769bd8ebdbc1541a85b2dce0d3ff6d",
+    "tasks/P10_1581001.json": "06d58857deff31fdf0edb1c771a76a706697272617966b212a4f2870efc559e5",
+    "tasks/P10_1581002.json": "8ff3b48be2db64dbcc57a6641fa7f888c04219eff51740184a89422bb41e4545",
+    "tasks/P10_1581003.json": "05077f036b33b13ce642a0421c734e46cc9954ad3f5efc17372c53d77dc05634",
+    "tasks/P10_1581004.json": "8497a6ca5df26aeedece1bd89e7cb274eff3b3d1a17eedafe9df257108e6dec2",
+    "tasks/P10_1581005.json": "329cda29ba1a1ca7ef134f149becb01437c871e56a6621927286743d4bbd214a",
+    "tasks/P10_1581006.json": "b0e78c15af9e245df004bc2240a023b923d0058906d83744046983ec1bffaf2d",
+    "tasks/P10_1581007.json": "2d94d790f172cc1f4235f364255165cda25ac0c307ca4a6958fc20dc91d5b0bf",
+    "tasks/P10_1581008.json": "73a213e66bd27aa282e242d81917a750db4d664f17462256f33b5d7e1945e0ce",
+    "tasks/P10_1581009.json": "1ff4d97b3672596626df61d5d6b95a6743811573e63c3b93831aebadc10d5786",
+    "tasks/P10_1581010.json": "0f710e73e8eaa5d2cefc1559e708f816b8dd9b56174cf9cf911e7432d438ec45",
+    "tasks/P10_1581101.json": "96f883cdd174bc4b4fd48f9335d4caa86540604b095ed7f206e5ab9abe63f439",
+    "tasks/P10_1581102.json": "d82a9e65819352eb52945e6ed14efcdc171c4b3d8318b0437f75c574278c2bb7",
+    "tasks/P10_1581103.json": "e3ec76b4fa9779f662a4b50e3c9509de884abe6d55799d29bbf4adab1c670d0f",
+    "tasks/P10_1581104.json": "db3de0ed66d05871441d0798b082d86f7d20250647cf8e2a3e0dff5ebdbee65a",
+    "tasks/P10_1581105.json": "5e5f66277bfd166ee566cae0e8c8aef16352da8c243ad3b7fe28b3368999be9e",
+    "tasks/P10_1581106.json": "f08b8b0aa5af5f3964101bc70208cda32517b9876683d41b4997dbc2e8b1229f",
+    "tasks/P10_1581107.json": "5e71e5c04cce292b448a8aee0db4b6e54dbf5824ec535847bea8cc56d2fcc6a5",
+    "tasks/P10_1581108.json": "8aa6291e7dbec3746527b8c8eda10e7bb879935c831440121a2c6e42892b535b",
+    "tasks/P10_1581109.json": "65d4e597af011d931087c837a2a5dc424cdad955fa086c6dced7a8dd0920946d",
+    "tasks/P10_1581110.json": "930e3fe633d84abbc20abc40a2f026593eb5a16a2a7dae63fc690e799fdf4d58",
+    "tasks/P10_1581201.json": "59a1c9f117af786325c642c31bcc8e1bef971bb0836abfbab81d793437936b39",
+    "tasks/P10_1581202.json": "46848299029b8a646b442304af137bb29e132d17da009e688abdf06072129277",
+    "tasks/P10_1581203.json": "ac1d97ee1c0c5a5c65ed82988e73546cad80362fcd4cfa7d2c1421477dc10f59",
+    "tasks/P10_1581204.json": "43d8d4b937d99439dab0a00bb2d8e63e180669bb4213c8ee826e45241f8c956a",
+    "tasks/P10_1581205.json": "ee9bac160550f5ab1a0b20d593d750e1a1a927d8501f4f952867691668e72274",
+    "tasks/P10_1581206.json": "e213023ba2fbb8a06058d07d56055d29ff2b00e0ec99fae0c9b72b4306aa1428",
+    "tasks/P10_1581207.json": "2bac318b878aeb8e079524f6b5da048b75af5f0572ee12c91a603ca9d0ba6071",
+    "tasks/P10_1581208.json": "8bcab06212a32660549e1c9c5c4c16f7cda338d1d79a82ab365e99acf6e512bf",
+    "tasks/P10_1581209.json": "44c6288b803f1369cd2bc9e3fd500ea701b68f536767cc69f5add5cd8e644d59",
+    "tasks/P10_1581210.json": "93ca452dda0095c4f6864ad9728baa43b70b7931233f8e906cf15233d3deb97b"
+  }
+}

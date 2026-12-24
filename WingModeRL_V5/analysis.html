@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WingModeRL V5 · 配对评估</title><link rel="icon" href="web/mark.svg">
+<link rel="stylesheet" href="web/studio.css"><link rel="stylesheet" href="web/analysis.css">
+<script defer src="web/results.js"></script><script defer src="web/analysis.js"></script>
+</head><body><header>
+<a class="brand" href="index.html"><img src="web/mark.svg" width="34" height="34" alt="">WingMode<span>RL</span><b>V5</b></a>
+<nav><a href="index.html">运动工作台</a><a href="analysis.html" class="active">评估与回放</a><a href="report.html">研究报告</a></nav>
+<div class="end"><span id="connection" class="chip">离线浏览</span><a class="quiet" href="tables/episodes.csv" download>完整 CSV ↓</a></div>
+</header><main>
+<div class="banner"><div><div class="eyebrow">PAIRED EVALUATION &nbsp; / &nbsp; MUJOCO</div><h1>评估与回放</h1></div>
+<div class="row"><button id="reset">重置筛选</button><button class="primary" id="csv">导出当前数据 ↓</button></div></div>
+<div class="panel filters">
+<label>试验范围<select id="stage"></select></label><label>路线<select id="scene"></select></label>
+<label>条件<select id="profile"></select></label><label>控制方案<select id="method"></select></label>
+<label>验收结论<select id="failure"></select></label><label>初态种子<select id="seed"></select></label>
+</div>
+<div class="dash"><section class="panel metric">
+<div class="lineup"><h2 id="taskLabel">同路线比较</h2><label class="metriclabel"><select id="metric" aria-label="图表指标"></select></label></div>
+<div id="bars"></div><div class="subtle" id="note"></div></section>
+<section class="panel metric"><h2>运行记录 <span id="summary" class="mono"></span></h2><div id="numbers"></div>
+<p id="failSummary" class="subtle"></p><p class="subtle">总次数按每个权重单独计数。选中一条记录，可查看同路线、同条件、同初态的所有方案。</p></section></div>
+<section class="panel trials"><div class="lineup"><h2>逐次数据 <span id="count" class="mono"></span></h2>
+<div class="row"><button id="prev">上一页</button><span class="mono" id="page"></span><button id="next">下一页</button></div></div>
+<div class="scroll"><table id="table"><thead></thead><tbody></tbody></table></div><p class="subtle" id="helpText"></p></section>
+<section class="panel gallery" id="probe" hidden><h2>行驶中断流与定位偏差</h2>
+<p class="subtle">下方断流试验单独计数，不并入主试验。回放从故障前 0.3 秒开始，展开反馈可看位置估计和交权状态。</p>
+<div class="row diagnostic"><label>场景<select id="probeCase"></select></label><label>中断方式<select id="probeFault"></select></label><label>控制方案<select id="probeMethod"></select></label><label>初态<select id="probeSeed"></select></label><a class="launch" id="loadFault">查看断流回放 ↗</a></div>
+<a class="incident" id="offsetCase" href="index.html?tag=P4__position_mm_50__810003__V5-OMNI&amp;at=6.44">另看连续折线定位偏差 50 mm 的超时试次 · 直接跳到第一个拐点 ↗</a></section>
+<section class="panel gallery"><h2>三维仿真录像</h2><div id="movies"></div></section>
+<footer>结果仅反映封存仿真实验。传感器与执行器扰动为假设性压力测试。<a href="report.html">查看完整口径与置信区间 ↗</a></footer>
+</main>
+<dialog id="detail"><div class="lineup"><h2 id="pairName"></h2><button id="close">关闭</button></div>
+<p id="pairNote" class="subtle"></p>
+<div class="scroll"><table id="matched"><thead></thead><tbody></tbody></table></div>
+<div id="movieLink"></div>
+<div id="compare" hidden><div class="lineup options"><h2>同一时刻的两条记录</h2><select aria-label="对照方法" id="against"></select></div>
+<div class="overlayWrap"><div class="canvasWrap"><canvas id="track"></canvas></div><div class="canvasWrap"><canvas id="curve"></canvas></div></div>
+<div class="row"><button id="play">播放</button><input aria-label="对照时间" id="scrub" class="stretch" type="range" min="0" max="1000"><span id="clock" class="mono"></span></div>
+<div class="subtle" id="compareText"></div></div>
+</dialog>
+<dialog id="theater"><div class="lineup"><h2 id="movieName"></h2><button id="stop">关闭</button></div><video id="player" controls playsinline></video></dialog>
+</body></html>

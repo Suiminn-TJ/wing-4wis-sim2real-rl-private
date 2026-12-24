@@ -1,0 +1,12 @@
+{
+  "movie": "shared.mp4",
+  "scene": "DeviceRight",
+  "speed": 2.0,
+  "sha256": "c30a401148a54ff7a1b196f32e2125d0a20363627f05478123e8b1666838d479",
+  "traces": [
+    "DeviceRight__same_m3__1105201__Z17",
+    "DeviceRight__same_m3__1105201__X17"
+  ],
+  "trace_hashes": "de7b21b8dde022a8ac2714427e04ee466c9bb76c2fa7acd2d663f6451cd2b144 | 29028714286128aa2c9a642332316727b7119001a269d70a4386f80ff96fb04b",
+  "metric": "task"
+}

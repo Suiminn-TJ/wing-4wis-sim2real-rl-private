@@ -1,0 +1,16 @@
+{
+  "entries": 13060,
+  "storage": {
+    "earlier": 310,
+    "new": 10481,
+    "same_plan": 2269
+  },
+  "images_not_counted_as_runs": true,
+  "comparisons": 154,
+  "new_truth_steps": 428384555,
+  "sha": {
+    "library.csv": "73d28551f188d1353e9f2b661fb726dbd6837f654363f952579c3271c8e16142",
+    "groups.csv": "2a47dec344b0c62d17b2b6a07bf3a71f5ee2740bee87911d7d9c3c596b716097",
+    "paired.csv": "de1f51920ee548b1409fce38dc71140fb7d580b4b8f2ac93903cb121e6ab3b87"
+  }
+}

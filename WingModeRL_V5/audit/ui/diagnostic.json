@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "denies": [
+    403,
+    404,
+    404,
+    400
+  ],
+  "checked": [
+    "blank_scan",
+    "release",
+    "P4_position",
+    "measured_xy",
+    "double_view"
+  ]
+}

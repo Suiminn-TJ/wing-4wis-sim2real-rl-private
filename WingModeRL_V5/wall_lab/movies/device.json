@@ -1,0 +1,11 @@
+{
+  "movie": "device.mp4",
+  "scene": "DeviceRight",
+  "speed": 2.0,
+  "sha256": "fa2539a584ce92f3443b2411ece6920f33aba5642a2dabfe670bd3fe92b53031",
+  "traces": [
+    "DeviceRight__look_right__1046801__V17"
+  ],
+  "trace_hashes": "f5749696e5019c85f588817f1624d71a775cfe99296d2dde2d8ed36968dcc890",
+  "metric": "task"
+}

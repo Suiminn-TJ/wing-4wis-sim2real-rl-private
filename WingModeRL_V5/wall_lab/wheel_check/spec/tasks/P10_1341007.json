@@ -1,0 +1,145 @@
+{
+  "id": "P10_1341007",
+  "family": "P10",
+  "label": "折线原路返回 · 1341007",
+  "path": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      2.20606,
+      0.0
+    ],
+    [
+      2.20606,
+      1.82655
+    ],
+    [
+      3.71928,
+      2.51414
+    ],
+    [
+      2.20606,
+      1.82655
+    ],
+    [
+      2.20606,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "start_yaw_deg": 15.0,
+  "device_yaw_deg": 25.0,
+  "heading_constraints": [
+    {
+      "segment": 0,
+      "start_m": 0.794182,
+      "end_m": 1.742787,
+      "type": "relative_to_path",
+      "angle_deg": -90.0,
+      "tolerance_deg": 3,
+      "required": true,
+      "axis": "device"
+    },
+    {
+      "segment": 2,
+      "start_m": 0.465391,
+      "end_m": 1.6621115415338406,
+      "type": "world",
+      "angle_deg": -18.0,
+      "tolerance_deg": 3,
+      "required": true,
+      "axis": "body"
+    },
+    {
+      "segment": 3,
+      "start_m": 0.0,
+      "end_m": 1.096994,
+      "type": "world",
+      "angle_deg": -18.0,
+      "tolerance_deg": 3,
+      "required": true,
+      "axis": "body"
+    },
+    {
+      "segment": 5,
+      "start_m": 0.485333,
+      "end_m": 1.808969,
+      "type": "relative_to_path",
+      "angle_deg": -90.0,
+      "tolerance_deg": 3,
+      "required": true,
+      "axis": "device"
+    }
+  ],
+  "spins": [],
+  "mandatory_vertices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "map": {
+    "free_rects": [
+      [
+        -0.59153,
+        -0.59153,
+        1.32688,
+        0.59153
+      ],
+      [
+        0.14383,
+        -0.59153,
+        2.06223,
+        0.59153
+      ],
+      [
+        0.87918,
+        -0.59153,
+        2.79759,
+        0.59153
+      ],
+      [
+        1.61453,
+        -0.59153,
+        2.79759,
+        1.20038
+      ],
+      [
+        1.61453,
+        0.01732,
+        2.79759,
+        1.80923
+      ],
+      [
+        1.61453,
+        0.62617,
+        2.79759,
+        2.41808
+      ],
+      [
+        1.61453,
+        1.23502,
+        3.5542,
+        2.76187
+      ],
+      [
+        2.37114,
+        1.57882,
+        4.31081,
+        3.10567
+      ]
+    ]
+  },
+  "draw_seed": 1341007,
+  "allow_path_deviation": false,
+  "allow_stop_and_rotate": true,
+  "unconstrained_heading": "auto"
+}

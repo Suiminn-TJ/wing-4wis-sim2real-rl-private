@@ -1,0 +1,11 @@
+{
+  "movie": "tour.mp4",
+  "scene": "P10_1213001",
+  "speed": 3.0,
+  "sha256": "30d8868fcc03ebe483b0a59e52c23da73f26a0ab4e68f8a362472aea818512f2",
+  "traces": [
+    "P10_1213001__fresh_tour__1219701__X17A"
+  ],
+  "trace_hashes": "c25ad12c8c9e8b4c5a62c8b21681d2d7278dd1c2748f1832e83d42f9737c92ad",
+  "metric": "speed"
+}

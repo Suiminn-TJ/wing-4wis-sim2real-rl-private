@@ -1,0 +1,50 @@
+{
+  "key": "282931051c73341a5cde42ddadfe6493abc452e4b0b5eb7c2aa3d3276800d671",
+  "files": {
+    "failures.csv": "dabbbabbc62e47814edd04c0475b12750a146f59481cc86fa6a7f61b56285c7b",
+    "groups.csv": "6b7bb1d750526d1cdddb64ea3868afecfff9a256a885dada070c9ec7ff02b7f8",
+    "trials.csv": "1cfb4580cc89f5edaee4718acb91473f98e5fe9eb14505415e27058c3f14316b"
+  },
+  "groups": [
+    {
+      "reference": "entry",
+      "n": 9,
+      "passed": 8,
+      "both": 7,
+      "lost": 0,
+      "gained": 1,
+      "unsafe": 0,
+      "delta_elapsed_s": -13.077142857142857,
+      "delta_no_motion_s": -10.511428571428562,
+      "delta_xy_still_s": -0.4914285714285696,
+      "delta_rotating_s": 10.019999999999994,
+      "delta_swing_120_s": -8.242857142857137,
+      "delta_swing_120_n": -3.5714285714285716,
+      "delta_guard_active_motor_low_s": -9.668571428571424,
+      "delta_jerk_rms_m_s3": -1.1559043222257517,
+      "delta_steering_total_deg": -680.3600213793933,
+      "delta_slip_mean_m_s": -0.00016188533549906184,
+      "delta_dense_rms_m": 0.0005921713284250999
+    },
+    {
+      "reference": "wheels",
+      "n": 9,
+      "passed": 8,
+      "both": 8,
+      "lost": 0,
+      "gained": 0,
+      "unsafe": 0,
+      "delta_elapsed_s": -0.7525000000000022,
+      "delta_no_motion_s": 0.5499999999999972,
+      "delta_xy_still_s": -0.49250000000000593,
+      "delta_rotating_s": -1.042500000000002,
+      "delta_swing_120_s": 0.564999999999998,
+      "delta_swing_120_n": 0.25,
+      "delta_guard_active_motor_low_s": 0.5350000000000045,
+      "delta_jerk_rms_m_s3": 0.1026146555081256,
+      "delta_steering_total_deg": 18.4387511179371,
+      "delta_slip_mean_m_s": 8.73528169836211e-06,
+      "delta_dense_rms_m": 2.7470742601299144e-05
+    }
+  ]
+}

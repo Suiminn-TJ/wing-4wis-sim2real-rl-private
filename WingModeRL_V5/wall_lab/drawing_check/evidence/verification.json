@@ -1,0 +1,11 @@
+{
+  "lock": "e7796d08bf5672bd0e90843d350e18273df0e866a6913121064c303055c47223",
+  "recomputed_m": 830,
+  "archived": 530,
+  "recomputed_base": 300,
+  "files": {
+    "trials.csv": "47bbf8b78deb4762c6f3af5f68b93e6ee6827796f56b0c040247fef3499e3b4b",
+    "pairs.csv": "5d523d98f2ec9c0c9942bd078fa9d9ee08dd0c0bda83c7a3de4775d14f598227",
+    "failures.csv": "298419de686a01cb1d1d6cdfee1a24e036ecd22116a8263f80e673271ce1cb17"
+  }
+}

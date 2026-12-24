@@ -1,0 +1,25 @@
+{
+  "url": "http://127.0.0.1:8765/",
+  "notes": [
+    "device-replay",
+    "angle-budget",
+    "reserve",
+    "safe-spin",
+    "SE2",
+    "guard-warning",
+    "telemetry",
+    "import-validation",
+    "steps",
+    "editor",
+    "yaw",
+    "range",
+    "undo",
+    "export",
+    "import",
+    "spin",
+    "device",
+    "3d",
+    "mobile"
+  ],
+  "errors": []
+}

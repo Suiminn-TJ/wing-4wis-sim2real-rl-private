@@ -1,0 +1,9 @@
+{
+  "first": "54848f63c80096f8a8ec3099fac6e48b0f0b7c371034a9f4dd9b4cb2acc5f25d",
+  "second": "bda77dfc4c0729dcfca48530b743eec1a9061fdc0c7e3e80a9d732fbe4f15ef2",
+  "equivalent": 830,
+  "files": {
+    "effects.csv": "2bfe92f637c6a14b6cde143bf3d2d3de25e6a2d7e3bf1006475739445bdc99bd",
+    "paired.csv": "8b47aaebf7c5d9819598fd252bf90c3ed10e842f1de274e338675dfa2f38e983"
+  }
+}

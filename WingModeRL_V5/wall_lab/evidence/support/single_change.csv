@@ -1,0 +1,11 @@
+﻿profile,change,n,valid,tried_nearby,matched_nearby
+fresh_join,original,10,0,10,0
+fresh_join,no_noise,10,10,10,10
+fresh_join,no_dropout,10,10,0,0
+fresh_join,clean,10,10,0,0
+fresh_join,more_range,10,10,0,0
+fresh_entry,original,5,0,5,0
+fresh_entry,no_noise,5,1,4,0
+fresh_entry,no_dropout,5,1,4,0
+fresh_entry,clean,5,1,4,0
+fresh_entry,more_range,5,5,0,0

@@ -1,0 +1,38 @@
+{
+  "protocol": "3c52c5d1e9a7d71104feff5598ce59151482a6fc4e04965b34136a8261886bc4",
+  "stages": [
+    "nominal",
+    "regression",
+    "stress",
+    "sensing"
+  ],
+  "counts": {
+    "nominal": 2640,
+    "stress": 2040,
+    "regression": 870,
+    "sensing": 160
+  },
+  "attempts": 5710,
+  "failures": 1335,
+  "verified": 5710,
+  "truth_samples": 195700468,
+  "passed_nominal": {
+    "Expert": 0,
+    "Omni": 0,
+    "PPO": 0,
+    "V5-EQUAL": 1,
+    "V5-OMNI": 1,
+    "V5-OPT": 1,
+    "V5-RL": 0
+  },
+  "decision": {
+    "lost": 0,
+    "additional_unsafe": 0,
+    "clear_declines": [
+      "no_motion_s",
+      "jerk_rms_m_s3"
+    ],
+    "improvements": [],
+    "promote": false
+  }
+}

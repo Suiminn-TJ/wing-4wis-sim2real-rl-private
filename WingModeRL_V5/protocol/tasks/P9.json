@@ -1,0 +1,150 @@
+{
+  "id": "P9",
+  "family": "P9",
+  "label": "复合巡检 · 横移、斜移、掉头与重叠返程",
+  "path": [
+    [
+      0,
+      0
+    ],
+    [
+      2.45,
+      0
+    ],
+    [
+      2.45,
+      1.26
+    ],
+    [
+      3.75,
+      2.56
+    ],
+    [
+      5.3,
+      2.56
+    ],
+    [
+      3.75,
+      2.56
+    ],
+    [
+      2.45,
+      1.26
+    ],
+    [
+      2.45,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "start_yaw_deg": 0,
+  "heading_constraints": [
+    {
+      "segment": 0,
+      "start_m": 1.72,
+      "end_m": 2.45,
+      "type": "world",
+      "angle_deg": -70,
+      "tolerance_deg": 3,
+      "required": true
+    },
+    {
+      "segment": 1,
+      "start_m": 0,
+      "end_m": 0.65,
+      "type": "world",
+      "angle_deg": -70,
+      "tolerance_deg": 3,
+      "required": true
+    },
+    {
+      "segment": 3,
+      "start_m": 0.75,
+      "end_m": 1.55,
+      "type": "world",
+      "angle_deg": 0,
+      "tolerance_deg": 3,
+      "required": true
+    },
+    {
+      "segment": 4,
+      "start_m": 0,
+      "end_m": 0.85,
+      "type": "world",
+      "angle_deg": 180,
+      "tolerance_deg": 3,
+      "required": true
+    },
+    {
+      "segment": 7,
+      "start_m": 0.85,
+      "end_m": 2.45,
+      "type": "world",
+      "angle_deg": 135,
+      "tolerance_deg": 3,
+      "required": true
+    }
+  ],
+  "spins": [
+    {
+      "vertex": 4,
+      "delta_deg": 180
+    }
+  ],
+  "map": {
+    "free_rects": [
+      [
+        -0.75,
+        -0.75,
+        6.1,
+        3.28
+      ]
+    ],
+    "objects": [
+      {
+        "rect": [
+          0.65,
+          0.63,
+          1.9,
+          3.1
+        ],
+        "z": [
+          0.0,
+          0.65
+        ],
+        "kind": "block"
+      },
+      {
+        "rect": [
+          3.7,
+          0.1,
+          5.75,
+          1.61
+        ],
+        "z": [
+          0.115,
+          0.6
+        ],
+        "kind": "overhang"
+      }
+    ]
+  },
+  "allow_path_deviation": false,
+  "allow_stop_and_rotate": true,
+  "unconstrained_heading": "auto",
+  "mandatory_vertices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schema": 1
+}

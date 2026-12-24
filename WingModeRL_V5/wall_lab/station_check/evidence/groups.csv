@@ -1,0 +1,10 @@
+﻿profile,method,physical,before,after,additional_stops,originally_successful,lost
+fresh_common,X17C,5,5,5,0,5,0
+fresh_common,X17P,150,150,150,0,145,0
+fresh_corner,X17C,235,226,235,12,225,2
+fresh_corner,X17P,300,277,300,55,238,22
+fresh_phase,X17,150,149,150,1,140,0
+fresh_phase,X17C,8,8,8,0,8,0
+fresh_phase,X17P,150,149,150,1,144,0
+fresh_service,Z17C,20,20,20,0,20,0
+fresh_service,Z17P,150,150,150,0,149,0

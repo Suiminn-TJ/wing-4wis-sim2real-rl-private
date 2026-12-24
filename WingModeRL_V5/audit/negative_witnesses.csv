@@ -1,0 +1,6 @@
+﻿scene,verdict,reason,independent_witness,upper_clearance_mm
+P11_conflict,reject,conflict,同一位置容许角区间相隔 84°,
+P11_roof,reject,sweep,"路径中心 (1.5,0) 被占据，Z 高度与车体重叠",-150.0
+P11_side,reject,sweep,横置时半长 250 mm，单侧最多 25 mm。违反安全裕量,25.0
+P11_spin,reject,sweep,转过 51.34° 时下角扫过下墙，指定转心不动,-20.156
+P11_throat,reject,sweep,车身内切圆直径 400 mm 大于喉口全宽,-30.0

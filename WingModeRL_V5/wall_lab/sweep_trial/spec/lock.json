@@ -1,0 +1,148 @@
+{
+  "identity": {
+    "parent": "2dfd6c6aef38b5cdf658054cc30fc02c87c53c58b8864c433abe5e336927f342",
+    "code": {
+      "sweep.py": "54f9ab68e43e3b29f35fe65cd5746a680bd160c11aa1c5dbd9a00e9cf22dde2c",
+      "sweep_sensor.py": "59539e848388685e788c7dbec65f0b323b1f5068b2f4a9bc496cc04fdde79f5a",
+      "sweep_run.py": "3f2bc8479cf5bb3afd0c523179c50ffff7adc78a876775d927d025ac9429417c",
+      "sweep_study.py": "1e4649102019c42445b29c191575fcb72f1a89b82fac60486a8a0e967153712a"
+    }
+  },
+  "settings": {
+    "rolling": {
+      "direction": 1,
+      "lag": 100,
+      "kind": "constant"
+    },
+    "sweep_reverse": {
+      "direction": -1,
+      "lag": 100,
+      "kind": "constant"
+    },
+    "sweep_map": {
+      "direction": 1,
+      "lag": 100,
+      "kind": "rotated_map"
+    },
+    "sweep_120": {
+      "direction": 1,
+      "lag": 120,
+      "kind": "constant"
+    },
+    "sweep_140": {
+      "direction": 1,
+      "lag": 140,
+      "kind": "constant"
+    },
+    "sweep_unknown": {
+      "direction": 1,
+      "lag": 100,
+      "kind": "rotated_map"
+    }
+  },
+  "total": 675,
+  "groups": {
+    "rolling": 225,
+    "sweep_reverse": 50,
+    "sweep_map": 50,
+    "sweep_120": 25,
+    "sweep_140": 25,
+    "sweep_unknown": 300
+  },
+  "tasks": [
+    "P10_1024100",
+    "P10_1024101",
+    "P10_1024102",
+    "P10_1024103",
+    "P10_1024104",
+    "P10_1024105",
+    "P10_1024106",
+    "P10_1024107",
+    "P10_1024108",
+    "P10_1024109",
+    "P10_1024110",
+    "P10_1024111",
+    "P10_1024112",
+    "P10_1024113",
+    "P10_1024114",
+    "P10_1024115",
+    "P10_1024116",
+    "P10_1024117",
+    "P10_1024118",
+    "P10_1024119",
+    "P10_1024120",
+    "P10_1024121",
+    "P10_1024122",
+    "P10_1024123",
+    "P10_1024124",
+    "P10_1024125",
+    "P10_1024126",
+    "P10_1024127",
+    "P10_1024128",
+    "P10_1024129"
+  ],
+  "fixed_seeds": [
+    1026301,
+    1026302,
+    1026303,
+    1026304,
+    1026305,
+    1026306,
+    1026307,
+    1026308,
+    1026309,
+    1026310
+  ],
+  "unseen_seeds": [
+    1026501,
+    1026502,
+    1026503,
+    1026504,
+    1026505
+  ],
+  "question": "First-return geometry recorded over 100 ms. Can causal body twists undo motion distortion?",
+  "primary": "R versus U on 75 fixed routes/starts, and separately on 30 unseen paths x 5 starts under a rotated pose frame.",
+  "comparisons": "G freezes all rays at the oldest time. U uses uncorrected rotating rays. R projects them back to the first ray. All align to the first ray; same delivered time.",
+  "qualification": "No post-hoc trial exclusion. Active-pose RMS uses ready samples only. Motion quality only for mutual passes. Success uses the same truth exam.",
+  "exposure": "100 / 120 / 140 ms from first acquisition, including the complete sweep. Compare the same subset from rolling. No retiming or age reset.",
+  "source": "Simulated 720 planar first returns. Interpolate 20 ms physical states per beam. Measure the interpolation error on the archived 1 ms truth tape. No hardware claims.",
+  "control": "J planner unchanged. No K or calibration. Known 25 deg sensor mount and (105,-22) mm offset, independent 3 mm range noise, 10 percent missing returns.",
+  "resampling": "10,000 paired replicates. Common five-seed blocks. Cross route and seed for the 30 unseen routes.",
+  "dt": 0.02,
+  "steps": 5,
+  "entries": {
+    "draws.json": "86d7896a3be27181c06823c5ca3a33931bcbeb981a3d09e4c0a421c9a3915368",
+    "jobs.csv": "29d3b31d38e1986476f5e8fae0fb5ef103937b3d44be9ab583866c6648961c08",
+    "jobs.json": "7cf4e48a081f5ee05046a9c2fd6bff7f6715b935dd71116dc1d402cba556aa20",
+    "scenes/P10_1024100.json": "175a7ee324757994e946a550a186b7e4ff765d461fdb25bd93ad7499ceaa5bda",
+    "scenes/P10_1024101.json": "88f5779d90d6ad245a945e42a82f074e2097bf64fe7c50a2062005fa4bd53bd6",
+    "scenes/P10_1024102.json": "a384d9843bc4790e883fe3e265bf28f233ddca59bcf19b8fdaf5d388ef504b3a",
+    "scenes/P10_1024103.json": "343d3114bf28d92f7c4c7625fa853fd1038a4e27fd059901c48d2063153eb520",
+    "scenes/P10_1024104.json": "38df55cdc258eddb2bdc998c2f49a06d670db8602356cc798db4fd8012eff4b3",
+    "scenes/P10_1024105.json": "16b088f01c8d161791e6a4031635e6270a5260215546f870cbec048ad8afbea1",
+    "scenes/P10_1024106.json": "d7a0624efd4a17f1bf851a86a74e824f9d423846cdbc1125871c42de145ec312",
+    "scenes/P10_1024107.json": "5eede3e33bbf8e0eab9cc8fe45c11e90bb8b3b67cd6ab91279f3a9a6c5a23987",
+    "scenes/P10_1024108.json": "746f287a9574700ff9e4a7f4344e027588b008e40ca4315e119fa44be50f2287",
+    "scenes/P10_1024109.json": "aafd59e6d140e6fe430eebff60f1c6d5ee61f703b04bd481275f336540e01f96",
+    "scenes/P10_1024110.json": "906aafc1791600d7d0d7ecac4020ffb01f559250122806c97479175b4e1f8fdc",
+    "scenes/P10_1024111.json": "9e87da35c131772f464125839e484d5581daaf54b3d52ec40dd351eaa92f4036",
+    "scenes/P10_1024112.json": "3a6febfc48260f78ab488e9d5561173ee99cab878a38c2b26a2741ea00ce2442",
+    "scenes/P10_1024113.json": "d00f99fdce42443c707a22ecc726afb4e5fef95592cacafbc0696d15f31e4cf1",
+    "scenes/P10_1024114.json": "14f099de58041e273b8c9a67d6469b650a26928923c809ebbbf45a559633387f",
+    "scenes/P10_1024115.json": "e614c9be5b0f4467de7fd4eb6c4e6e766f43a798fd759a93490cb75a6e396855",
+    "scenes/P10_1024116.json": "0b708a010304e83815c07d4eec542f6dcc2a4bf6af13641d24936867aed44c6e",
+    "scenes/P10_1024117.json": "8e8e9938450fe3b14b9d4457910537e87ab63613d2ec7ea370186395980c89ae",
+    "scenes/P10_1024118.json": "7a82579020494ced729498d67cee0acfa1a766364facf4bcacca101153011a6d",
+    "scenes/P10_1024119.json": "418e5cc659221b2af18673174b9400f0837ceecf444cb1ddf5e5c7a97a914b05",
+    "scenes/P10_1024120.json": "cc594af06e6e98097ac9b0f1805cb59eb31e748abd986e65b706a2d017c58a4a",
+    "scenes/P10_1024121.json": "c2090c32cd85e6743ffa0baba9dd317b98700ffc1a62cec8233019fb70f70d27",
+    "scenes/P10_1024122.json": "a8670cc6580936929a9b743e846ed9aa48962755c63bc7d7d10958d91650aaea",
+    "scenes/P10_1024123.json": "4eb3c74a1ba37d5b14ab3ba7c9eef92496fba2645bcb03cee464ecf6694fc7fc",
+    "scenes/P10_1024124.json": "79b6506bcad651a885f41b2fe00a3569808bfeeaacf29a94df1bf09d0adf009d",
+    "scenes/P10_1024125.json": "f26a1e5de26d5877448109aa9d26ebf4c019f99bdf0fdaa99c82bd40cba9b145",
+    "scenes/P10_1024126.json": "27042fb4ce4f8e760aa289e08524dfbdef7bcc860351988b7f9981066915a2c8",
+    "scenes/P10_1024127.json": "515665e76f92e1ec0bbb472ec7c368fd3a24571af453169ca20944188b0bc9c6",
+    "scenes/P10_1024128.json": "146f71b342e048bdb62e818c516c7698eb31767d1ef4b161ef657483a9b2fa84",
+    "scenes/P10_1024129.json": "a65bfe9e66103da52afec27e1249ff392c3a72fbde38471707f2f12a264cd400"
+  }
+}

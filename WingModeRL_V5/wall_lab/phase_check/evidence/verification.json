@@ -1,0 +1,19 @@
+{
+  "lock": "bc60c095bdf6eeb42dd55ede47a72c8f6f9e7f83fef9496751195b7b1accb9b0",
+  "sha": "208bf48fb7ac31ccc4b8c6071768e24e1bf1a583f300a48a3858142836e5645f",
+  "n": 600,
+  "linked": 0,
+  "truth_steps": 25317060,
+  "ray_cells": 182119680,
+  "methods": {
+    "Z17P": 150,
+    "X17P": 300,
+    "X17": 150
+  },
+  "verdicts": {
+    "success": 578,
+    "wall_lost": 10,
+    "no_progress": 10,
+    "timeout": 2
+  }
+}

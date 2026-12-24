@@ -1,0 +1,17 @@
+{
+  "tag": "P10_1461001__fresh_ride__1469701__F",
+  "matched_state_sha": "c43d1d09e3d2942bf19a9a755221f24b9b40214c02e0763aad0d6d4bb6ea2320",
+  "submission_plan_sha": "0242f8b6f4e1c4cd0ea53fe239c5125542961710f75815c51cd4400bdc196f13",
+  "reference_plan_sha": "bcbef22e660f413e0fd58b9922f6fa22c82257bd3a8cecedf9c92e318ace3574",
+  "full_plan_equal_after_json_number_normalization": true,
+  "submitted_task_equal": true,
+  "entry": {
+    "name": "V5-OMNI",
+    "profile": "same_m3",
+    "variant": "X17F",
+    "calibration": "right_981901",
+    "shared": true
+  },
+  "method": "WALL-X17F",
+  "release": true
+}

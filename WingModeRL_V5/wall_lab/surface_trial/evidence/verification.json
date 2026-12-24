@@ -1,0 +1,24 @@
+{
+  "lock": "74a99c3ef7ee1f63b998d77cfa3b88ea83c4c5c0cfa72ad1e8a5a90bfa02c8bc",
+  "sha": "ffe30c5533b0514b736bd7e3f318a4f10858297fab9350893aab98f570cc37f5",
+  "n": 2370,
+  "linked": 660,
+  "truth_steps": 85581021,
+  "ray_cells": 506776320,
+  "methods": {
+    "H": 810,
+    "J": 1110,
+    "S": 450
+  },
+  "verdicts": {
+    "success": 1958,
+    "stale_pose": 40,
+    "blocked_start": 12,
+    "wall_lost": 165,
+    "dock_miss": 89,
+    "interval_yaw": 11,
+    "fixed_yaw": 7,
+    "timeout": 44,
+    "protection": 44
+  }
+}
